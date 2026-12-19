@@ -1,0 +1,428 @@
+{
+  "meta": {
+    "schemaVersion": "2.0",
+    "note": "Standalone editorial & worldbuilding file. Update lore, artwork paths, or cultural modifiers here—zero code edits required."
+  },
+  "concept": {
+    "title": "The Punk World of 2060",
+    "subtitle": "A probabilistic 3D atlas mapping which futuristic civilization style each nation—and its breakout megacities—are most likely to inhabit by 2060.",
+    "whyPunkHeading": "What does \"-punk\" mean here?",
+    "whyPunkShort": "Not music or aesthetics alone—\"-punk\" is a shorthand for how a society's dominant technology, energy, and material limits collide with everyday human life.",
+    "whyPunkBody": [
+      "The suffix comes from 1980s cyberpunk, which paired cutting-edge computing with messy human reality: corporate concentration, strained institutions, and uneven street-level life.",
+      "Over time, futurists and worldbuilders generalized \"-punk\" into a taxonomy of possible futures. The prefix names the material engine—solar grids, clean automation, biotechnology, scavenged scarcity, or aging industrial steel—while \"-punk\" asks what daily life actually feels like when real politics, geography, and economics shape that technology.",
+      "Instead of imagining one uniform future for Earth, this atlas scores 197 countries across 18 empirical indicators (GDP, energy per capita, broadband, renewables, municipal order, inequality, demographics, and climate exposure) across three 2060 worlds—Baseline, Fast AGI Abundance, and +2.5°C Climate Shock—plus breakout megacities diverging by ≥20 percentage points from their own countries."
+    ],
+    "howToRead": [
+      "Countries are colored by their highest-probability 2060 core style (from a normalized 100% distribution across all 7 styles).",
+      "Glowing beacons mark Outlier Cities—major metros whose dominant 2060 style differs from their host nation by ≥20 percentage points. Zoom in to inspect their scaled Functional Urban Area (km²) footprint.",
+      "Use the top Scenario Switcher to flip Earth between Baseline 2060, Option A (Fast AGI Abundance), and Option B (+2.5°C Climate Shock).",
+      "Click any country, microstate, or city to inspect its 2060 visual preview, probability breakdown, empirical indicators, and cultural modifier."
+    ]
+  },
+  "modifiers": {
+    "Eco-Brutalism": "Monolithic raw concrete climate defenses—seawalls, flood basins, shaded cooling blocks—woven with resilient tropical or arid greenery.",
+    "Afrofuturism": "Vibrant regional textiles, leapfrog mobile/solar networks, communal urban markets, and bold contemporary African architectural geometry fused with advanced tech.",
+    "Post-Soviet Brutalism": "Monumental geometric concrete housing blocks and heavy civic transit corridors retrofitted with modern sensor networks, district heating, and digital infrastructure.",
+    "Brutalist Sci-Fi": "Stark, monumental stone and raw concrete civic scale paired with austere geometric mega-infrastructure built for endurance.",
+    "Mediterranean Solarpunk": "Sun-drenched limestone, shaded terracotta courtyards, desalination canals, and distributed rooftop solar adapted for hot coastal summers.",
+    "Clean Sci-Fi": "Minimalist white-and-glass interiors, hidden hardware interfaces, quiet mobility, and frictionless high-trust civic order.",
+    "Monsoon-Tech Urbanism": "Elevated transit corridors, sponge-city drainage canals, dense neon vertical markets, and humid-climate cooling architecture.",
+    "Neo-Futurism": "Sweeping parametric curves, lightweight glass-and-composite towers, and sculptural civic landmarks inspired by contemporary signature architecture.",
+    "Caribbean Eco-Futurism": "Hurricane-resilient microgrid islands blending coral-stone coastal defenses, distributed solar storage, and vibrant open-air communal design.",
+    "Pacific Eco-Adaptation": "Amphibious coastal engineering, raised coral-island defenses, saltwater-resilient infrastructure, and diaspora-linked cloud sovereignty.",
+    "Nordic Eco-Minimalism": "Warm mass-timber structures, triple-glazed daylight architecture, geothermal/hydro abundance, and understated high-trust digital governance.",
+    "Indigenous Futurism": "Land-stewardship urbanism combining ancestral ecological hydrology, regenerative materials, and community-governed modern technology.",
+    "Gulf Futurism": "Hyper-scaled desert megastructures, climate-controlled indoor cities, mirrored architectural geometry, and sovereign-wealth automated luxury.",
+    "Cassette Futurism": "Tactile, utilitarian analog-era industrial hardware—chunky controls, robust mechanical transit, and durable legacy grids kept running indefinitely.",
+    "Silkpunk": "East Asian biomimetic engineering blending traditional timber joinery, lightweight organic curves, and refined precision technology.",
+    "Biopunk": "Biotech-forward urban districts where longevity clinics, bio-fabrication labs, and living biological materials visibly enter daily city life.",
+    "Sinofuturism": "Ultra-dense hyper-scaled transit megacities, automated drone logistics, seamless super-app civic rails, and rapid physical-digital iteration.",
+    "Nanopunk": "Invisible, miniaturized hardware, programmable smart materials, and ultra-precision micro-fabrication hubs."
+  },
+  "genres": [
+    {
+      "id": "Post-Cyberpunk",
+      "slug": "post-cyberpunk",
+      "name": "Post-Cyberpunk",
+      "shortName": "Post-Cyber",
+      "color": "#22d3ee",
+      "fillColor": "#0891b2",
+      "glowColor": "rgba(34, 211, 238, 0.55)",
+      "image": "./assets/vibes/post-cyberpunk.jpg",
+      "caption": "Dusk over a normalized 2060 tier-1 metro: autonomous transit skyways, subtle cyan AR rails, and dense lived-in glass-and-concrete urbanism.",
+      "tagline": "Normalized high-tech density layered over functioning cities.",
+      "summary": "The base-rate continuation of Seoul, Tokyo, and Shenzhen: ubiquitous AI agents, biometric and cashless rails, smart transit, and dense urban automation without dystopian collapse.",
+      "dayIn2060": "A Tuesday morning begins with your transit pod syncing silently to an overhead skyway as micro-drones restock corner shops below. Nobody marvels at the AI running the grid—it is simply the invisible plumbing of a dense, aging, hyper-managed metropolis.",
+      "keywords": [
+        "AI-Mediated",
+        "Dense Metro",
+        "Biometric Rails",
+        "Civic Automation"
+      ],
+      "vibe": {
+        "architecture": "Glass-and-concrete high-rises retrofitted with sensor arrays, autonomous transit lanes, and climate-controlled pedestrian skyways.",
+        "streetTexture": "Clean but lived-in—delivery drones, quiet EVs, subtle cyan wayfinding overlays, and constant background automation.",
+        "socialMood": "Pragmatic, hyper-connected, surveilled yet stable; technology is mundane utility rather than rebellion.",
+        "energyAndTech": "High kWh/capita grids, near-universal fiber broadband, mature robotics cushioning aging workforces."
+      },
+      "visualCues": [
+        "Elevated autonomous transit corridors threading existing glass towers",
+        "Subtle ambient signage & biometric gates rather than chaotic neon",
+        "Clean, rain-slicked streetscapes patrolled by silent utility robotics",
+        "Dense vertical apartments upgraded incrementally over legacy blocks"
+      ],
+      "drivers2060": "High electricity & broadband density + functioning state institutions + aging demographics requiring everyday automation.",
+      "tradeoffs": {
+        "upside": "High physical safety, effortless logistics, resilient public transit, and long healthy lifespans.",
+        "shadow": "Pervasive algorithmic surveillance, intense credential pressure, and quiet social conformity."
+      },
+      "mediaRefs": [
+        "Ghost in the Shell",
+        "Her",
+        "Psycho-Pass (civic layer)"
+      ],
+      "exemplars2060": [
+        "South Korea",
+        "Japan",
+        "United States",
+        "China",
+        "United Kingdom"
+      ],
+      "loreStatus": "v2-full"
+    },
+    {
+      "id": "Used Future",
+      "slug": "used-future",
+      "name": "Used Future",
+      "shortName": "Used Future",
+      "color": "#d4a548",
+      "fillColor": "#a17624",
+      "glowColor": "rgba(212, 165, 72, 0.55)",
+      "image": "./assets/vibes/used-future.jpg",
+      "caption": "Golden-hour climate-hardened industrial metropolis: monumental concrete flood levees, modular solar retrofits, and bolted-on steel transit.",
+      "tagline": "Modern tech bolted onto weathered concrete and industrial steel.",
+      "summary": "Bits outpace atoms. Software and drones advance rapidly while physical buildings, grids, and coastal defenses lag under debt, material bottlenecks, and climate-hardening.",
+      "dayIn2060": "Commuters ride an AI-dispatched rail line bolted onto 1980s concrete viaducts, passing massive new seawalls poured to hold back rising tides. The software in your pocket is bleeding-edge, but the concrete under your boots has been patched three times.",
+      "keywords": [
+        "Bolted-On Tech",
+        "Brutalist Concrete",
+        "Climate-Hardened",
+        "Repair Culture"
+      ],
+      "vibe": {
+        "architecture": "20th-century concrete blocks, monumental flood levees, exposed steel conduits, and modular climate retrofits.",
+        "streetTexture": "Utilitarian and worn—scuffed transit hubs, solar canopies strapped to old roofs, heavy freight drones, durable steel.",
+        "socialMood": "Resilient, unsentimental, institutional inertia paired with proud grassroots engineering and repair culture.",
+        "energyAndTech": "Mixed fossil-renewable grids, heavy industrial logistics, modern digital layers over aging physical stock."
+      },
+      "visualCues": [
+        "Monumental weathered concrete seawalls and heat-shielded facades",
+        "External power conduits, cooling pipes, and bolted-on solar racks",
+        "Heavy-duty scuffed freight drones and utilitarian industrial monorails",
+        "Warm dusty ochre haze over dense legacy neighborhoods"
+      ],
+      "drivers2060": "High infrastructure inertia + fiscal/debt constraints + climate adaptation spending crowding out sleek architectural renewal.",
+      "tradeoffs": {
+        "upside": "Battle-tested durability, strong repair skills, lower surveillance polish, and grounded human community.",
+        "shadow": "Deferred maintenance, heat/flood friction, bureaucratic drag, and uneven physical upgrades."
+      },
+      "mediaRefs": [
+        "The Expanse",
+        "Children of Men",
+        "Star Wars (industrial fringes)"
+      ],
+      "exemplars2060": [
+        "India",
+        "Russia",
+        "Egypt",
+        "Maldives",
+        "Pyongyang"
+      ],
+      "loreStatus": "v2-full"
+    },
+    {
+      "id": "Classic Cyberpunk",
+      "slug": "classic-cyberpunk",
+      "name": "Classic Cyberpunk",
+      "shortName": "Cyberpunk",
+      "color": "#f43f8e",
+      "fillColor": "#be185d",
+      "glowColor": "rgba(244, 63, 142, 0.6)",
+      "image": "./assets/vibes/classic-cyberpunk.jpg",
+      "caption": "Rain-slicked 2060 megacity divide: fortified neon-magenta corporate towers rising directly above bustling improvised street markets.",
+      "tagline": "High tech, low life—hyper-modern towers beside informal sprawl.",
+      "summary": "Requires both real technological density and extreme inequality: privatized corporate and AI enclaves, private security drones, and neon vertical ambition towering over strained public space.",
+      "dayIn2060": "At street level, open-air markets hum under tangled fiber bundles and autonomous delivery bikes; forty stories up, biometric glass penthouses look down through rain and magenta light. Opportunity is electric, but every comfort is privately metered.",
+      "keywords": [
+        "High-Tech / Low-Life",
+        "Corporate Enclaves",
+        "Extreme Gini",
+        "Neon Megacity"
+      ],
+      "vibe": {
+        "architecture": "Fortified glass-and-LED corporate compounds rising abruptly above dense, improvised mid-rise sprawl.",
+        "streetTexture": "High sensory overload—overhead cabling, autonomous taxis beside chaotic night markets, private drones, sharp wealth borders.",
+        "socialMood": "Hustle-driven, hyper-stratified, culturally electric and entrepreneurial yet structurally precarious.",
+        "energyAndTech": "Strong metro power & broadband concentrated in tech corridors alongside patchy public municipal utilities."
+      },
+      "visualCues": [
+        "Razor-sharp spatial boundary between armored glass towers and informal sprawl",
+        "Vibrant magenta/cyan nighttime illumination reflecting on wet crowded streets",
+        "Overhead power/fiber webs and bustling 24-hour gig-economy street life",
+        "Private security drones and gated automated transit corridors"
+      ],
+      "drivers2060": "High Gini inequality + high violent-crime/civic friction multiplied by real metro energy (kWh/cap) and broadband density.",
+      "tradeoffs": {
+        "upside": "Explosive creative energy, fierce entrepreneurial hustle, and frontier tech wealth in elite hubs.",
+        "shadow": "Stark class bifurcation, privatized safety, housing exclusion, and strained civic trust."
+      },
+      "mediaRefs": [
+        "Blade Runner 2049",
+        "Cyberpunk 2077",
+        "Elysium (Earth scenes)"
+      ],
+      "exemplars2060": [
+        "South Africa",
+        "Brazil",
+        "San Francisco",
+        "Lagos",
+        "Mumbai",
+        "Jakarta"
+      ],
+      "loreStatus": "v2-full"
+    },
+    {
+      "id": "Solarpunk",
+      "slug": "solarpunk",
+      "name": "Solarpunk",
+      "shortName": "Solarpunk",
+      "color": "#22c55e",
+      "fillColor": "#15803d",
+      "glowColor": "rgba(34, 197, 94, 0.55)",
+      "image": "./assets/vibes/solarpunk.jpg",
+      "caption": "Sunlit 2060 eco-metropolis: mass-timber towers draped in terraced vertical forests, solar-glass transit canopies, and cool urban waterways.",
+      "tagline": "Renewable abundance woven into living urban ecology.",
+      "summary": "Powered by real renewable physics—hydro, geothermal, wind, and distributed solar—paired with urban cooling, mass-timber architecture, and high-trust ecological stewardship.",
+      "dayIn2060": "You cross a shaded pedestrian bridge over a revitalized city canal while translucent photovoltaic canopies cool the market square by six degrees. Clean energy isn't a luxury slogan here—it is simply the cheapest, quietest power on Earth.",
+      "keywords": [
+        "100% Renewables",
+        "Urban Forests",
+        "Distributed Grids",
+        "Biophilic"
+      ],
+      "vibe": {
+        "architecture": "Mass-timber towers, terraced green facades, shaded pedestrian plazas, and solar-glazed transit canopies.",
+        "streetTexture": "Quiet, leafy, micro-mobility first—cooling water channels, shaded walkways, community microgrids, breathable air.",
+        "socialMood": "Optimistic, civic-minded, locally anchored around ecological adaptation and shared public commons.",
+        "energyAndTech": "Near-100% clean electricity grids, high-efficiency battery storage, circular water and urban agriculture systems."
+      },
+      "visualCues": [
+        "Mass-timber & curved glass mid-rises wrapped in dense vertical terraces",
+        "Translucent emerald-tinted solar glass canopies over public plazas",
+        "Swimmable urban cooling canals, shaded promenades, and e-bike lanes",
+        "Quiet vertical-axis wind spires and visible neighborhood microgrids"
+      ],
+      "drivers2060": "Near-100% renewable electricity generation (hydro, geothermal, solar/wind) + moderate inequality + active ecological planning.",
+      "tradeoffs": {
+        "upside": "Clean air, heat-resilient shaded cities, low energy bills, and high everyday livability.",
+        "shadow": "Requires disciplined zoning and mineral supply chains; vulnerable to regional climate shocks if under-capitalized."
+      },
+      "mediaRefs": [
+        "Nausicaä (peaceful valleys)",
+        "Black Panther (Wakanda urban transit)",
+        "Becky Chambers' Monk & Robot"
+      ],
+      "exemplars2060": [
+        "Iceland",
+        "Costa Rica",
+        "Kenya",
+        "Nepal",
+        "Medellín"
+      ],
+      "loreStatus": "v2-full"
+    },
+    {
+      "id": "Cyberprep",
+      "slug": "cyberprep",
+      "name": "Cyberprep",
+      "shortName": "Cyberprep",
+      "color": "#a78bfa",
+      "fillColor": "#7c3aed",
+      "glowColor": "rgba(167, 139, 250, 0.6)",
+      "image": "./assets/vibes/cyberprep.jpg",
+      "caption": "Crisp morning in a 2060 sovereign-wealth enclave: sweeping white parametric curves, mirrored glass, sky gardens, and silent autonomous pods.",
+      "tagline": "Pristine, low-friction automated luxury in high-order nodes.",
+      "summary": "The bright, ultra-ordered inverse of cyberpunk. Requires both deep capital per capita and spotless municipal execution—seamless mobility, near-zero violent crime, and glossy minimalism.",
+      "dayIn2060": "A silent driverless pod glides across a gleaming limestone-and-glass plaza where maintenance bots have already polished every handrail before sunrise. Climate, traffic, and waste vanish into underground tunnels so the surface stays effortlessly serene.",
+      "keywords": [
+        "Frictionless",
+        "Ultra-Order",
+        "Luxury Automation",
+        "Parametric Gloss"
+      ],
+      "vibe": {
+        "architecture": "Sweeping white parametric curves, mirrored glass pavilions, immaculate subterranean logistics, and sky gardens.",
+        "streetTexture": "Spotless, silent, choreographed—autonomous pods, invisible maintenance robotics, curated luxury plazas.",
+        "socialMood": "Polished, aspirational, tightly governed; convenience and aesthetic perfection as civic ideology.",
+        "energyAndTech": "Ultra-high kWh/capita, peak fiber & compute density, sovereign-grade capital funding continuous renewal."
+      },
+      "visualCues": [
+        "Bright, sunlit white-and-platinum parametric curves with lavender ambient accents",
+        "Zero visible cables, litter, or congestion—all freight moved underground",
+        "Manicured elevated sky gardens and climate-buffered glass arcades",
+        "Silent sleek autonomous pods gliding over mirrored plazas"
+      ],
+      "drivers2060": "Top-decile GDP/capita + ultra-high municipal order (near-zero homicide, top logistics & bureaucratic execution) + fresh capital stock.",
+      "tradeoffs": {
+        "upside": "Unmatched physical safety, cleanliness, speed, and effortless daily convenience.",
+        "shadow": "High cost of entry, sterile perfectionism, strict behavioral rules, and insulation from wider global friction."
+      },
+      "mediaRefs": [
+        "Mirror's Edge",
+        "Tomorrowland",
+        "Zaha Hadid / Singapore Jewel"
+      ],
+      "exemplars2060": [
+        "Singapore",
+        "Switzerland",
+        "Qatar",
+        "Monaco",
+        "Riyadh",
+        "Munich"
+      ],
+      "loreStatus": "v2-full"
+    },
+    {
+      "id": "Salvagepunk",
+      "slug": "salvagepunk",
+      "name": "Salvagepunk",
+      "shortName": "Salvagepunk",
+      "color": "#dc4a2a",
+      "fillColor": "#9a3412",
+      "glowColor": "rgba(220, 74, 42, 0.58)",
+      "image": "./assets/vibes/salvagepunk.jpg",
+      "caption": "2060 climate-frontline settlement: secondhand solar arrays, repurposed modular steel shelters, water-catchment nets, and satellite uplinks.",
+      "tagline": "Ad-hoc, scavenged resilience under climate or state shock.",
+      "summary": "Where armed conflict, state fragility, or acute climate exposure outpaces centralized grids—forcing decentralized off-grid solar rigs, repurposed hardware, and tight-knit local survival networks.",
+      "dayIn2060": "A neighborhood workshop wires secondhand EV batteries to rooftop solar panels while a sleek satellite dish beams global market prices and telemedicine into a dusty courtyard. Central grids may fail, but local ingenuity refuses to quit.",
+      "keywords": [
+        "Off-Grid Survival",
+        "Repurposed Tech",
+        "Climate Frontline",
+        "Ad-Hoc"
+      ],
+      "vibe": {
+        "architecture": "Reinforced concrete compounds, repurposed shipping containers, patched seawalls, and modular shade-cloth roofs.",
+        "streetTexture": "Dusty, resourceful, endlessly repaired—cobbled battery banks, satellite uplinks, improvised water capture.",
+        "socialMood": "Tight-knit, improvised, deeply self-reliant amid severe structural and environmental volatility.",
+        "energyAndTech": "Low national grid kWh/capita offset by leapfrog mobile networks, secondhand solar/EV parts, and satellite comms."
+      },
+      "visualCues": [
+        "Secondhand solar panels and improvised wind turbines atop corrugated roofs",
+        "Repurposed shipping containers and concrete blocks adapted against heat/flood",
+        "Atmospheric water-catchment nets and communal battery-swap stalls",
+        "Sleek modern satellite dishes contrasting with rugged scavenged hardware"
+      ],
+      "drivers2060": "Low state capacity or active conflict + extreme climate/sea-level exposure + low baseline kWh/capita & capital access.",
+      "tradeoffs": {
+        "upside": "Fierce local self-reliance, radical hardware repairability, and tight mutual-aid solidarity.",
+        "shadow": "Acute vulnerability to heatwaves, crop shocks, displacement, and lack of centralized healthcare or security."
+      },
+      "mediaRefs": [
+        "District 9 (hardware improvisation)",
+        "Mad Max (grounded non-apocalyptic)",
+        "The Creator (rural frontier)"
+      ],
+      "exemplars2060": [
+        "DR Congo",
+        "Haiti",
+        "Palestine",
+        "Tuvalu",
+        "Kiribati"
+      ],
+      "loreStatus": "v2-full"
+    },
+    {
+      "id": "Biopunk",
+      "slug": "biopunk",
+      "name": "Biopunk",
+      "shortName": "Biopunk",
+      "color": "#a3e635",
+      "fillColor": "#4d7c0f",
+      "glowColor": "rgba(163, 230, 53, 0.55)",
+      "image": "./assets/vibes/biopunk.jpg",
+      "caption": "Twilight longevity & biotech district: clinical glass research towers wrapped in glowing lime algae-bioreactor facades and vertical bio-farms.",
+      "tagline": "Living engineering, longevity clinics, and synthetic biology.",
+      "summary": "Rarely a nation's sole architectural dominant by 2060, but surges to 12–21% in rapidly aging, R&D-dense hubs where longevity therapeutics, bio-manufacturing, and neural interfaces reshape daily life.",
+      "dayIn2060": "At dusk, translucent algae-bioreactor glass panels glow soft lime along a biomedical boulevard as 75-year-old residents stroll out of routine cellular-repair clinics. Biology has quietly become the primary manufacturing platform of an aging civilization.",
+      "keywords": [
+        "Longevity Tech",
+        "Algae Bioreactors",
+        "Aging R&D Hubs",
+        "Bio-Materials"
+      ],
+      "vibe": {
+        "architecture": "Clinical glass research campuses wrapped in photobioreactor facades, vertical precision-fermentation towers, sculpted bio-concrete.",
+        "streetTexture": "Clinical meets organic—ubiquitous health telemetry, serene water pools, bio-fabrication labs, elder-assistive augmentation.",
+        "socialMood": "Scientifically intense, longevity-obsessed, blurring the boundary between medicine, nutrition, and identity.",
+        "energyAndTech": "Top-tier R&D researcher density, AI-accelerated drug & protein design, and acute demographic urgency."
+      },
+      "visualCues": [
+        "Luminous lime-green algae-bioreactor glass tubes integrated into tower facades",
+        "Translucent hydroponic & precision-fermentation skybridges",
+        "Ultra-clean white clinical longevity campuses beside organic sculpted concrete",
+        "Subtle biometric health kiosks and wearable/neural assistive devices"
+      ],
+      "drivers2060": "High median age (44–50+ yrs) multiplied by elite scientific R&D researcher density and high capital depth.",
+      "tradeoffs": {
+        "upside": "Dramatic extension of healthy lifespan, personalized disease eradication, and low-footprint bio-materials.",
+        "shadow": "Deep bioethical divides, unequal access to longevity upgrades, and sterile hyper-medicalized culture."
+      },
+      "mediaRefs": [
+        "Gattaca",
+        "Blade Runner (bio-labs)",
+        "Real-world Basel / Tokyo biotech corridors"
+      ],
+      "exemplars2060": [
+        "Japan (16% #2)",
+        "Germany (14%)",
+        "South Korea (13%)",
+        "Option A: Serbia/Italy (19–21%)"
+      ],
+      "loreStatus": "v2-full"
+    }
+  ],
+  "comboImages": {
+    "Salvagepunk|Eco-Brutalism": "./assets/combos/salvagepunk-eco-brutalism.jpg",
+    "Salvagepunk|Afrofuturism": "./assets/combos/salvagepunk-afrofuturism.jpg",
+    "Used Future|Post-Soviet Brutalism": "./assets/combos/used-future-post-soviet-brutalism.jpg",
+    "Post-Cyberpunk|Post-Soviet Brutalism": "./assets/combos/post-cyberpunk-post-soviet-brutalism.jpg",
+    "Classic Cyberpunk|Afrofuturism": "./assets/combos/classic-cyberpunk-afrofuturism.jpg",
+    "Used Future|Brutalist Sci-Fi": "./assets/combos/used-future-brutalist-sci-fi.jpg",
+    "Used Future|Monsoon-Tech Urbanism": "./assets/combos/used-future-monsoon-tech-urbanism.jpg",
+    "Cyberprep|Clean Sci-Fi": "./assets/combos/cyberprep-clean-sci-fi.jpg",
+    "Post-Cyberpunk|Neo-Futurism": "./assets/combos/post-cyberpunk-neo-futurism.jpg",
+    "Classic Cyberpunk|Eco-Brutalism": "./assets/combos/classic-cyberpunk-eco-brutalism.jpg",
+    "Salvagepunk|Brutalist Sci-Fi": "./assets/combos/salvagepunk-brutalist-sci-fi.jpg",
+    "Post-Cyberpunk|Brutalist Sci-Fi": "./assets/combos/post-cyberpunk-brutalist-sci-fi.jpg",
+    "Used Future|Eco-Brutalism": "./assets/combos/used-future-eco-brutalism.jpg",
+    "Post-Cyberpunk|Clean Sci-Fi": "./assets/combos/post-cyberpunk-clean-sci-fi.jpg",
+    "Used Future|Pacific Eco-Adaptation": "./assets/combos/used-future-pacific-eco-adaptation.jpg",
+    "Used Future|Afrofuturism": "./assets/combos/used-future-afrofuturism.jpg",
+    "Classic Cyberpunk|Brutalist Sci-Fi": "./assets/combos/classic-cyberpunk-brutalist-sci-fi.jpg",
+    "Post-Cyberpunk|Nordic Eco-Minimalism": "./assets/combos/post-cyberpunk-nordic-eco-minimalism.jpg",
+    "Used Future|Caribbean Eco-Futurism": "./assets/combos/used-future-caribbean-eco-futurism.jpg",
+    "Post-Cyberpunk|Monsoon-Tech Urbanism": "./assets/combos/post-cyberpunk-monsoon-tech-urbanism.jpg",
+    "Solarpunk|Mediterranean Solarpunk": "./assets/combos/solarpunk-mediterranean-solarpunk.jpg",
+    "Cyberprep|Gulf Futurism": "./assets/combos/cyberprep-gulf-futurism.jpg",
+    "Solarpunk|Afrofuturism": "./assets/combos/solarpunk-afrofuturism.jpg",
+    "Post-Cyberpunk|Sinofuturism": "./assets/combos/post-cyberpunk-sinofuturism.jpg",
+    "Post-Cyberpunk|Gulf Futurism": "./assets/combos/post-cyberpunk-gulf-futurism.jpg",
+    "Classic Cyberpunk|Caribbean Eco-Futurism": "./assets/combos/classic-cyberpunk-caribbean-eco-futurism.jpg",
+    "Used Future|Mediterranean Solarpunk": "./assets/combos/used-future-mediterranean-solarpunk.jpg",
+    "Post-Cyberpunk|Mediterranean Solarpunk": "./assets/combos/post-cyberpunk-mediterranean-solarpunk.jpg",
+    "Classic Cyberpunk|Indigenous Futurism": "./assets/combos/classic-cyberpunk-indigenous-futurism.jpg",
+    "Solarpunk|Nordic Eco-Minimalism": "./assets/combos/solarpunk-nordic-eco-minimalism.jpg"
+  }
+}

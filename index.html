@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PUNK WORLD // 2060 — Tactical Futures Atlas</title>
+  <meta name="description" content="Interactive 3D globe forecasting which futuristic '-punk' civilization style all 197 nations and 18 breakout megacities are most likely to inhabit by 2060 across Baseline, Fast AGI, and +2.5°C Climate Shock scenarios." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="The Punk World of 2060 — 3D Tactical Futures Atlas" />
+  <meta property="og:description" content="197 nations. 18 empirical datasets. 3 branching 2060 worlds (Baseline, Fast AGI, +2.5°C Shock). Spin the 3D globe and zoom into 3D city skylines." />
+  <meta property="og:image" content="./assets/og-card.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="The Punk World of 2060 — 3D Tactical Futures Atlas" />
+  <meta name="twitter:description" content="Which futuristic civilization style will your country inhabit in 2060? Explore 197 nations across Baseline, Fast AGI, and +2.5°C Climate Shock." />
+  <meta name="twitter:image" content="./assets/og-card.jpg" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='2' y='2' width='28' height='28' fill='%230a0a0c' stroke='%23ffffff' stroke-width='2'/%3E%3Crect x='11' y='11' width='10' height='10' fill='%23ffffff'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./vendor/maplibre-gl.css" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div id="hud-root" class="hud-root">
+    <!-- Full-Bleed 3D Globe + 3D City Buildings Canvas -->
+    <div id="map"></div>
+
+    <!-- Live SVG Leader Line connecting Floating Tactical Card to Map Target -->
+    <svg id="leader-overlay" class="leader-overlay" aria-hidden="true">
+      <polyline id="leader-line" fill="none" stroke="rgba(255,255,255,0.78)" stroke-width="1" />
+      <rect id="leader-target-outer" x="-100" y="-100" width="12" height="12" fill="rgba(10,10,12,0.85)" stroke="#ffffff" stroke-width="1.2" />
+      <rect id="leader-target-inner" x="-100" y="-100" width="4" height="4" fill="#ffffff" />
+    </svg>
+
+    <!-- Slim Left Tactical Icon Rail (52px) -->
+    <nav class="icon-rail reticle-box" aria-label="Tactical controls">
+      <div class="rail-group">
+        <button id="rail-reset" class="rail-btn brand-mark" title="Reset Global Orbit">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <rect x="3" y="3" width="4" height="4"/><rect x="10" y="3" width="4" height="4"/><rect x="17" y="3" width="4" height="4"/>
+            <rect x="3" y="10" width="4" height="4"/><rect x="10" y="10" width="4" height="4"/><rect x="17" y="10" width="4" height="4"/>
+            <rect x="3" y="17" width="4" height="4"/><rect x="10" y="17" width="4" height="4"/><rect x="17" y="17" width="4" height="4"/>
+          </svg>
+        </button>
+        <div class="rail-sep"></div>
+        <button id="rail-vibes" class="rail-btn active" title="7 Punk Vibes (Dock)">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+        </button>
+        <button id="rail-outliers" class="rail-btn" title="Outlier Cities (Dock)">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/><line x1="12" y1="2" x2="12" y2="6"/><line x1="12" y1="18" x2="12" y2="22"/><line x1="2" y1="12" x2="6" y2="12"/><line x1="18" y1="12" x2="22" y2="12"/></svg>
+        </button>
+        <button id="rail-heatmap" class="rail-btn" title="Toggle Genre Probability Heatmap">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="3" y1="15" x2="21" y2="15"/><line x1="9" y1="3" x2="9" y2="21"/><line x1="15" y1="3" x2="15" y2="21"/></svg>
+        </button>
+        <button id="rail-live" class="rail-btn" title="Where to Live in 2060 Finder">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+        </button>
+        <button id="rail-gallery" class="rail-btn" title="7 Worlds Visual Field Guide">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="16"/><circle cx="8.5" cy="9.5" r="1.5"/><polyline points="21 15 16 10 5 20"/></svg>
+        </button>
+        <button id="rail-brief" class="rail-btn" title="What is '-punk'? Conceptual Brief">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+        </button>
+      </div>
+
+      <div class="rail-group">
+        <div class="rail-sep"></div>
+        <button id="rail-projection" class="rail-btn active" title="Toggle 3D Globe vs Flat Map">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><line x1="3" y1="12" x2="21" y2="12"/></svg>
+        </button>
+        <button id="rail-spin" class="rail-btn" title="Toggle Auto-Orbit Spin">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Floating Top Telemetry Header -->
+    <header class="top-hud reticle-box">
+      <div class="hud-brand">
+        <svg class="brand-diamond" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+          <polygon points="12 2 22 12 12 22 2 12 12 2"/>
+          <rect x="9.5" y="9.5" width="5" height="5" fill="currentColor"/>
+        </svg>
+        <span id="site-title" class="hud-brand-title">PunkWorld</span>
+        <span id="dataset-badge" class="hud-brand-sub">BASELINE // 197 NATIONS</span>
+      </div>
+
+      <nav class="hud-nav" aria-label="Primary Views">
+        <button id="nav-brief" class="hud-nav-btn">BRIEF</button>
+        <button id="nav-atlas" class="hud-nav-btn active">WORLD ATLAS</button>
+        <button id="nav-live" class="hud-nav-btn">WHERE TO LIVE</button>
+        <button id="nav-gallery" class="hud-nav-btn">7 WORLDS</button>
+      </nav>
+
+      <div class="hud-telemetry-right">
+        <div class="search-wrap">
+          <svg class="search-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input id="global-search" type="text" placeholder="SEARCH / JUMP [ / ]" autocomplete="off" />
+          <div id="search-results" class="search-results hidden"></div>
+        </div>
+        <span id="tele-location" class="tele-chip">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span id="tele-location-text">GLOBAL ORBIT</span>
+        </span>
+        <span id="tele-zoom" class="tele-chip">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></svg>
+          <span>2060 · Z1.9</span>
+        </span>
+      </div>
+    </header>
+
+    <!-- Sub-Header Scenario Switcher (matching City | District | Street) -->
+    <div class="scenario-strip" role="tablist" aria-label="2060 Scenario Switcher">
+      <button class="scen-btn active" data-scenario="baseline" role="tab" aria-selected="true">
+        <span class="scen-dot" style="background:#22d3ee;"></span>
+        Baseline 2060
+      </button>
+      <button class="scen-btn" data-scenario="option_a" role="tab" aria-selected="false">
+        <span class="scen-dot" style="background:#a78bfa;"></span>
+        Option A: Fast AGI
+      </button>
+      <button class="scen-btn" data-scenario="option_b" role="tab" aria-selected="false">
+        <span class="scen-dot" style="background:#dc4a2a;"></span>
+        Option B: +2.5°C
+      </button>
+      <span id="diff-divider" class="scen-divider hidden"></span>
+      <button id="diff-toggle-btn" class="diff-btn hidden" title="Highlight only countries whose #1 genre flips vs. Baseline 2060">
+        ◈ FLIPPED (<span id="diff-count">0</span>)
+      </button>
+    </div>
+
+    <!-- Active Filter / Heatmap Status Pill -->
+    <div id="filter-banner" class="filter-banner hidden">
+      <span id="filter-banner-text">FILTER ACTIVE</span>
+      <button id="clear-filter-btn" class="filter-clear-btn">RESET</button>
+    </div>
+
+    <!-- Floating Tactical Callout Card Stack (Country or Outlier City) -->
+    <aside id="tactical-stack" class="tactical-card-stack hidden" aria-live="polite">
+      <div id="tactical-card" class="tactical-card reticle-box">
+        <div class="card-topbar">
+          <div id="inspector-breadcrumb" class="card-breadcrumb"></div>
+          <div class="card-topbar-actions">
+            <button id="share-card-btn" class="card-share-btn" title="Copy direct shareable link to this view">SHARE ↗</button>
+            <button id="close-inspector-btn" class="card-close-btn" aria-label="Close card">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+          </div>
+        </div>
+        <div id="inspector-body" style="display:flex;flex-direction:column;gap:9px;min-height:0;"></div>
+      </div>
+
+      <!-- Secondary Segmented Tick-Bar Widget (matching 62% progress widget) -->
+      <div id="confidence-widget" class="confidence-widget reticle-box"></div>
+    </aside>
+
+    <!-- Floating "Where to Live in 2060" Tactical Matcher Drawer (Right Side) -->
+    <aside id="live-finder" class="live-finder reticle-box hidden" aria-live="polite">
+      <div class="card-topbar">
+        <div class="card-breadcrumb">
+          <span>RELOCATION ENGINE</span>
+          <span>//</span>
+          <span>WHERE TO LIVE IN 2060</span>
+        </div>
+        <button id="close-live-btn" class="card-close-btn" aria-label="Close Where to Live finder">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+
+      <div class="live-presets" id="live-presets">
+        <button class="preset-chip active" data-preset="all_weather">All-Weather 2060</button>
+        <button class="preset-chip" data-preset="eco_haven">Eco Safe Haven</button>
+        <button class="preset-chip" data-preset="tech_frontier">Tech & Longevity</button>
+        <button class="preset-chip" data-preset="emerging_value">Emerging Value</button>
+      </div>
+
+      <div class="live-controls">
+        <div>
+          <div class="section-label" style="margin-bottom:4px;">Target 2060 Vibe (Optional)</div>
+          <div id="live-vibe-chips" class="live-vibe-chips"></div>
+        </div>
+
+        <div class="live-criteria-grid">
+          <div class="crit-row">
+            <span class="crit-label">Safety / Order</span>
+            <div class="tri-group" data-crit="safety">
+              <button class="tri-btn" data-val="0">Any</button>
+              <button class="tri-btn active" data-val="1">High</button>
+              <button class="tri-btn" data-val="2">Ultra</button>
+            </div>
+          </div>
+          <div class="crit-row">
+            <span class="crit-label">Climate Safety</span>
+            <div class="tri-group" data-crit="climate">
+              <button class="tri-btn" data-val="0">Any</button>
+              <button class="tri-btn active" data-val="1">Resilient</button>
+              <button class="tri-btn" data-val="2">Haven</button>
+            </div>
+          </div>
+          <div class="crit-row">
+            <span class="crit-label">Clean Energy</span>
+            <div class="tri-group" data-crit="green">
+              <button class="tri-btn active" data-val="0">Any</button>
+              <button class="tri-btn" data-val="1">Green</button>
+              <button class="tri-btn" data-val="2">Clean+</button>
+            </div>
+          </div>
+          <div class="crit-row">
+            <span class="crit-label">Tech & Grid</span>
+            <div class="tri-group" data-crit="tech">
+              <button class="tri-btn" data-val="0">Any</button>
+              <button class="tri-btn active" data-val="1">Modern</button>
+              <button class="tri-btn" data-val="2">Frontier</button>
+            </div>
+          </div>
+          <div class="crit-row">
+            <span class="crit-label">Prosperity</span>
+            <div class="tri-group" data-crit="economy">
+              <button class="tri-btn" data-val="0">Value</button>
+              <button class="tri-btn active" data-val="1">Balanced</button>
+              <button class="tri-btn" data-val="2">Wealthy</button>
+            </div>
+          </div>
+          <div class="crit-row">
+            <span class="crit-label">Biotech / R&D</span>
+            <div class="tri-group" data-crit="bio">
+              <button class="tri-btn active" data-val="0">Any</button>
+              <button class="tri-btn" data-val="1">Strong</button>
+              <button class="tri-btn" data-val="2">Hub</button>
+            </div>
+          </div>
+        </div>
+
+        <label class="all-weather-toggle">
+          <input id="live-all-weather" type="checkbox" checked />
+          <span><strong>3-Scenario Stress Test</strong> — penalize nations that collapse under +2.5°C Shock</span>
+        </label>
+      </div>
+
+      <div class="live-results-head">
+        <span id="live-results-label" class="section-label" style="margin:0;">TOP 12 MATCHES ON GLOBE</span>
+        <span class="eyebrow" style="color:#22c55e;">● GLOBE HEATMAP LIVE</span>
+      </div>
+      <div id="live-results-list" class="live-results-list"></div>
+    </aside>
+
+    <!-- Collapsible Bottom Tabbed Dock -->
+    <section id="bottom-dock" class="bottom-dock">
+      <div class="dock-tabs-row">
+        <div class="dock-tabs" role="tablist">
+          <button class="dock-tab active" data-dock="vibes" role="tab">7 Punk Vibes</button>
+          <button class="dock-tab" data-dock="outliers" role="tab">Outlier Cities (<span id="outlier-count-pill">18</span>)</button>
+          <button class="dock-tab" data-dock="split" role="tab">Global Split</button>
+          <button class="dock-tab" data-dock="heatmap" role="tab">Heatmap</button>
+        </div>
+        <button id="dock-collapse-btn" class="dock-collapse-btn">▾ HIDE DOCK</button>
+      </div>
+
+      <div class="dock-body">
+        <div id="dock-panel-track" class="dock-track-wrap">
+          <button id="dock-prev" class="dock-scroll-btn" aria-label="Scroll left">&lt;</button>
+          <div id="dock-track" class="dock-track"></div>
+          <button id="dock-next" class="dock-scroll-btn" aria-label="Scroll right">&gt;</button>
+        </div>
+
+        <div id="dock-panel-split" class="dock-split-wrap hidden">
+          <div class="dock-split-head">
+            <span id="global-bar-title" class="eyebrow">2060 GLOBAL DISTRIBUTION // BASELINE</span>
+            <div class="weight-switch">
+              <button class="w-btn active" data-weight="pop">Population</button>
+              <button class="w-btn" data-weight="gdp">GDP</button>
+              <button class="w-btn" data-weight="count">Countries</button>
+            </div>
+          </div>
+          <div id="global-stacked-bar" class="stacked-bar"></div>
+          <div id="global-legend-mini" class="global-legend-mini"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hover Tooltip -->
+    <div id="map-tooltip" class="map-tooltip hidden"></div>
+  </div>
+
+  <!-- Modal: 7 Worlds Visual Field Guide -->
+  <div id="gallery-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="gallery-modal-title">
+    <div class="gallery-card reticle-box">
+      <div class="gallery-topbar">
+        <div>
+          <span class="eyebrow">2060 VISUAL FIELD GUIDE // 7 CIVILIZATION STYLES + 30 REGIONAL TWEAKS</span>
+          <h2 id="gallery-modal-title">The 7 Worlds of 2060</h2>
+        </div>
+        <button id="close-gallery-btn" class="card-close-btn" aria-label="Close gallery">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div id="gallery-strip" class="gallery-strip"></div>
+      <div id="gallery-stage" class="gallery-stage"></div>
+    </div>
+  </div>
+
+  <!-- Modal: BRIEF ("What does -punk mean?") -->
+  <div id="concept-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="concept-modal-title">
+    <div class="modal-card reticle-box">
+      <div class="modal-header">
+        <div>
+          <span class="eyebrow">CONCEPTUAL BRIEF // TAXONOMY & METHODOLOGY</span>
+          <h2 id="concept-modal-title">What does "-punk" mean here?</h2>
+        </div>
+        <button id="close-modal-btn" class="card-close-btn" aria-label="Close brief">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div id="concept-modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="./vendor/maplibre-gl.js"></script>
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
