@@ -1,16 +1,16 @@
 {
   "meta": {
-    "schemaVersion": "3.0",
-    "note": "Concise editorial copy and dynamic regional tweak lore for PunkWorld 2060."
+    "schemaVersion": "4.0",
+    "note": "Concise editorial copy and dynamic regional tweak lore for PunkWorld 2060 (v4.0 First-Principles Empirical)."
   },
   "concept": {
     "title": "The Punk World of 2060",
-    "subtitle": "197 nations and 34 breakout cities mapped across three 2060 futures.",
+    "subtitle": "197 nations and 33 breakout cities mapped across three 2060 futures.",
     "whyPunkHeading": "What does \"-punk\" mean?",
     "whyPunkShort": "\"-punk\" maps how a society's core technology, energy, and limits shape daily human life.",
     "whyPunkBody": [
       "Born from 1980s cyberpunk, the \"-punk\" suffix evolved into a shorthand for civilization archetypes. The prefix names the material engine—solar grids, automation, biotech, scarcity, or concrete—while \"-punk\" asks what street-level life feels like inside it.",
-      "This v3.0 atlas projects 197 nations and 60 global metros from 18 empirical datasets across 35-year trajectories (aging, safety, inequality, energy, R&D) in three 2060 worlds: Baseline, Optimistic, and Pessimistic."
+      "This v4.0 first-principles atlas projects 197 nations and 60 global metros from 28 live empirical indicators (IMF debt & fiscal balance, UN WPP 2060 demographics, Ember kWh/renewables + 10Y slopes, UNESCO R&D, and 2026 ND-GAIN climate data) across Baseline, Optimistic, and Pessimistic futures."
     ],
     "howToRead": [
       "Countries are colored by their #1 2060 genre (muted until hovered, filtered, or selected).",
@@ -104,7 +104,7 @@
         "shadow": "Deferred maintenance, heat friction, uneven upgrades."
       },
       "mediaRefs": ["The Expanse", "Children of Men"],
-      "exemplars2060": ["India", "Russia", "Egypt", "Maldives", "Pyongyang"],
+      "exemplars2060": ["France", "Italy", "Japan", "USA", "India"],
       "loreStatus": "v3-dynamic"
     },
     {
@@ -254,7 +254,7 @@
       "image": "./assets/vibes/biopunk.jpg",
       "caption": "Twilight longevity district: clinical glass towers with glowing algae facades.",
       "tagline": "Living engineering, longevity, and synthetic bio.",
-      "summary": "Leads 6 aging R&D nations in Baseline—and 17 in Optimistic 2060—where longevity clinics and bio-labs anchor daily life.",
+      "summary": "Leads South Korea (34%) and biotech outlier cities in Baseline—expanding to 8 aging R&D nations in Optimistic 2060.",
       "dayIn2060": "Algae-bioreactor glass glows soft lime at dusk as 75-year-olds step out of routine cellular-repair clinics.",
       "keywords": ["Longevity", "Algae Facades", "Aging R&D Hubs"],
       "vibe": {
@@ -274,7 +274,7 @@
         "shadow": "Bioethical divides and unequal access to upgrades."
       },
       "mediaRefs": ["Gattaca", "Songdo / Basel Bio-Hubs"],
-      "exemplars2060": ["South Korea (37%)", "Finland (35%)", "Sweden (32%)", "Germany (30%)", "Boston (42%)"],
+      "exemplars2060": ["South Korea (34%)", "Singapore (27%)", "Switzerland (20%)", "Boston (42%)", "Shanghai (35%)"],
       "loreStatus": "v3-dynamic"
     }
   ],

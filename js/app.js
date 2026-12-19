@@ -1551,14 +1551,32 @@ function openCountryInspector(rec) {
       `;
     }
 
-    // METRICS tab (v3 empirical snapshot + 35-year 2060 trajectory deltas)
-    const baseFv = state.baselineByIso.get(rec.iso3)?.factors_v3 || rec.factors_v3 || rec.factors_v2_1 || {};
+    // METRICS tab (v4.0 first-principles empirical snapshot + UN 2060 / IMF / ND-GAIN)
+    const baseFv = state.baselineByIso.get(rec.iso3)?.factors_v4 || state.baselineByIso.get(rec.iso3)?.factors_v3 || rec.factors_v4 || rec.factors_v2_1 || {};
     const ageDisplay =
       emp.median_age !== undefined && baseFv.median_age_2060 !== undefined
         ? `${fmtNum(emp.median_age, 1)} → ${fmtNum(baseFv.median_age_2060, 1)} yrs`
         : emp.median_age !== undefined
           ? `${fmtNum(emp.median_age, 1)} yrs`
           : '—';
+    const kwhTrend =
+      emp.kwh_cagr_10y !== undefined
+        ? ` <small style="color:${emp.kwh_cagr_10y >= 0.5 ? '#4ade80' : emp.kwh_cagr_10y <= -0.5 ? '#fb7185' : 'var(--text-muted)'};">(${emp.kwh_cagr_10y >= 0 ? '+' : ''}${fmtNum(emp.kwh_cagr_10y, 1)}%/y)</small>`
+        : '';
+    const debtDisplay =
+      emp.debt_gdp !== undefined
+        ? `${fmtNum(emp.debt_gdp, 0)}%${emp.fiscal_balance_gdp !== undefined ? ` <small style="color:${emp.fiscal_balance_gdp >= 0 ? '#4ade80' : emp.fiscal_balance_gdp <= -4 ? '#fb7185' : 'var(--text-muted)'};">(${emp.fiscal_balance_gdp >= 0 ? '+' : ''}${fmtNum(emp.fiscal_balance_gdp, 1)}% bal)</small>` : ''}`
+        : '—';
+    const rdDisplay =
+      emp.rd_gdp !== undefined
+        ? `${fmtNum(emp.rd_gdp, 2)}% GDP`
+        : emp.researchers_pm !== undefined
+          ? `${fmtNum(emp.researchers_pm, 0)} /M`
+          : '—';
+    const ndDisplay =
+      emp.nd_gain_vuln !== undefined && emp.nd_gain_ready !== undefined
+        ? `V ${fmtNum(emp.nd_gain_vuln, 2)} · R ${fmtNum(emp.nd_gain_ready, 2)}`
+        : '—';
     const ordDelta = baseFv.safety_delta_2060;
     const ordDeltaHtml =
       ordDelta !== undefined
@@ -1566,14 +1584,15 @@ function openCountryInspector(rec) {
         : '—';
     return `
       <div class="tele-row"><span class="tele-k">GDP / Capita</span><span class="tele-v">${emp.gdp_ppp ? '$' + fmtNum(emp.gdp_ppp, 0) : '—'}</span></div>
-      <div class="tele-row"><span class="tele-k">Power / Cap</span><span class="tele-v">${emp.kwh_per_cap ? fmtNum(emp.kwh_per_cap, 0) + ' kWh' : '—'}</span></div>
-      <div class="tele-row"><span class="tele-k">Broadband</span><span class="tele-v">${emp.broadband_100 !== undefined ? fmtNum(emp.broadband_100, 1) + ' /100' : '—'}</span></div>
+      <div class="tele-row"><span class="tele-k">Power / Cap</span><span class="tele-v">${emp.kwh_per_cap ? fmtNum(emp.kwh_per_cap, 0) + ' kWh' + kwhTrend : '—'}</span></div>
+      <div class="tele-row"><span class="tele-k">Debt / Fiscal</span><span class="tele-v">${debtDisplay}</span></div>
       <div class="tele-row"><span class="tele-k">Renewables</span><span class="tele-v">${emp.renew_elec !== undefined ? fmtNum(emp.renew_elec, 1) + '%' : '—'} ${emp.renew_elec !== undefined ? renderTickMeter(emp.renew_elec, '#22c55e', 10) : ''}</span></div>
       <div class="tele-row"><span class="tele-k">Homicide</span><span class="tele-v">${emp.homicide !== undefined ? fmtNum(emp.homicide, 1) + ' /100k' : '—'}</span></div>
       <div class="tele-row"><span class="tele-k">35Y Order Δ</span><span class="tele-v">${ordDeltaHtml}</span></div>
       <div class="tele-row"><span class="tele-k">Gini Index</span><span class="tele-v">${emp.gini !== undefined ? fmtNum(emp.gini, 2) : '—'}</span></div>
-      <div class="tele-row"><span class="tele-k">Age 23→60</span><span class="tele-v">${ageDisplay}</span></div>
-      <div class="tele-row"><span class="tele-k">R&D Density</span><span class="tele-v">${emp.researchers_pm !== undefined ? fmtNum(emp.researchers_pm, 0) + ' /M' : '—'}</span></div>
+      <div class="tele-row"><span class="tele-k">UN Age 23→60</span><span class="tele-v">${ageDisplay}</span></div>
+      <div class="tele-row"><span class="tele-k">R&amp;D Intensity</span><span class="tele-v">${rdDisplay}</span></div>
+      <div class="tele-row"><span class="tele-k">ND-GAIN 2026</span><span class="tele-v">${ndDisplay}</span></div>
     `;
   };
 
@@ -2164,7 +2183,7 @@ const LIVE_PRESETS = {
 
 function scoreCountryForRelocation(rec) {
   const base = state.baselineByIso.get(rec.iso3) || rec;
-  const f = rec.factors_scenario || rec.factors_v3 || rec.factors_v2_1 || base.factors_v3 || base.factors_v2_1 || {};
+  const f = rec.factors_scenario || rec.factors_v4 || rec.factors_v3 || rec.factors_v2_1 || base.factors_v4 || base.factors_v2_1 || {};
   const emp = base.empirical_snapshot || {};
   const cr = state.liveCriteria;
 
