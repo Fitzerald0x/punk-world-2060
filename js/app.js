@@ -45,6 +45,8 @@ const state = {
   forecast: null,
   styles: null,
   citiesMeta: null,
+  worldCities: [],
+  worldCityByName: new Map(),
   rawWorldGeo: null,
   rawMicroGeo: null,
   countryByIso: new Map(),
@@ -52,6 +54,7 @@ const state = {
   genreById: new Map(),
   countryCenterByIso: new Map(),
   outlierCities: [],
+  selectedCityIsOutlier: false,
   globalStats: null,
   map: null,
   isGlobe: true,
@@ -179,7 +182,7 @@ function createSquareReticleIcon(accentHex) {
 }
 
 async function loadAllData() {
-  const [baseline, optA, optB, styles, worldGeo, microGeo, citiesMeta] = await Promise.all([
+  const [baseline, optA, optB, styles, worldGeo, microGeo, citiesMeta, worldCities] = await Promise.all([
     fetch(SCENARIO_META.baseline.url).then((r) => r.json()),
     fetch(SCENARIO_META.option_a.url).then((r) => r.json()),
     fetch(SCENARIO_META.option_b.url).then((r) => r.json()),
@@ -187,11 +190,14 @@ async function loadAllData() {
     fetch('./data/world-countries.geojson').then((r) => r.json()),
     fetch('./data/microstates.geojson').then((r) => r.json()),
     fetch('./data/cities.json').then((r) => r.json()),
+    fetch('./data/world-cities.json').then((r) => r.json()),
   ]);
 
   state.scenarios = { baseline, option_a: optA, option_b: optB };
   state.styles = styles;
   state.citiesMeta = citiesMeta;
+  state.worldCities = worldCities;
+  state.worldCityByName = new Map(worldCities.map((c) => [c.city.toLowerCase(), c]));
   state.rawWorldGeo = worldGeo;
   state.rawMicroGeo = microGeo;
 
@@ -341,11 +347,39 @@ function buildGeoForScenario(scenarioKey) {
   state.outlierCities = outliers;
   state.globalStats = computeGlobalStats();
 
+  // Build non-outlier Major World Cities GeoJSON (excludes cities already rendered as Outliers)
+  const outlierNames = new Set(outliers.map((o) => o.city));
+  const majorCityFeatures = [];
+  for (const mc of state.worldCities) {
+    if (outlierNames.has(mc.city)) continue;
+    const hostRec = state.countryByIso.get(mc.iso3);
+    if (!hostRec) continue;
+    const g = state.genreById.get(hostRec.main_genre);
+    majorCityFeatures.push({
+      type: 'Feature',
+      properties: {
+        city: mc.city,
+        metro_name: mc.metro_name,
+        iso3: mc.iso3,
+        country: hostRec.country,
+        main_genre: hostRec.main_genre,
+        main_pct: hostRec.main_pct,
+        area_km2: mc.area_km2,
+        pop_2060_m: mc.pop_2060_m,
+        tier: mc.pop_2026_m >= 9.0 ? 1 : mc.pop_2026_m >= 4.0 ? 2 : 3,
+        color: g ? g.color : '#a1a1aa',
+        label: mc.city.toUpperCase(),
+      },
+      geometry: { type: 'Point', coordinates: [mc.lon, mc.lat] },
+    });
+  }
+
   return {
     worldGeo: { type: 'FeatureCollection', features: worldFeatures },
     microGeo: { type: 'FeatureCollection', features: microFeatures },
     cityPointsGeo: { type: 'FeatureCollection', features: cityPointFeatures },
     cityPolysGeo: { type: 'FeatureCollection', features: cityPolyFeatures },
+    majorCitiesGeo: { type: 'FeatureCollection', features: majorCityFeatures },
   };
 }
 
@@ -553,6 +587,7 @@ function switchScenario(scenarioKey, skipHash = false) {
     state.map.getSource('microstates')?.setData(geo.microGeo);
     state.map.getSource('cityPolys')?.setData(geo.cityPolysGeo);
     state.map.getSource('cityPoints')?.setData(geo.cityPointsGeo);
+    state.map.getSource('majorCities')?.setData(geo.majorCitiesGeo);
   }
 
   hydrateHeaderAndBrief();
@@ -564,10 +599,15 @@ function switchScenario(scenarioKey, skipHash = false) {
   const stack = document.getElementById('tactical-stack');
   if (!stack.classList.contains('hidden')) {
     if (state.selectedCity) {
-      const updatedCity = state.outlierCities.find((c) => c.city === state.selectedCity);
-      if (updatedCity) openCityInspector(updatedCity);
-      else if (state.selectedIso && state.countryByIso.has(state.selectedIso)) {
-        openCountryInspector(state.countryByIso.get(state.selectedIso));
+      const updatedOutlier = state.outlierCities.find((c) => c.city === state.selectedCity);
+      if (updatedOutlier) {
+        openCityInspector(updatedOutlier);
+      } else {
+        const majorMeta = state.worldCityByName.get(state.selectedCity.toLowerCase());
+        if (majorMeta) openMajorCityInspector(majorMeta);
+        else if (state.selectedIso && state.countryByIso.has(state.selectedIso)) {
+          openCountryInspector(state.countryByIso.get(state.selectedIso));
+        }
       }
     } else if (state.selectedIso && state.countryByIso.has(state.selectedIso)) {
       openCountryInspector(state.countryByIso.get(state.selectedIso));
@@ -632,6 +672,7 @@ function initMap(geo) {
       microstates: { type: 'geojson', data: geo.microGeo },
       cityPolys: { type: 'geojson', data: geo.cityPolysGeo },
       cityPoints: { type: 'geojson', data: geo.cityPointsGeo },
+      majorCities: { type: 'geojson', data: geo.majorCitiesGeo },
       openfreemap: {
         type: 'vector',
         url: 'https://tiles.openfreemap.org/planet',
@@ -849,6 +890,68 @@ function initMap(geo) {
           'text-halo-width': 1.5,
         },
       },
+      // Non-Outlier Major World Cities (subtle monochrome tactical nodes, zero clutter)
+      {
+        id: 'major-cities-hit',
+        type: 'circle',
+        source: 'majorCities',
+        paint: {
+          'circle-radius': 11,
+          'circle-opacity': 0,
+        },
+      },
+      {
+        id: 'major-cities-dots',
+        type: 'circle',
+        source: 'majorCities',
+        paint: {
+          'circle-color': '#e4e4e7',
+          'circle-radius': [
+            'interpolate', ['linear'], ['zoom'],
+            1.5, ['case', ['==', ['get', 'tier'], 1], 2.1, 1.3],
+            5, ['case', ['==', ['get', 'tier'], 1], 3.4, 2.5],
+            10, 4.2,
+          ],
+          'circle-stroke-color': '#09090b',
+          'circle-stroke-width': 1.1,
+          'circle-opacity': [
+            'interpolate', ['linear'], ['zoom'],
+            1.2, ['case', ['==', ['get', 'tier'], 1], 0.72, 0.32],
+            3.5, 0.82,
+            10, 0.92,
+          ],
+        },
+      },
+      {
+        id: 'major-cities-labels',
+        type: 'symbol',
+        source: 'majorCities',
+        minzoom: 3.1,
+        layout: {
+          'text-field': ['get', 'label'],
+          'text-font': ['Noto Sans Regular'],
+          'text-size': ['interpolate', ['linear'], ['zoom'], 3.1, 8.5, 8, 10.5],
+          'text-letter-spacing': 0.08,
+          'text-offset': [0, 0.95],
+          'text-anchor': 'top',
+          'text-optional': true,
+        },
+        paint: {
+          'text-color': 'rgba(212, 212, 216, 0.76)',
+          'text-halo-color': '#09090b',
+          'text-halo-width': 1.6,
+        },
+      },
+      // Forgiving invisible hit target behind every Outlier City square reticle
+      {
+        id: 'city-outlier-hit',
+        type: 'circle',
+        source: 'cityPoints',
+        paint: {
+          'circle-radius': 15,
+          'circle-opacity': 0,
+        },
+      },
       // Tactical Square Reticle Markers for Outlier Cities (matching IUH-305-NYC □)
       {
         id: 'city-beacon-reticles',
@@ -988,8 +1091,9 @@ function wireMapInteractions(map) {
   const tooltip = document.getElementById('map-tooltip');
 
   map.on('mousemove', (e) => {
+    // Priority 1: Outlier City (forgiving hit circle + square reticle + metro polygon)
     const cityHits = map.queryRenderedFeatures(e.point, {
-      layers: ['city-beacon-reticles', 'city-metro-fill'],
+      layers: ['city-beacon-reticles', 'city-outlier-hit', 'city-metro-fill'],
     });
     if (cityHits.length > 0) {
       map.getCanvas().style.cursor = 'pointer';
@@ -1000,14 +1104,40 @@ function wireMapInteractions(map) {
         `
         <div class="tt-head">
           <span class="tt-title">${escapeHtml(props.city)}</span>
-          <span style="color:${props.color};font-weight:600;">+${props.delta_pp}PP</span>
+          <span style="color:${props.color};font-weight:600;">OUTLIER +${props.delta_pp}PP</span>
         </div>
         <div class="tt-sub">${escapeHtml(props.metro_name)} · ${escapeHtml(props.country)}</div>
         <div class="tt-genre-row" style="color:${props.color};">
           <span class="status-dot" style="background:${props.color};color:${props.color};"></span>
           ${escapeHtml(props.main_genre.toUpperCase())} (${props.main_pct}%)
         </div>
-        <div class="tt-extra">${fmtNum(props.area_km2)} KM² METRO · CLICK FOR 3D SKYLINE</div>
+        <div class="tt-extra">${fmtNum(props.area_km2)} KM² METRO · CLICK FOR CITY DATA & 3D SKYLINE</div>
+        `
+      );
+      return;
+    }
+
+    // Priority 2: Non-Outlier Major World City
+    const majorHits = map.queryRenderedFeatures(e.point, {
+      layers: ['major-cities-dots', 'major-cities-hit'],
+    });
+    if (majorHits.length > 0) {
+      map.getCanvas().style.cursor = 'pointer';
+      const props = majorHits[0].properties;
+      clearHoverCountry();
+      showTooltip(
+        e.point,
+        `
+        <div class="tt-head">
+          <span class="tt-title">${escapeHtml(props.city)}</span>
+          <span class="tt-sub">MAJOR CITY</span>
+        </div>
+        <div class="tt-sub">${escapeHtml(props.metro_name)} · ${escapeHtml(props.country)}</div>
+        <div class="tt-genre-row" style="color:${props.color};">
+          <span class="status-dot" style="background:${props.color};color:${props.color};"></span>
+          ${escapeHtml(props.main_genre.toUpperCase())} (${props.main_pct}% · ALIGNED)
+        </div>
+        <div class="tt-extra">${fmtNum(props.area_km2)} KM² · ${props.pop_2060_m}M POP (2060) · CLICK TO INSPECT</div>
         `
       );
       return;
@@ -1065,8 +1195,9 @@ function wireMapInteractions(map) {
   });
 
   map.on('click', (e) => {
+    // Priority 1: Outlier City (always clickable specifically for its city data!)
     const cityHits = map.queryRenderedFeatures(e.point, {
-      layers: ['city-beacon-reticles', 'city-metro-fill'],
+      layers: ['city-beacon-reticles', 'city-outlier-hit', 'city-metro-fill'],
     });
     if (cityHits.length > 0) {
       const name = cityHits[0].properties.city;
@@ -1074,6 +1205,20 @@ function wireMapInteractions(map) {
       if (cityObj) {
         openCityInspector(cityObj);
         if (map.getZoom() < 8.5) flyToOutlierCity(cityObj, 12.2, 50);
+        return;
+      }
+    }
+
+    // Priority 2: Major World City (Non-Outlier)
+    const majorHits = map.queryRenderedFeatures(e.point, {
+      layers: ['major-cities-dots', 'major-cities-hit'],
+    });
+    if (majorHits.length > 0) {
+      const name = majorHits[0].properties.city;
+      const majorMeta = state.worldCityByName.get(name.toLowerCase());
+      if (majorMeta) {
+        openMajorCityInspector(majorMeta);
+        if (map.getZoom() < 8.5) flyToOutlierCity(majorMeta, 12.2, 50);
         return;
       }
     }
@@ -1576,6 +1721,109 @@ function openCityInspector(cityObj) {
   requestAnimationFrame(updateLeaderLine);
 }
 
+function openMajorCityInspector(cityMeta) {
+  const rec = state.countryByIso.get(cityMeta.iso3);
+  if (!rec) return;
+
+  // If this city is actually an outlier in the active scenario, route to full Outlier City card!
+  const asOutlier = state.outlierCities.find((o) => o.city === cityMeta.city);
+  if (asOutlier) {
+    openCityInspector(asOutlier);
+    return;
+  }
+
+  state.selectedCity = cityMeta.city;
+  setSelectedCountryOutline(cityMeta.iso3);
+  state.targetLngLat = [cityMeta.lon, cityMeta.lat];
+
+  document.getElementById('tactical-stack').classList.remove('hidden');
+  document.getElementById('tele-location-text').textContent = `${cityMeta.city.toUpperCase()}, ${cityMeta.iso3}`;
+
+  const g = state.genreById.get(rec.main_genre);
+  const visual = getVisualFor(rec.main_genre, rec.regional_modifier);
+  const probs = Object.entries(rec.probabilities).sort((a, b) => b[1] - a[1]);
+
+  document.getElementById('inspector-breadcrumb').innerHTML = `
+    <button id="back-to-country-btn" class="breadcrumb-link">← ${escapeHtml(rec.country)}</button>
+    <span>//</span><span>MAJOR CITY</span>
+  `;
+
+  const body = document.getElementById('inspector-body');
+  body.innerHTML = `
+    <div class="card-media-frame" data-open-vibe="${escapeHtml(g.id)}" data-open-mod="${escapeHtml(rec.regional_modifier || '')}">
+      <img src="${escapeHtml(visual.src)}" alt="${escapeHtml(visual.label)} 2060 visual" />
+      <span class="media-corner-tag">${visual.isRegional ? escapeHtml(rec.regional_modifier) : escapeHtml(g.shortName)}</span>
+      <button class="media-details-btn" type="button">Details ↗</button>
+    </div>
+
+    <div class="card-id-row">
+      <span class="status-badge" style="color:${g.color};">
+        <span class="status-dot" style="background:${g.color};color:${g.color};"></span>
+        ${escapeHtml(rec.main_genre)}
+      </span>
+      <span class="card-entity-name">${escapeHtml(cityMeta.city)}</span>
+    </div>
+    <div class="card-sub-meta">${escapeHtml(cityMeta.metro_name)} · ${fmtNum(cityMeta.area_km2)} KM²</div>
+
+    <div class="card-scroll-body">
+      <div class="flip-pill" style="border-color:rgba(255,255,255,0.2);color:#d4d4d8;">
+        ◎ ALIGNED WITH ${escapeHtml(rec.country.toUpperCase())} (&lt;20PP VARIANCE)
+      </div>
+      <div class="tele-row">
+        <span class="tele-k">Metro Pop</span>
+        <span class="tele-v">${cityMeta.pop_2026_m}M → ${cityMeta.pop_2060_m}M</span>
+      </div>
+      <div class="tele-row">
+        <span class="tele-k">Modifier</span>
+        <span class="tele-v">${escapeHtml(rec.regional_modifier || '—')}</span>
+      </div>
+      <div style="height:1px;background:var(--line-hair);margin:2px 0;"></div>
+      ${probs
+        .map(([gName, val]) => {
+          const gObj = state.genreById.get(gName);
+          return `
+            <div class="tele-row">
+              <span class="tele-k">${escapeHtml(gObj.shortName)}</span>
+              <span class="tele-v">
+                <span>${val}%</span>
+                ${renderTickMeter(val, gObj.color, 11)}
+              </span>
+            </div>
+          `;
+        })
+        .join('')}
+      <button id="fly-3d-skyline-btn" class="tactical-action-btn" style="margin-top:4px;">
+        <span>3D EXTRUDED SKYLINE (Z14.5)</span>
+        <span>↗</span>
+      </button>
+    </div>
+  `;
+
+  document.getElementById('confidence-widget').innerHTML = renderLargeTickWidget(
+    rec.main_pct,
+    g.color,
+    `ALIGNED METRO // TRACKS ${rec.country.toUpperCase()} (${rec.main_genre} ${rec.main_pct}%)`
+  );
+
+  body.querySelector('[data-open-vibe]')?.addEventListener('click', (e) => {
+    const el = e.currentTarget;
+    openGallery(el.dataset.openVibe, el.dataset.openMod || null);
+  });
+
+  document.getElementById('back-to-country-btn')?.addEventListener('click', () => {
+    openCountryInspector(rec);
+    flyToCountry(rec.iso3);
+  });
+
+  document.getElementById('fly-3d-skyline-btn')?.addEventListener('click', () => {
+    flyToOutlierCity(cityMeta, 14.5, 58);
+  });
+
+  renderDock();
+  syncUrlHash();
+  requestAnimationFrame(updateLeaderLine);
+}
+
 function closeInspector() {
   document.getElementById('tactical-stack').classList.add('hidden');
   state.selectedCity = null;
@@ -1635,6 +1883,12 @@ function restoreFromUrlHash() {
     if (cityObj) {
       openCityInspector(cityObj);
       flyToOutlierCity(cityObj, 12.6, 52);
+    } else {
+      const majorMeta = state.worldCityByName.get(cityParam.toLowerCase());
+      if (majorMeta) {
+        openMajorCityInspector(majorMeta);
+        flyToOutlierCity(majorMeta, 12.6, 52);
+      }
     }
   } else if (isoParam) {
     const rec = state.countryByIso.get(isoParam.toUpperCase());
@@ -1733,16 +1987,37 @@ function stopSpin() {
 let searchItems = [];
 
 function rebuildSearchItems() {
+  const outlierNames = new Set(state.outlierCities.map((o) => o.city));
+  const majorItems = [];
+  for (const mc of state.worldCities) {
+    if (outlierNames.has(mc.city)) continue;
+    const rec = state.countryByIso.get(mc.iso3);
+    if (!rec) continue;
+    const g = state.genreById.get(rec.main_genre);
+    majorItems.push({
+      type: 'major_city',
+      name: mc.city,
+      sub: `${rec.country} · CITY (${mc.pop_2060_m}M)`,
+      genre: rec.main_genre,
+      badge: `CITY · ${g.shortName.toUpperCase()}`,
+      color: g.color,
+      ref: mc,
+      search: `${mc.city} ${mc.metro_name} ${rec.country}`.toLowerCase(),
+    });
+  }
+
   searchItems = [
     ...state.outlierCities.map((o) => ({
       type: 'city',
       name: o.city,
       sub: `${o.country} · OUTLIER +${o.delta_pp}PP`,
       genre: o.main_genre,
+      badge: `OUTLIER +${o.delta_pp}PP`,
       color: o.color,
       ref: o,
       search: `${o.city} ${o.metro_name} ${o.country}`.toLowerCase(),
     })),
+    ...majorItems,
     ...state.forecast.countries.map((c) => {
       const g = state.genreById.get(c.main_genre);
       return {
@@ -1750,6 +2025,7 @@ function rebuildSearchItems() {
         name: c.country,
         sub: `${c.continent} · ${c.main_pct}%`,
         genre: c.main_genre,
+        badge: g.shortName.toUpperCase(),
         color: g.color,
         ref: c,
         search: `${c.country} ${c.iso3} ${c.continent} ${c.main_genre}`.toLowerCase(),
@@ -1769,7 +2045,16 @@ function initSearch() {
       box.classList.add('hidden');
       return;
     }
-    const matches = searchItems.filter((it) => it.search.includes(q)).slice(0, 10);
+    const matches = searchItems
+      .filter((it) => it.search.includes(q))
+      .sort((a, b) => {
+        const aPre = a.name.toLowerCase().startsWith(q) ? 0 : 1;
+        const bPre = b.name.toLowerCase().startsWith(q) ? 0 : 1;
+        if (aPre !== bPre) return aPre - bPre;
+        const rank = { city: 0, major_city: 1, country: 2 };
+        return rank[a.type] - rank[b.type];
+      })
+      .slice(0, 12);
     if (!matches.length) {
       box.innerHTML = `<div style="padding:9px;font-family:var(--font-mono);font-size:0.7rem;color:var(--text-muted);">NO TARGET MATCH</div>`;
       box.classList.remove('hidden');
@@ -1788,7 +2073,7 @@ function initSearch() {
             <div class="search-item-sub">${escapeHtml(m.sub)}</div>
           </div>
         </div>
-        <span class="search-item-tag" style="color:${m.color};">${escapeHtml(m.genre.toUpperCase())}</span>
+        <span class="search-item-tag" style="color:${m.color};">${escapeHtml(m.badge)}</span>
       `;
       btn.addEventListener('click', () => {
         box.classList.add('hidden');
@@ -1796,6 +2081,9 @@ function initSearch() {
         if (m.type === 'city') {
           flyToOutlierCity(m.ref, 12.2, 50);
           openCityInspector(m.ref);
+        } else if (m.type === 'major_city') {
+          flyToOutlierCity(m.ref, 12.2, 50);
+          openMajorCityInspector(m.ref);
         } else {
           flyToCountry(m.ref.iso3);
           openCountryInspector(m.ref);
