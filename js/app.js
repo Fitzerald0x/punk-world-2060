@@ -422,10 +422,6 @@ function computeGlobalStats() {
 
 function hydrateHeaderAndBrief() {
   const { concept } = state.styles;
-  const scMeta = SCENARIO_META[state.activeScenario];
-
-  document.getElementById('dataset-badge').textContent =
-    `${scMeta.short} // 197 · ${state.outlierCities.length}`;
   document.getElementById('outlier-count-pill').textContent = String(state.outlierCities.length);
 
   document.getElementById('concept-modal-title').textContent = concept.whyPunkHeading;
@@ -458,11 +454,6 @@ function renderDock() {
   document.querySelectorAll('.dock-tab').forEach((t) => {
     t.classList.toggle('active', t.dataset.dock === state.activeDock);
   });
-
-  // Sync left rail active states
-  document.getElementById('rail-vibes').classList.toggle('active', state.activeDock === 'vibes' && state.mapMode === 'dominant');
-  document.getElementById('rail-outliers').classList.toggle('active', state.activeDock === 'outliers');
-  document.getElementById('rail-heatmap').classList.toggle('active', state.mapMode === 'heatmap' || state.activeDock === 'heatmap');
 
   if (state.activeDock === 'split') {
     trackPanel.classList.add('hidden');
@@ -1048,13 +1039,7 @@ function initMap(geo) {
 }
 
 function updateZoomTelemetry() {
-  if (!state.map) return;
-  const z = state.map.getZoom();
-  const mode = z >= 11.2 ? '3D' : z >= 5.5 ? 'METRO' : 'ORBIT';
-  document.getElementById('tele-zoom').innerHTML = `
-    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></svg>
-    <span>2060 · ${mode} Z${z.toFixed(1)}</span>
-  `;
+  // Compact HUD: no persistent zoom pill clutter
 }
 
 /* ================= LIVE SVG LEADER LINE ================= */
@@ -1330,17 +1315,8 @@ function clearGenreFilter() {
 function updateFilterBanner() {
   const banner = document.getElementById('filter-banner');
   const txt = document.getElementById('filter-banner-text');
-  if (state.liveFinderOpen) {
-    banner.classList.remove('hidden');
-    banner.style.borderColor = '#22c55e';
-    txt.innerHTML = `<span style="color:#22c55e;">●</span> LIVE 2060 MATCH`;
-    return;
-  }
-  if (state.showFlippedOnly && state.activeScenario !== 'baseline') {
-    const sc = SCENARIO_META[state.activeScenario];
-    banner.classList.remove('hidden');
-    banner.style.borderColor = sc.accent;
-    txt.innerHTML = `<span style="color:${sc.accent};">◈</span> ${state.flippedCount} FLIPPED`;
+  if (state.liveFinderOpen || (state.showFlippedOnly && state.activeScenario !== 'baseline')) {
+    banner.classList.add('hidden');
     return;
   }
   if (!state.selectedGenre) {
@@ -1476,7 +1452,6 @@ function openCountryInspector(rec) {
   state.targetLngLat = centerInfo ? centerInfo.center : null;
 
   document.getElementById('tactical-stack').classList.remove('hidden');
-  document.getElementById('tele-location-text').textContent = `${rec.country.toUpperCase()} · ${rec.iso3}`;
 
   const g = state.genreById.get(rec.main_genre);
   const visual = getVisualFor(rec.main_genre, rec.regional_modifier, rec.iso3);
@@ -1661,7 +1636,6 @@ function openCityInspector(cityObj) {
   state.targetLngLat = [cityObj.lon, cityObj.lat];
 
   document.getElementById('tactical-stack').classList.remove('hidden');
-  document.getElementById('tele-location-text').textContent = `${cityObj.city.toUpperCase()}, ${cityObj.iso3}`;
 
   const g = state.genreById.get(cityObj.main_genre);
   const hostG = state.genreById.get(cityObj.country_main_genre);
@@ -1769,7 +1743,6 @@ function openMajorCityInspector(cityMeta) {
   state.targetLngLat = [cityMeta.lon, cityMeta.lat];
 
   document.getElementById('tactical-stack').classList.remove('hidden');
-  document.getElementById('tele-location-text').textContent = `${cityMeta.city.toUpperCase()}, ${cityMeta.iso3}`;
 
   const g = state.genreById.get(rec.main_genre);
   const visual = getVisualFor(rec.main_genre, rec.regional_modifier, rec.iso3);
@@ -1863,7 +1836,6 @@ function closeInspector() {
   state.selectedCity = null;
   state.targetLngLat = null;
   setSelectedCountryOutline(null);
-  document.getElementById('tele-location-text').textContent = 'ORBIT';
   hideLeaderLine();
   renderDock();
   syncUrlHash();
@@ -2603,45 +2575,21 @@ function wireControls() {
     openGallery(state.selectedGenre || 'Post-Cyberpunk');
   });
 
-  // Slim Left Icon Rail
-  document.getElementById('rail-reset').addEventListener('click', () => {
+  // Single brand logo resets orbit
+  document.getElementById('brand-reset-btn')?.addEventListener('click', () => {
     stopSpin();
     closeAllModals();
     state.map?.flyTo({ center: [16, 20], zoom: 1.9, pitch: 0, bearing: 0, duration: 1200 });
   });
-  document.getElementById('rail-vibes').addEventListener('click', () => {
-    state.mapMode = 'dominant';
-    openDockTab('vibes');
-    applyMapColoring();
-  });
-  document.getElementById('rail-outliers').addEventListener('click', () => openDockTab('outliers'));
-  document.getElementById('rail-heatmap').addEventListener('click', () => {
-    openDockTab('heatmap');
-    if (!state.selectedGenre) selectGenre('Post-Cyberpunk', true);
-    else {
-      state.mapMode = 'heatmap';
-      updateFilterBanner();
-      applyMapColoring();
-      renderDock();
-    }
-  });
-  document.getElementById('rail-live')?.addEventListener('click', () => {
-    if (state.liveFinderOpen) closeLiveFinder();
-    else openLiveFinder();
-  });
-  document.getElementById('rail-gallery').addEventListener('click', () => openGallery(state.selectedGenre || 'Post-Cyberpunk'));
-  document.getElementById('rail-brief').addEventListener('click', () => {
-    document.getElementById('concept-modal').classList.remove('hidden');
-    setNavActive('nav-brief');
-  });
-  document.getElementById('rail-projection').addEventListener('click', (e) => {
+  document.getElementById('rail-projection')?.addEventListener('click', (e) => {
     if (!state.map) return;
     state.isGlobe = !state.isGlobe;
     state.map.setProjection({ type: state.isGlobe ? 'globe' : 'mercator' });
+    e.currentTarget.textContent = state.isGlobe ? '3D' : '2D';
     e.currentTarget.classList.toggle('active', state.isGlobe);
     requestAnimationFrame(updateLeaderLine);
   });
-  document.getElementById('rail-spin').addEventListener('click', () => {
+  document.getElementById('rail-spin')?.addEventListener('click', () => {
     if (state.isSpinning) stopSpin();
     else startSpin();
   });

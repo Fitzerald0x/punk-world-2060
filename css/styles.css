@@ -196,7 +196,7 @@ html, body {
 .top-hud {
   position: absolute;
   top: var(--hud-gap);
-  left: calc(var(--hud-gap) + var(--rail-w) + 12px);
+  left: var(--hud-gap);
   right: var(--hud-gap);
   height: var(--top-h);
   z-index: 34;
@@ -208,11 +208,52 @@ html, body {
 }
 
 .hud-brand {
-  display: flex;
+  display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 9px;
   min-width: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+  justify-self: start;
 }
+
+/* Bottom-Right Compact Globe Utility Stack (above MapLibre zoom controls) */
+.globe-utils {
+  position: absolute;
+  right: 14px;
+  bottom: 242px;
+  z-index: 30;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--line-hair);
+  background: rgba(13, 13, 15, 0.92);
+  transition: bottom 0.18s ease;
+}
+
+.hud-root.dock-collapsed .globe-utils {
+  bottom: 162px;
+}
+
+.util-btn {
+  width: 30px;
+  height: 30px;
+  border: none;
+  border-bottom: 1px solid var(--line-hair);
+  background: transparent;
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+.util-btn:last-child { border-bottom: none; }
+.util-btn:hover { color: #ffffff; background: rgba(255, 255, 255, 0.06); }
+.util-btn.active { color: #ffffff; background: rgba(255, 255, 255, 0.12); }
 
 .brand-diamond {
   color: #ffffff;
@@ -499,10 +540,10 @@ html, body {
 /* ================= FLOATING TACTICAL CALLOUT STACK ================= */
 .tactical-card-stack {
   position: absolute;
-  top: calc(var(--hud-gap) + var(--top-h) + 54px);
-  left: calc(var(--hud-gap) + var(--rail-w) + 28px);
-  width: 344px;
-  max-height: calc(100vh - 245px);
+  top: calc(var(--hud-gap) + var(--top-h) + 52px);
+  left: 20px;
+  width: 336px;
+  max-height: calc(100vh - 235px);
   z-index: 32;
   display: flex;
   flex-direction: column;
@@ -1133,7 +1174,7 @@ html, body {
 /* ================= BOTTOM TABBED DOCK ================= */
 .bottom-dock {
   position: absolute;
-  left: calc(var(--hud-gap) + var(--rail-w) + 12px);
+  left: var(--hud-gap);
   right: var(--hud-gap);
   bottom: var(--hud-gap);
   z-index: 33;
@@ -1662,9 +1703,8 @@ html, body {
 }
 
 @media (max-width: 1024px) {
-  .hud-brand-sub, .tele-chip { display: none; }
-  .search-wrap { width: 160px; }
-  .tactical-card-stack { width: 310px; left: calc(var(--hud-gap) + var(--rail-w) + 12px); }
+  .search-wrap { width: 165px; }
+  .tactical-card-stack { width: 310px; left: 14px; }
   .gallery-stage { grid-template-columns: 1fr; }
 }
 
