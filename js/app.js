@@ -117,8 +117,15 @@ function escapeHtml(str) {
     .replace(/"/g, '&quot;');
 }
 
-function getVisualFor(genreId, modifier) {
+function getVisualFor(genreId, modifier, iso3 = null) {
   const g = state.genreById.get(genreId);
+  const countryMap = state.styles?.countryImages || {};
+  if (iso3) {
+    const cKey = `${iso3}|${genreId}`;
+    if (countryMap[cKey]) {
+      return { src: countryMap[cKey], isRegional: true, label: `${genreId} × ${modifier || iso3}` };
+    }
+  }
   const comboMap = state.styles?.comboImages || {};
   if (modifier) {
     const key = `${genreId}|${modifier}`;
@@ -1449,7 +1456,7 @@ function openCountryInspector(rec) {
   document.getElementById('tele-location-text').textContent = `${rec.country.toUpperCase()} · ${rec.iso3}`;
 
   const g = state.genreById.get(rec.main_genre);
-  const visual = getVisualFor(rec.main_genre, rec.regional_modifier);
+  const visual = getVisualFor(rec.main_genre, rec.regional_modifier, rec.iso3);
   const probs = Object.entries(rec.probabilities).sort((a, b) => b[1] - a[1]);
   const emp = state.baselineByIso.get(rec.iso3)?.empirical_snapshot || rec.empirical_snapshot || {};
   const modDesc = state.styles.modifiers?.[rec.regional_modifier];
@@ -1635,7 +1642,7 @@ function openCityInspector(cityObj) {
 
   const g = state.genreById.get(cityObj.main_genre);
   const hostG = state.genreById.get(cityObj.country_main_genre);
-  const cityVisual = getVisualFor(cityObj.main_genre, cityObj.regional_modifier);
+  const cityVisual = getVisualFor(cityObj.main_genre, cityObj.regional_modifier, cityObj.iso3);
   const probs = Object.entries(cityObj.probabilities).sort((a, b) => b[1] - a[1]);
 
   document.getElementById('inspector-breadcrumb').innerHTML = `
@@ -1742,7 +1749,7 @@ function openMajorCityInspector(cityMeta) {
   document.getElementById('tele-location-text').textContent = `${cityMeta.city.toUpperCase()}, ${cityMeta.iso3}`;
 
   const g = state.genreById.get(rec.main_genre);
-  const visual = getVisualFor(rec.main_genre, rec.regional_modifier);
+  const visual = getVisualFor(rec.main_genre, rec.regional_modifier, rec.iso3);
   const probs = Object.entries(rec.probabilities).sort((a, b) => b[1] - a[1]);
 
   document.getElementById('inspector-breadcrumb').innerHTML = `

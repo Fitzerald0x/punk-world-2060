@@ -309,5 +309,14 @@
     "Post-Cyberpunk|Mediterranean Solarpunk": "./assets/combos/post-cyberpunk-mediterranean-solarpunk.jpg",
     "Classic Cyberpunk|Indigenous Futurism": "./assets/combos/classic-cyberpunk-indigenous-futurism.jpg",
     "Solarpunk|Nordic Eco-Minimalism": "./assets/combos/solarpunk-nordic-eco-minimalism.jpg"
+  },
+  "countryImages": {
+    "KOR|Post-Cyberpunk": "./assets/combos/kor-seoul-2060.jpg",
+    "KOR|Cyberprep": "./assets/combos/kor-seoul-2060.jpg",
+    "FRA|Post-Cyberpunk": "./assets/combos/post-cyberpunk-paris-neofuturism.jpg",
+    "BEL|Post-Cyberpunk": "./assets/combos/post-cyberpunk-paris-neofuturism.jpg",
+    "TUV|Salvagepunk": "./assets/combos/salvagepunk-pacific-atoll.jpg",
+    "KIR|Salvagepunk": "./assets/combos/salvagepunk-pacific-atoll.jpg",
+    "MHL|Salvagepunk": "./assets/combos/salvagepunk-pacific-atoll.jpg"
   }
 }
