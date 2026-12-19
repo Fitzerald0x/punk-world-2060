@@ -1551,15 +1551,28 @@ function openCountryInspector(rec) {
       `;
     }
 
-    // METRICS tab
+    // METRICS tab (v3 empirical snapshot + 35-year 2060 trajectory deltas)
+    const baseFv = state.baselineByIso.get(rec.iso3)?.factors_v3 || rec.factors_v3 || rec.factors_v2_1 || {};
+    const ageDisplay =
+      emp.median_age !== undefined && baseFv.median_age_2060 !== undefined
+        ? `${fmtNum(emp.median_age, 1)} → ${fmtNum(baseFv.median_age_2060, 1)} yrs`
+        : emp.median_age !== undefined
+          ? `${fmtNum(emp.median_age, 1)} yrs`
+          : '—';
+    const ordDelta = baseFv.safety_delta_2060;
+    const ordDeltaHtml =
+      ordDelta !== undefined
+        ? `<span style="color:${ordDelta >= 0.2 ? '#4ade80' : ordDelta <= -0.2 ? '#fb7185' : 'var(--text-primary)'};">${ordDelta >= 0 ? '+' : ''}${fmtNum(ordDelta, 2)}</span>`
+        : '—';
     return `
       <div class="tele-row"><span class="tele-k">GDP / Capita</span><span class="tele-v">${emp.gdp_ppp ? '$' + fmtNum(emp.gdp_ppp, 0) : '—'}</span></div>
       <div class="tele-row"><span class="tele-k">Power / Cap</span><span class="tele-v">${emp.kwh_per_cap ? fmtNum(emp.kwh_per_cap, 0) + ' kWh' : '—'}</span></div>
       <div class="tele-row"><span class="tele-k">Broadband</span><span class="tele-v">${emp.broadband_100 !== undefined ? fmtNum(emp.broadband_100, 1) + ' /100' : '—'}</span></div>
       <div class="tele-row"><span class="tele-k">Renewables</span><span class="tele-v">${emp.renew_elec !== undefined ? fmtNum(emp.renew_elec, 1) + '%' : '—'} ${emp.renew_elec !== undefined ? renderTickMeter(emp.renew_elec, '#22c55e', 10) : ''}</span></div>
       <div class="tele-row"><span class="tele-k">Homicide</span><span class="tele-v">${emp.homicide !== undefined ? fmtNum(emp.homicide, 1) + ' /100k' : '—'}</span></div>
+      <div class="tele-row"><span class="tele-k">35Y Order Δ</span><span class="tele-v">${ordDeltaHtml}</span></div>
       <div class="tele-row"><span class="tele-k">Gini Index</span><span class="tele-v">${emp.gini !== undefined ? fmtNum(emp.gini, 2) : '—'}</span></div>
-      <div class="tele-row"><span class="tele-k">Median Age</span><span class="tele-v">${emp.median_age !== undefined ? fmtNum(emp.median_age, 1) + ' yrs' : '—'}</span></div>
+      <div class="tele-row"><span class="tele-k">Age 23→60</span><span class="tele-v">${ageDisplay}</span></div>
       <div class="tele-row"><span class="tele-k">R&D Density</span><span class="tele-v">${emp.researchers_pm !== undefined ? fmtNum(emp.researchers_pm, 0) + ' /M' : '—'}</span></div>
     `;
   };
@@ -1772,7 +1785,7 @@ function openMajorCityInspector(cityMeta) {
 
     <div class="card-scroll-body">
       <div class="flip-pill" style="border-color:rgba(255,255,255,0.2);color:#d4d4d8;">
-        ◎ ALIGNED (&lt;20PP)
+        ◎ ALIGNED (&lt;15PP)
       </div>
       <div class="tele-row">
         <span class="tele-k">Pop</span>
@@ -2151,7 +2164,7 @@ const LIVE_PRESETS = {
 
 function scoreCountryForRelocation(rec) {
   const base = state.baselineByIso.get(rec.iso3) || rec;
-  const f = rec.factors_scenario || rec.factors_v2_1 || base.factors_v2_1 || {};
+  const f = rec.factors_scenario || rec.factors_v3 || rec.factors_v2_1 || base.factors_v3 || base.factors_v2_1 || {};
   const emp = base.empirical_snapshot || {};
   const cr = state.liveCriteria;
 
@@ -2412,15 +2425,33 @@ function openGallery(initialGenreId = 'Post-Cyberpunk', initialModifier = null) 
     const g = state.genreById.get(genreId) || state.styles.genres[0];
     const variants = getVariantsForGenre(g.id);
     const matchedVar = activeModifier ? variants.find((v) => v.modifier === activeModifier) : null;
+    const tweakKey = matchedVar ? `${g.id}|${matchedVar.modifier}` : null;
+    const tweak = tweakKey ? state.styles.tweakLore?.[tweakKey] || null : null;
     const displaySrc = matchedVar ? matchedVar.src : g.image;
     const modDesc = matchedVar ? state.styles.modifiers?.[matchedVar.modifier] : null;
     const displayCaption = matchedVar
       ? `${g.name} × ${matchedVar.modifier}: ${modDesc || g.caption}`
       : (g.caption || g.summary);
 
+    const displaySummary = tweak?.summary || g.summary;
+    const displayDay = tweak?.dayIn2060 || g.dayIn2060;
+    const displayKeywords = tweak?.keywords?.length ? tweak.keywords : g.keywords;
+    const displayCues = tweak?.visualCues?.length ? tweak.visualCues : g.visualCues;
+    const displayDrivers = tweak?.drivers2060 || g.drivers2060 || g.vibe.energyAndTech;
+    const displayTradeoffs = tweak?.tradeoffs || g.tradeoffs;
+    const displayExemplars = tweak?.exemplars2060?.length ? tweak.exemplars2060 : g.exemplars2060;
+
     const nCountries = state.globalStats?.rawCount?.[g.id] ?? 0;
     const popPct = state.globalStats?.pop?.[g.id] ?? 0;
     const scShort = SCENARIO_META[state.activeScenario].short;
+    const matchingTweakNations = matchedVar
+      ? state.forecast.countries
+          .filter((c) => c.main_genre === g.id && c.regional_modifier === matchedVar.modifier)
+          .sort((a, b) => b.main_pct - a.main_pct)
+      : [];
+    const eyebrowText = matchedVar
+      ? `${scShort} // ${matchingTweakNations.length} MATCHING ${matchingTweakNations.length === 1 ? 'NATION' : 'NATIONS'} · REGIONAL TWEAK`
+      : `${scShort} // ${nCountries} ${nCountries === 1 ? 'NATION' : 'NATIONS'} · ${popPct.toFixed(1)}% POP`;
 
     strip.innerHTML = '';
     for (const item of state.styles.genres) {
@@ -2456,54 +2487,54 @@ function openGallery(initialGenreId = 'Post-Cyberpunk', initialModifier = null) 
         </div>
         ${variantHtml}
         <p class="gallery-caption">${escapeHtml(displayCaption)}</p>
-        ${g.dayIn2060 ? `<div class="day-quote" style="--g-color:${g.color};">${escapeHtml(g.dayIn2060)}</div>` : ''}
+        ${displayDay ? `<div class="day-quote" style="--g-color:${g.color};">${escapeHtml(displayDay)}</div>` : ''}
         <button id="gallery-explore-globe" class="tactical-action-btn" style="border-color:${g.color};">
-          <span>SHOW ON GLOBE</span>
+          <span>${matchedVar && matchingTweakNations.length ? `SHOW ${escapeHtml(matchingTweakNations[0].country.toUpperCase())} ON GLOBE` : 'SHOW ON GLOBE'}</span>
           <span>→</span>
         </button>
       </div>
 
       <div class="gallery-lore-col">
         <div>
-          <span class="eyebrow" style="color:${g.color};">${escapeHtml(scShort)} // ${nCountries} NATIONS · ${popPct.toFixed(1)}% POP</span>
+          <span class="eyebrow" style="color:${g.color};">${escapeHtml(eyebrowText)}</span>
           <h3 class="gallery-genre-title" style="color:${g.color};margin-top:3px;">${escapeHtml(g.name)}${matchedVar ? ` <span style="font-size:0.95rem;color:#a1a1aa;font-weight:500;">× ${escapeHtml(matchedVar.modifier)}</span>` : ''}</h3>
-          <p class="vibe-field" style="margin-top:6px;">${escapeHtml(g.summary)}</p>
+          <p class="vibe-field" style="margin-top:6px;">${escapeHtml(displaySummary)}</p>
         </div>
 
         <div class="chip-row">
-          ${g.keywords.map((k) => `<span class="chip">${escapeHtml(k)}</span>`).join('')}
+          ${displayKeywords.map((k) => `<span class="chip">${escapeHtml(k)}</span>`).join('')}
         </div>
 
         ${
-          g.visualCues?.length
+          displayCues?.length
             ? `<div>
                 <div class="section-label">Visual Cues</div>
-                <ul class="gallery-cue-list">${g.visualCues.map((c) => `<li>${escapeHtml(c)}</li>`).join('')}</ul>
+                <ul class="gallery-cue-list">${displayCues.map((c) => `<li>${escapeHtml(c)}</li>`).join('')}</ul>
               </div>`
             : ''
         }
 
         <div>
           <div class="section-label">Drivers</div>
-          <p class="vibe-field">${escapeHtml(g.drivers2060 || g.vibe.energyAndTech)}</p>
+          <p class="vibe-field">${escapeHtml(displayDrivers)}</p>
         </div>
 
         ${
-          g.tradeoffs
+          displayTradeoffs
             ? `<div class="tradeoff-grid">
                 <div class="tradeoff-box">
                   <div class="tradeoff-label" style="color:#4ade80;">Upside</div>
-                  ${escapeHtml(g.tradeoffs.upside)}
+                  ${escapeHtml(displayTradeoffs.upside)}
                 </div>
                 <div class="tradeoff-box">
                   <div class="tradeoff-label" style="color:#fb7185;">Shadow</div>
-                  ${escapeHtml(g.tradeoffs.shadow)}
+                  ${escapeHtml(displayTradeoffs.shadow)}
                 </div>
               </div>`
             : ''
         }
 
-        <div class="vibe-field"><strong>2060:</strong> ${escapeHtml(g.exemplars2060.join(', '))}</div>
+        <div class="vibe-field"><strong>2060:</strong> ${escapeHtml(displayExemplars.join(', '))}</div>
         ${g.mediaRefs?.length ? `<div class="vibe-field"><strong>Refs:</strong> ${escapeHtml(g.mediaRefs.join(' · '))}</div>` : ''}
       </div>
     `;
@@ -2516,6 +2547,11 @@ function openGallery(initialGenreId = 'Post-Cyberpunk', initialModifier = null) 
       closeAllModals();
       state.activeDock = 'vibes';
       selectGenre(g.id);
+      if (matchedVar && matchingTweakNations.length) {
+        const flagship = matchingTweakNations[0];
+        flyToCountry(flagship.iso3);
+        openCountryInspector(flagship);
+      }
     });
   };
 
