@@ -7,21 +7,21 @@ const SCENARIO_META = {
   baseline: {
     key: 'baseline',
     short: 'BASELINE',
-    label: 'Baseline 2060 (v2.1)',
+    label: 'Baseline · Current Trajectory',
     url: './data/scenarios/baseline_2060.json',
     accent: '#22d3ee',
   },
   option_a: {
     key: 'option_a',
-    short: 'OPT A // AGI',
-    label: 'Option A · Fast AGI Abundance',
+    short: 'OPTIMISTIC',
+    label: 'Optimistic · Tech & Energy Abundance',
     url: './data/scenarios/option_a_agi_abundance_2060.json',
     accent: '#a78bfa',
   },
   option_b: {
     key: 'option_b',
-    short: 'OPT B // +2.5°C',
-    label: 'Option B · +2.5°C Climate Shock',
+    short: 'PESSIMISTIC',
+    label: 'Pessimistic · Severe Climate Shock (+2.5°C)',
     url: './data/scenarios/option_b_climate_shock_2060.json',
     accent: '#dc4a2a',
   },
@@ -429,11 +429,11 @@ function hydrateHeaderAndBrief() {
     <div class="modal-callout">${escapeHtml(concept.whyPunkShort)}</div>
     ${concept.whyPunkBody.map((p) => `<p>${escapeHtml(p)}</p>`).join('')}
     <div>
-      <div class="section-label">3 Worlds</div>
+      <div class="section-label">3 Worlds of 2060</div>
       <ul class="modal-list">
-        <li><strong>Baseline (v2.1):</strong> 18 empirical datasets across 197 nations.</li>
-        <li><strong>Opt A (Fast AGI):</strong> Cyberprep & Solarpunk surge; unequal megacities sharpen into Cyberpunk.</li>
-        <li><strong>Opt B (+2.5°C):</strong> Heat & seawalls push 70% of humanity into Used Future & Salvagepunk.</li>
+        <li><strong>Baseline (Current Trajectory):</strong> Projects today's trends forward 35 years—steady AI growth, demographic aging, gradual clean-energy buildout, and moderate warming.</li>
+        <li><strong>Optimistic (Tech &amp; Energy Abundance):</strong> Breakthrough AI, humanoid robotics, cheap solar/nuclear power, and medical longevity lift Cyberprep, Solarpunk, and Biopunk—while unequal megacities polarize into Cyberpunk.</li>
+        <li><strong>Pessimistic (Severe Climate Disruption, +2.5°C):</strong> Extreme heat waves, crop/water stress, and insurance collapse force massive concrete flood walls, pushing ~65% of humanity into Used Future and Salvagepunk.</li>
       </ul>
     </div>
     <div>

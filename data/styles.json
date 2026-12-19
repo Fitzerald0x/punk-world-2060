@@ -10,12 +10,12 @@
     "whyPunkShort": "\"-punk\" maps how a society's core technology, energy, and limits shape daily human life.",
     "whyPunkBody": [
       "Born from 1980s cyberpunk, the \"-punk\" suffix evolved into a shorthand for civilization archetypes. The prefix names the material engine—solar grids, automation, biotech, scarcity, or concrete—while \"-punk\" asks what street-level life feels like inside it.",
-      "This v3.0 atlas projects 197 nations and 60 global metros from 18 empirical datasets across 35-year trajectories (aging, order, inequality, energy, R&D) in three 2060 worlds: Baseline, Fast AGI, and +2.5°C Shock."
+      "This v3.0 atlas projects 197 nations and 60 global metros from 18 empirical datasets across 35-year trajectories (aging, safety, inequality, energy, R&D) in three 2060 worlds: Baseline, Optimistic, and Pessimistic."
     ],
     "howToRead": [
       "Countries are colored by their #1 2060 genre (muted until hovered, filtered, or selected).",
       "Square reticles mark Outlier Cities diverging ≥15pp from their nation; zoom in for 3D skylines.",
-      "Switch Baseline, Opt A (AGI), and Opt B (+2.5°C) at top, or open Live 2060 to match your criteria."
+      "Switch Baseline, Optimistic, and Pessimistic at top (hover any button for details), or open Live 2060."
     ]
   },
   "modifiers": {
@@ -254,7 +254,7 @@
       "image": "./assets/vibes/biopunk.jpg",
       "caption": "Twilight longevity district: clinical glass towers with glowing algae facades.",
       "tagline": "Living engineering, longevity, and synthetic bio.",
-      "summary": "Leads 6 aging R&D nations in Baseline—and 17 under Fast AGI—where longevity clinics and bio-labs anchor daily life.",
+      "summary": "Leads 6 aging R&D nations in Baseline—and 17 in Optimistic 2060—where longevity clinics and bio-labs anchor daily life.",
       "dayIn2060": "Algae-bioreactor glass glows soft lime at dusk as 75-year-olds step out of routine cellular-repair clinics.",
       "keywords": ["Longevity", "Algae Facades", "Aging R&D Hubs"],
       "vibe": {
@@ -820,7 +820,7 @@
         "upside": "Pioneering healthy lifespan extension and preventative bio-medicine.",
         "shadow": "Intense societal pressure around biological optimization and shrinking youth."
       },
-      "exemplars2060": ["South Korea", "Seoul", "Netherlands (Opt A)", "Canada (Opt A)"]
+      "exemplars2060": ["South Korea", "Seoul", "Netherlands (Optimistic)", "Canada (Optimistic)"]
     },
     "Biopunk|Clean Sci-Fi": {
       "summary": "Immaculate alpine and coastal longevity campuses fusing surgical minimalist glass with crystal-clear algae facades and quiet high-trust calm.",
@@ -836,7 +836,7 @@
         "upside": "Gold-standard clinical safety, precision therapies, and serene labs.",
         "shadow": "Eye-watering treatment costs and strict regulatory gatekeeping."
       },
-      "exemplars2060": ["Switzerland", "Singapore", "Japan (Opt A)", "Liechtenstein"]
+      "exemplars2060": ["Switzerland", "Singapore", "Japan (Optimistic)", "Liechtenstein"]
     },
     "Biopunk|Nordic Eco-Minimalism": {
       "summary": "Scandinavian mass-timber biotech harbors where public longevity healthcare, fjord bioreactors, and circular bio-materials feel warm and civic.",
