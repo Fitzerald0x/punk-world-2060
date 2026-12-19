@@ -76,9 +76,9 @@ ACUTE_CONFLICT_OVERRIDE = {
 # IPCC AR6 existential sea-level rise atolls
 EXISTENTIAL_ATOLLS = {"Tuvalu", "Kiribati", "Marshall Islands", "Maldives"}
 
-# OECD Modified GNI* adjustment for multinational IP-booking GDP distortion
+# OECD / CSO Ireland Modified GNI* ratio (~46% of headline GDP due to multinational IP booking)
 GNI_DISCOUNT = {
-    "Ireland": 0.56,
+    "Ireland": 0.46,
 }
 
 
@@ -118,6 +118,13 @@ def derive_v4_factors(country, anchor_rec, m):
     if "fiscal_balance_gdp" in m:
         emp_hits += 1
 
+    # OECD Modified GNI* consistency: debt/GDP is understated when denominator is multinational IP GDP
+    if country in GNI_DISCOUNT:
+        gni_r = GNI_DISCOUNT[country]
+        debt_gdp = debt_gdp / gni_r
+        # Underlying domestic balance strips out volatile multinational corporate-tax windfalls
+        fisc_bal = min(fisc_bal, 0.2) - 1.2
+
     # Structural fiscal surplus (e.g. Singapore +2.7%, UAE +5.9%, Denmark +3.6%, Qatar +3.2%, Norway)
     # indicates sovereign reserves backing gross debt rather than deficit stress!
     surplus_buffer = 0.28 if fisc_bal >= 1.0 else (0.60 if fisc_bal >= 0.0 else 1.0)
@@ -134,7 +141,8 @@ def derive_v4_factors(country, anchor_rec, m):
     else:
         gdp_now = bf["gdp"]
 
-    manuf_s = clamp((m["manuf_gdp"] / 25.0) * 10.0) if "manuf_gdp" in m else 4.0
+    manuf_raw = m["manuf_gdp"] * GNI_DISCOUNT.get(country, 1.0) if "manuf_gdp" in m else None
+    manuf_s = clamp((manuf_raw / 25.0) * 10.0) if manuf_raw is not None else 4.0
     elec_s = clamp(m["elec_access"] / 10.0) if "elec_access" in m else gdp_now
     edu_s = clamp(m["secondary_edu"] / 9.5) if "secondary_edu" in m else (gdp_now * 0.9)
     gdp_cagr = m.get("gdp_cagr_10y", 1.5)
@@ -154,12 +162,13 @@ def derive_v4_factors(country, anchor_rec, m):
     gdp_delta = (catchup_score - 5.1) * 0.42 * convergence_headroom + damped_cagr_lift * 0.55 - 0.55 * fiscal_squeeze
     gdp_2060 = clamp(gdp_now + gdp_delta, 0.6, 10.0)
 
-    # Physical Electricity (kWh/cap) extrapolated via damped 10Y kWh CAGR (captures deindustrialization vs buildout!)
-    kwh_cagr = m.get("kwh_cagr_10y", 0.8)
+    # Physical Electricity (kWh/cap) extrapolated via damped 10Y kWh CAGR.
+    # In high-income economies (gdp_now >= 7.5), ~45% of negative kWh slope reflects appliance/LED efficiency, not decay.
+    kwh_cagr_raw = m.get("kwh_cagr_10y", 0.8)
+    kwh_cagr = (kwh_cagr_raw * 0.55) if (kwh_cagr_raw < 0 and gdp_now >= 7.5) else kwh_cagr_raw
     if "kwh_cagr_10y" in m:
         emp_hits += 1
     if "kwh_per_cap" in m and m["kwh_per_cap"] > 0:
-        # Damped 18 effective compounding years (35y half-life decay) so trends matter without exploding
         kwh_eff_growth = (1.0 + clamp(kwh_cagr, -2.5, 5.0) / 100.0) ** 16.0
         kwh_2060 = max(30.0, m["kwh_per_cap"] * kwh_eff_growth)
         kwh_s = clamp((math.log10(kwh_2060) - 1.50) * 3.10, 0.3, 9.8)
@@ -603,7 +612,7 @@ def main():
         json.dumps(
             {
                 "metadata": {
-                    "version": "v4.0-first-principles-empirical",
+                    "version": "v4.1-first-principles-empirical",
                     "baseline_year": 2060,
                     "country_count": len(records),
                     "empirical_matched_countries": emp_matched,

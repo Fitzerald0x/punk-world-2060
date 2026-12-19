@@ -7,15 +7,15 @@ Severe +2.5°C warming by 2060 driving heat/water shocks, disaster debt, and con
 - Disaster recovery & seawalls compound fiscal squeeze and concrete Used Future inertia.
 - Regressive climate adaptation widens enclave divides and stresses fragile states into Salvagepunk.
 
-- **Primary Genre Flips vs. Baseline:** **91/197 (46.2%)**
+- **Primary Genre Flips vs. Baseline:** **92/197 (46.7%)**
 - **Outlier Cities (≥15pp):** **24 cities across 23 nations**
 
 | Core Genre | Leading Nations | Pop-Weighted (%) |
 | :--- | :---: | :---: |
-| **Post-Cyberpunk** | 8 | 7.3% |
-| **Used Future** | 106 | 42.7% |
+| **Post-Cyberpunk** | 10 | 7.3% |
+| **Used Future** | 105 | 42.6% |
 | **Classic Cyberpunk** | 17 | 13.5% |
 | **Solarpunk** | 10 | 4.0% |
-| **Cyberprep** | 1 | 1.4% |
+| **Cyberprep** | 0 | 1.4% |
 | **Salvagepunk** | 55 | 29.5% |
 | **Biopunk** | 0 | 1.6% |
