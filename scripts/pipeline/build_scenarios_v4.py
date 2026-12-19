@@ -145,17 +145,22 @@ def score_scenario_v4(f, scenario, existential_atoll=False):
     eff_temp = 1.60 + (0.15 if order < 4.5 else 0.0)
     tech_gate = min(1.0, (tech / 5.2) ** 1.45)
     eff_ineq_cp = ineq * tech_gate
+    solar_gate = clamp((order - 2.6) / 3.4, 0.30, 1.0)
+    cyberprep_gate = clamp((gdp - 5.6) / 1.8, 0.0, 1.0) * clamp((tech - 6.0) / 1.8, 0.0, 1.0)
 
     if scenario == "option_a":
         atoll_salvage = 1.6 if (existential_atoll and gdp < 6.2) else 0.0
         atoll_uf = 1.0 if (existential_atoll and gdp >= 6.2) else 0.0
         bio_boost = 1.65
         climate_hardening = 0.0
+        sanctuary_cpr = 0.0
     else:
         atoll_salvage = 4.2 if (existential_atoll and gdp < 6.2) else (1.5 if existential_atoll else 0.0)
         atoll_uf = 2.4 if (existential_atoll and gdp >= 6.2) else 0.0
         bio_boost = -0.35
         climate_hardening = 0.45
+        # Fortress sanctuary effect: low-exposure, high-order wealthy enclaves attract capital flight under +2.5C
+        sanctuary_cpr = 0.45 if (clim < 3.8 and muni_order >= 8.0 and gdp >= 8.2 and fsq < 0.55) else 0.0
 
     z = {
         "Post-Cyberpunk": (
@@ -189,25 +194,28 @@ def score_scenario_v4(f, scenario, existential_atoll=False):
             + 0.05
         ),
         "Solarpunk": (
-            0.70 * green
-            + 0.12 * order
+            0.74 * (green * solar_gate)
+            + 0.14 * order
             - 0.10 * ineq
             - 0.12 * clim
             - 0.12 * infra
             + 0.04 * gdp
-            - 0.15
+            - 0.25
         ),
         "Cyberprep": (
-            0.42 * gdp
-            + 0.56 * max(0.0, gdp - 7.3)
-            + 0.44 * muni_order
-            + 0.38 * max(0.0, muni_order - 7.4)
-            + 0.16 * tech
+            cyberprep_gate * (
+                0.42 * gdp
+                + 0.56 * max(0.0, gdp - 7.3)
+                + 0.44 * muni_order
+                + 0.38 * max(0.0, muni_order - 7.4)
+                + 0.16 * tech
+            )
             - 0.14 * clim
             - 0.42 * infra
             - 0.90 * fsq
             - 0.16 * ineq
             - 1.35
+            + sanctuary_cpr
         ),
         "Salvagepunk": (
             0.52 * (10.0 - order)

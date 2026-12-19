@@ -1,198 +1,198 @@
 continent,subregion,country,iso3,pop_2060_millions,flags,main_genre,main_pct,closest_sub_genre,closest_sub_pct,regional_modifier,outlier_city,outlier_genre,outlier_pct,outlier_delta_pp,prob_post_cyberpunk,prob_used_future,prob_classic_cyberpunk,prob_solarpunk,prob_cyberprep,prob_salvagepunk,prob_biopunk,f_gdp,f_muni_order,f_order,f_ineq,f_tech,f_green,f_clim,f_infra,f_rd,f_bio_pull,f_fiscal_squeeze,un_median_age_2060,un_old_age_dep_2060,safety_delta_2060
-Africa,Africa,Algeria,DZA,62.59,,Used Future,41,Post-Cyberpunk,25,Brutalist Sci-Fi,,,,,25,41,13,2,6,10,3,5.93,7.06,5.9,2.46,7.03,1.24,5.6,4.48,2.77,0.45,0.5,38.3,63.2,0.39
-Africa,Africa,Angola,AGO,90.65,,Classic Cyberpunk,31,Salvagepunk,31,Afrofuturism,,,,,6,14,31,14,2,31,2,4.36,5.29,5.2,9.61,4.05,6.71,8.08,3.03,0.26,0.01,0.0,23.1,59.6,0.34
-Africa,Africa,Benin,BEN,28.27,,Salvagepunk,59,Used Future,21,Afrofuturism,,,,,7,21,6,3,2,59,2,3.48,4.67,5.64,3.27,3.06,1.66,8.29,2.25,0.87,0.02,0.18,25.1,56.2,0.41
-Africa,Africa,Botswana,BWA,3.68,,Classic Cyberpunk,67,Used Future,12,Afrofuturism,,,,,11,12,67,1,2,6,1,6.18,6.14,6.6,9.16,6.0,1.15,6.5,2.97,1.65,0.05,0.19,33.4,50.2,0.06
-Africa,Africa,Burkina Faso,BFA,41.7,Active Conflict Override,Salvagepunk,84,Used Future,9,Eco-Brutalism,,,,,1,9,4,1,0,84,1,2.03,2.0,2.0,4.67,2.15,2.28,7.9,2.94,0.59,0.0,0.39,27.4,49.2,-1.52
-Africa,Africa,Burundi,BDI,27.73,,Salvagepunk,90,Used Future,5,Afrofuturism,,,,,1,5,2,1,0,90,1,0.6,3.3,2.69,4.74,1.3,2.9,9.48,2.26,0.59,0.0,0.37,24.9,55.0,-0.23
-Africa,Africa,Cabo Verde,CPV,0.56,,Classic Cyberpunk,26,Post-Cyberpunk,25,Mediterranean Solarpunk,,,,,25,22,26,9,8,7,3,5.47,7.77,7.76,5.52,6.43,4.3,6.41,3.18,0.71,0.15,0.42,45.8,59.6,1.04
-Africa,Africa,Cameroon,CMR,59.96,,Salvagepunk,44,Used Future,20,Afrofuturism,,,,,5,20,12,15,2,44,2,3.87,4.74,3.76,5.37,3.9,6.31,7.09,4.31,1.19,0.02,0.01,25.2,56.3,0.03
-Africa,Africa,Central African Republic,CAF,12.79,Active Conflict Override,Salvagepunk,89,Used Future,8,Eco-Brutalism,,,,,0,8,1,1,0,89,1,0.6,1.84,1.59,5.59,1.19,4.04,9.59,4.64,0.32,0.0,0.15,22.2,57.0,-0.06
-Africa,Africa,Chad,TCD,46.63,,Salvagepunk,92,Used Future,6,Eco-Brutalism,,,,,0,6,1,0,0,92,1,1.39,1.33,1.12,4.17,1.21,1.43,9.9,3.89,0.7,0.0,0.0,22.1,62.5,-0.28
-Africa,Africa,Comoros,COM,1.47,,Salvagepunk,71,Used Future,11,Eco-Brutalism,,,,,5,11,7,2,2,71,2,3.25,3.74,3.11,2.16,3.68,1.1,7.42,1.93,0.45,0.0,0.07,27.5,54.1,0.02
-Africa,Africa,Congo (Republic of the),COG,12.95,,Salvagepunk,53,Classic Cyberpunk,33,Afrofuturism,,,,,4,7,33,1,1,53,1,3.73,3.2,2.9,8.47,4.31,1.63,8.66,1.95,1.08,0.02,0.05,25.0,57.0,-0.06
-Africa,Africa,Congo (Democratic Republic),COD,266.68,,Salvagepunk,88,Used Future,5,Afrofuturism,Kinshasa,Classic Cyberpunk,60,56,1,5,4,2,0,88,0,1.17,1.78,1.64,7.41,2.45,4.29,9.29,3.01,0.78,0.0,0.01,22.3,61.9,-0.21
-Africa,Africa,Côte d'Ivoire,CIV,65.86,,Salvagepunk,38,Used Future,31,Afrofuturism,Abidjan,Classic Cyberpunk,57,47,9,31,10,6,3,38,3,4.63,5.62,5.0,3.51,4.19,3.32,7.06,3.75,0.53,0.01,0.27,24.1,57.4,0.82
-Africa,Africa,Djibouti,DJI,1.64,,Salvagepunk,48,Classic Cyberpunk,18,Brutalist Sci-Fi,,,,,5,16,18,9,2,48,2,4.74,3.98,3.72,6.1,4.27,5.55,8.84,3.37,0.59,0.0,0.07,32.9,49.0,0.13
-Africa,Africa,Egypt,EGY,174.84,,Used Future,45,Post-Cyberpunk,18,Brutalist Sci-Fi,New Administrative Capital,Post-Cyberpunk,35,17,18,45,12,4,5,13,3,6.29,6.61,5.7,2.43,6.47,2.49,6.28,4.66,2.95,0.15,0.57,33.1,51.6,0.17
-Africa,Africa,Equatorial Guinea,GNQ,3.61,,Salvagepunk,60,Classic Cyberpunk,15,Brutalist Sci-Fi,,,,,5,14,15,2,2,60,2,5.45,2.52,2.01,5.27,3.92,2.11,7.2,3.18,0.2,0.0,0.0,26.3,54.5,-0.19
-Africa,Africa,Eritrea,ERI,6.48,,Salvagepunk,85,Used Future,10,Cassette Futurism,,,,,1,10,3,1,0,85,0,0.74,3.17,2.56,5.6,2.33,2.66,9.9,3.66,0.43,0.0,0.68,27.8,51.2,-0.32
-Africa,Africa,Eswatini,SWZ,1.54,,Classic Cyberpunk,50,Solarpunk,16,Afrofuturism,,,,,6,9,50,16,2,15,2,5.75,5.2,4.38,9.9,4.92,7.94,7.0,3.29,1.02,0.01,0.19,32.2,47.5,0.38
-Africa,Africa,Ethiopia,ETH,260.71,Active Conflict Override,Salvagepunk,75,Solarpunk,11,Afrofuturism,Addis Ababa,Solarpunk,41,30,2,5,4,11,1,75,2,2.91,2.0,2.0,3.03,2.82,6.23,7.7,1.83,1.01,0.0,0.08,27.2,52.3,-2.82
-Africa,Africa,Gabon,GAB,4.71,,Used Future,36,Classic Cyberpunk,25,Afrofuturism,,,,,12,36,25,4,2,18,3,6.26,4.53,4.45,4.68,6.02,3.26,6.44,5.03,1.86,0.09,0.32,27.2,55.9,-0.01
-Africa,Africa,Gambia,GMB,4.8,,Salvagepunk,41,Used Future,26,Afrofuturism,,,,,9,26,18,2,2,41,2,3.01,4.99,6.01,4.63,4.61,1.1,8.38,2.87,0.56,0.0,0.32,29.2,48.6,0.74
-Africa,Africa,Ghana,GHA,55.75,,Classic Cyberpunk,37,Used Future,21,Afrofuturism,,,,,14,21,37,5,4,16,3,4.76,6.52,6.31,6.72,5.03,3.19,6.17,3.0,1.22,0.03,0.42,29.0,53.4,0.19
-Africa,Africa,Guinea,GIN,26.33,,Salvagepunk,58,Solarpunk,20,Afrofuturism,,,,,5,7,5,20,3,58,2,3.71,3.72,2.98,1.97,3.25,6.28,6.95,1.85,0.28,0.0,0.11,26.9,52.1,0.42
-Africa,Africa,Guinea-Bissau,GNB,3.84,,Salvagepunk,76,Used Future,15,Eco-Brutalism,,,,,2,15,4,1,1,76,1,2.28,4.88,3.94,3.0,2.32,1.1,9.31,2.79,0.37,0.0,0.54,28.3,50.6,0.1
-Africa,Africa,Kenya,KEN,91.57,,Solarpunk,27,Used Future,24,Afrofuturism,Nairobi,Classic Cyberpunk,54,42,9,24,12,27,3,22,3,4.26,6.0,6.14,4.79,4.5,6.78,7.22,3.6,1.9,0.04,0.48,28.8,48.6,0.74
-Africa,Africa,Lesotho,LSO,3.16,,Salvagepunk,49,Solarpunk,15,Afrofuturism,,,,,5,14,14,15,1,49,2,2.56,3.87,4.82,7.67,3.61,6.45,7.6,3.22,0.55,0.0,0.0,31.2,47.1,-0.28
-Africa,Africa,Liberia,LBR,10.04,,Salvagepunk,75,Used Future,10,Eco-Brutalism,,,,,2,10,4,7,1,75,1,0.86,3.83,3.76,4.21,2.5,5.62,8.75,3.16,0.35,0.0,0.24,27.1,49.8,-0.69
-Africa,Africa,Libya,LBY,9.63,,Used Future,42,Classic Cyberpunk,35,Brutalist Sci-Fi,,,,,4,42,35,1,0,17,1,5.61,3.66,2.94,6.51,6.62,1.1,7.22,6.86,1.27,0.1,0.66,39.3,55.7,0.22
-Africa,Africa,Madagascar,MDG,61.35,,Salvagepunk,87,Used Future,7,Eco-Brutalism,,,,,1,7,3,1,0,87,1,1.34,2.63,2.2,4.05,1.87,2.43,8.51,3.07,0.28,0.0,0.15,26.4,54.6,-0.04
-Africa,Africa,Malawi,MWI,43.23,,Salvagepunk,62,Used Future,33,Eco-Brutalism,,,,,1,33,1,2,0,62,1,0.73,4.82,5.04,4.37,1.13,3.87,8.59,5.59,0.63,0.0,0.64,27.3,51.9,0.2
-Africa,Africa,Mali,MLI,54.79,Active Conflict Override,Salvagepunk,84,Used Future,6,Eco-Brutalism,,,,,2,6,6,1,0,84,1,2.43,2.0,2.0,4.84,3.07,1.52,9.0,2.0,0.52,0.0,0.12,22.8,58.6,-1.22
-Africa,Africa,Mauritania,MRT,11.18,,Salvagepunk,62,Used Future,16,Eco-Brutalism,,,,,5,16,9,3,3,62,2,4.03,5.35,4.22,3.01,3.88,2.33,9.2,2.43,0.29,0.01,0.0,24.7,57.5,-0.16
-Africa,Africa,Mauritius,MUS,1.0,,Used Future,33,Post-Cyberpunk,30,Afrofuturism,,,,,30,33,21,3,7,3,3,7.15,7.67,7.8,5.1,7.23,2.23,5.37,4.37,1.85,1.05,0.51,52.9,73.4,0.48
-Africa,Africa,Morocco,MAR,43.71,,Classic Cyberpunk,29,Used Future,25,Mediterranean Solarpunk,,,,,21,25,29,7,5,10,3,5.34,6.89,6.59,5.49,6.09,3.63,5.78,3.58,2.69,0.41,0.32,40.5,59.3,0.4
-Africa,Africa,Mozambique,MOZ,74.64,,Salvagepunk,69,Used Future,21,Eco-Brutalism,,,,,1,21,5,3,0,69,1,0.6,4.16,3.65,7.45,2.42,3.94,7.95,5.04,0.79,0.0,0.52,24.3,54.7,-0.29
-Africa,Africa,Namibia,NAM,4.99,,Used Future,36,Classic Cyberpunk,30,Afrofuturism,,,,,5,36,30,9,1,17,2,4.72,5.4,6.04,9.9,4.19,6.09,7.19,5.24,1.66,0.04,0.4,30.3,52.8,0.17
-Africa,Africa,Niger,NER,62.72,,Salvagepunk,87,Used Future,8,Eco-Brutalism,,,,,1,8,2,1,0,87,1,1.12,3.2,3.2,3.96,1.17,1.28,8.85,2.39,0.29,0.0,0.28,24.1,55.0,-1.1
-Africa,Africa,Nigeria,NGA,399.79,,Salvagepunk,49,Used Future,26,Afrofuturism,Lagos,Classic Cyberpunk,68,59,6,26,9,6,2,49,2,4.41,4.4,4.04,4.08,3.61,3.87,7.52,4.04,0.84,0.01,0.1,26.3,48.8,0.35
-Africa,Africa,Rwanda,RWA,25.58,,Salvagepunk,54,Used Future,19,Afrofuturism,Kigali,Solarpunk,41,32,6,19,7,9,3,54,2,3.33,6.63,5.76,4.66,3.08,4.15,8.35,2.32,1.54,0.02,0.37,28.3,52.3,0.5
-Africa,Africa,São Tomé and Príncipe,STP,0.41,,Classic Cyberpunk,36,Used Future,27,Eco-Brutalism,,,,,11,27,36,2,2,20,2,3.9,6.19,6.5,6.75,4.95,1.52,7.39,3.75,0.7,0.01,0.02,27.4,53.2,0.22
-Africa,Africa,Senegal,SEN,34.82,,Used Future,47,Salvagepunk,29,Afrofuturism,,,,,6,47,11,4,1,29,2,3.51,5.48,5.75,4.15,4.44,3.37,7.32,4.69,1.83,0.04,0.96,28.2,54.6,0.24
-Africa,Africa,Seychelles,SYC,0.14,,Post-Cyberpunk,39,Used Future,23,Eco-Brutalism,,,,,39,23,8,7,17,3,3,7.32,8.04,8.5,2.65,7.31,3.53,5.41,3.98,1.14,0.39,0.07,42.8,68.1,0.59
-Africa,Africa,Sierra Leone,SLE,14.22,,Salvagepunk,54,Used Future,20,Eco-Brutalism,,,,,3,20,5,15,1,54,2,2.83,5.17,5.48,4.87,3.08,6.41,9.3,3.43,0.47,0.0,0.27,29.1,48.1,0.3
-Africa,Africa,Somalia,SOM,44.85,Active Conflict Override,Salvagepunk,86,Used Future,11,Afrofuturism,,,,,0,11,2,1,0,86,0,0.6,1.4,1.4,7.2,1.82,4.03,9.9,5.43,0.42,0.0,0.68,22.7,60.5,-0.49
-Africa,Africa,South Africa,ZAF,83.44,,Classic Cyberpunk,61,Used Future,25,Afrofuturism,,,,,6,25,61,1,1,5,1,5.67,5.15,5.6,9.46,6.43,3.05,6.12,5.9,2.12,0.07,0.44,34.0,52.3,0.24
-Africa,Africa,South Sudan,SSD,20.31,Active Conflict Override,Salvagepunk,92,Used Future,4,Eco-Brutalism,,,,,1,4,3,0,0,92,0,0.6,1.2,1.2,6.52,2.11,1.3,9.03,2.53,0.2,0.0,0.0,27.4,47.4,-1.29
-Africa,Africa,Sudan,SDN,98.63,Active Conflict Override,Salvagepunk,83,Used Future,12,Eco-Brutalism,,,,,0,12,2,2,0,83,1,0.71,1.4,1.4,4.17,2.61,5.72,9.84,5.38,0.96,0.0,0.75,26.5,56.6,-1.31
-Africa,Africa,Tanzania,TZA,156.85,,Salvagepunk,51,Used Future,29,Afrofuturism,,,,,6,29,6,4,2,51,2,2.99,5.79,6.14,5.83,2.32,2.21,7.18,3.17,1.02,0.03,0.14,23.8,60.1,0.62
-Africa,Africa,Togo,TGO,16.17,,Salvagepunk,62,Used Future,17,Afrofuturism,,,,,5,17,9,3,2,62,2,3.17,4.06,3.54,4.21,3.44,2.27,7.12,3.02,0.77,0.01,0.39,24.9,56.9,0.38
-Africa,Africa,Tunisia,TUN,12.98,,Used Future,55,Post-Cyberpunk,16,Mediterranean Solarpunk,,,,,16,55,14,2,2,8,3,5.6,6.58,6.21,3.45,6.83,1.5,6.03,5.6,3.33,0.84,0.64,43.9,67.2,0.36
-Africa,Africa,Uganda,UGA,97.54,,Salvagepunk,66,Used Future,13,Afrofuturism,,,,,3,13,4,11,1,66,2,2.62,4.49,3.77,4.85,2.39,5.99,8.24,3.17,1.12,0.01,0.33,27.5,51.6,0.25
-Africa,Africa,Zambia,ZMB,44.47,,Used Future,35,Salvagepunk,33,Afrofuturism,,,,,5,35,18,6,1,33,2,2.82,5.26,5.54,8.72,3.74,4.93,7.35,4.91,0.81,0.01,0.5,25.9,54.9,0.1
-Africa,Africa,Zimbabwe,ZWE,29.13,,Salvagepunk,44,Classic Cyberpunk,28,Afrofuturism,,,,,5,16,28,4,1,44,2,4.07,4.73,3.84,9.34,3.9,4.38,8.04,3.57,0.71,0.01,0.09,25.9,52.6,0.28
-Asia,Asia,Afghanistan,AFG,90.36,Active Conflict Override,Salvagepunk,81,Used Future,8,Brutalist Sci-Fi,,,,,1,8,3,6,0,81,1,1.52,1.7,1.7,6.4,2.34,7.16,9.33,4.58,0.29,0.0,0.0,25.6,53.7,-2.92
-Asia,Post-Soviet Eurasia,Armenia,ARM,2.33,,Post-Cyberpunk,37,Cyberprep,21,Post-Soviet Brutalism,,,,,37,16,5,14,21,3,4,7.0,8.13,7.48,1.67,7.53,4.97,4.46,3.56,2.22,1.05,0.23,46.6,78.1,1.13
-Asia,Post-Soviet Eurasia,Azerbaijan,AZE,11.14,,Post-Cyberpunk,32,Used Future,21,Post-Soviet Brutalism,,,,,32,21,11,5,15,12,4,6.82,6.25,4.85,1.35,7.2,2.49,5.22,3.43,2.41,0.55,0.0,42.8,61.6,0.24
-Asia,Asia,Bahrain,BHR,2.32,,Used Future,62,Classic Cyberpunk,21,Gulf Futurism,,,,,12,62,21,0,2,2,1,7.96,8.77,7.23,6.2,8.56,1.14,6.22,7.04,2.22,0.2,1.17,35.5,36.6,0.87
-Asia,Asia,Bangladesh,BGD,223.15,,Salvagepunk,27,Post-Cyberpunk,20,Eco-Brutalism,Dhaka,Classic Cyberpunk,56,38,20,18,18,3,11,27,3,5.71,6.69,5.99,3.1,5.52,1.33,8.17,1.61,1.12,0.1,0.18,38.8,55.2,0.9
-Asia,Asia,Bhutan,BTN,0.88,,Solarpunk,54,Post-Cyberpunk,15,Silkpunk,,,,,15,11,3,54,12,3,2,6.18,8.55,8.54,1.67,6.47,8.7,7.05,3.04,1.13,0.29,0.62,46.1,58.6,0.8
-Asia,Asia,Brunei,BRN,0.52,,Post-Cyberpunk,35,Used Future,30,Monsoon-Tech Urbanism,,,,,35,30,12,1,19,1,2,8.71,9.07,9.07,4.6,8.5,1.13,5.25,5.2,2.52,1.14,0.5,43.2,64.1,0.88
-Asia,Asia,Cambodia,KHM,22.85,,Classic Cyberpunk,39,Salvagepunk,20,Monsoon-Tech Urbanism,,,,,15,9,39,6,8,20,3,5.41,6.83,5.25,6.2,5.34,3.69,6.7,1.4,0.48,0.02,0.05,35.0,55.2,1.03
-Asia,Asia,China,CHN,1135.13,,Post-Cyberpunk,35,Used Future,18,Sinofuturism,Hong Kong,Classic Cyberpunk,50,38,35,18,12,10,14,2,9,7.1,8.82,7.08,3.8,8.48,5.09,4.48,3.8,5.05,3.68,0.89,54.6,85.0,1.2
-Asia,Asia,Cyprus,CYP,1.5,,Post-Cyberpunk,41,Cyberprep,35,Mediterranean Solarpunk,,,,,41,5,4,8,35,1,6,8.54,8.03,8.2,2.68,8.5,4.91,3.48,2.78,3.9,3.04,0.06,48.5,82.3,0.22
-Asia,Post-Soviet Eurasia,Georgia,GEO,3.55,,Post-Cyberpunk,32,Solarpunk,27,Post-Soviet Brutalism,,,,,32,8,7,27,21,2,3,7.36,8.36,7.35,3.47,8.09,7.31,4.39,3.12,2.65,0.91,0.13,43.1,65.5,1.01
-Asia,Asia,India,IND,1700.95,,Used Future,33,Post-Cyberpunk,19,Monsoon-Tech Urbanism,Mumbai,Classic Cyberpunk,60,53,19,33,7,10,9,18,4,5.55,7.06,6.13,1.24,5.6,3.78,6.48,3.36,1.84,0.23,0.67,41.3,54.3,0.82
-Asia,Asia,Indonesia,IDN,322.53,,Post-Cyberpunk,32,Cyberprep,23,Monsoon-Tech Urbanism,Jakarta,Classic Cyberpunk,61,45,32,13,16,5,23,8,3,6.55,7.96,6.54,3.59,6.6,2.8,5.49,2.06,1.57,0.19,0.09,39.1,54.0,0.98
-Asia,Asia,Iran,IRN,100.97,,Classic Cyberpunk,33,Post-Cyberpunk,25,Brutalist Sci-Fi,,,,,25,21,33,2,6,9,4,6.43,6.63,5.43,4.99,7.2,1.31,5.57,3.52,3.76,1.44,0.23,46.5,75.9,0.67
-Asia,Asia,Iraq,IRQ,80.52,,Used Future,28,Salvagepunk,25,Brutalist Sci-Fi,,,,,17,28,21,2,5,25,2,5.3,6.09,5.08,3.13,6.64,1.0,7.86,3.53,1.22,0.02,0.1,30.2,51.5,0.58
-Asia,Asia,Israel,ISR,14.6,,Classic Cyberpunk,32,Post-Cyberpunk,25,Neo-Futurism,Tel Aviv,Biopunk,31,26,25,24,32,4,4,6,5,8.07,3.2,3.2,5.01,8.61,3.74,3.07,5.71,9.05,2.17,0.31,33.8,62.4,-4.66
-Asia,Asia,Japan,JPN,98.1,,Used Future,39,Post-Cyberpunk,30,Clean Sci-Fi,Tokyo,Biopunk,33,16,30,39,6,3,5,0,17,7.67,8.98,9.13,3.83,8.83,3.67,2.38,7.16,7.1,7.01,0.99,53.1,92.7,0.28
-Asia,Asia,Jordan,JOR,17.8,,Used Future,48,Post-Cyberpunk,21,Brutalist Sci-Fi,,,,,21,48,9,11,5,4,2,5.39,8.02,8.16,3.36,6.69,5.06,5.26,5.78,2.56,0.16,0.55,34.9,54.1,0.87
-Asia,Post-Soviet Eurasia,Kazakhstan,KAZ,28.48,,Post-Cyberpunk,39,Cyberprep,26,Post-Soviet Brutalism,,,,,39,15,10,4,26,3,3,7.82,8.06,6.63,2.93,7.68,2.64,3.62,3.63,1.81,0.25,0.09,33.2,63.1,1.44
-Asia,Asia,Kuwait,KWT,6.91,,Post-Cyberpunk,33,Used Future,24,Gulf Futurism,,,,,33,24,23,1,15,2,2,7.99,8.29,8.04,5.77,7.59,1.47,5.43,4.32,1.2,0.09,0.0,35.8,32.2,0.93
-Asia,Post-Soviet Eurasia,Kyrgyzstan,KGZ,10.34,,Solarpunk,45,Post-Cyberpunk,18,Post-Soviet Brutalism,,,,,18,9,7,45,8,10,3,5.41,5.33,4.87,2.47,6.0,7.51,4.16,3.06,0.69,0.01,0.0,32.9,54.0,0.64
-Asia,Asia,Laos,LAO,10.09,,Solarpunk,26,Salvagepunk,19,Monsoon-Tech Urbanism,,,,,17,9,17,26,9,19,3,5.2,6.01,5.42,4.13,5.52,6.28,6.49,1.77,0.32,0.01,0.1,36.3,49.1,0.81
-Asia,Asia,Lebanon,LBN,7.23,Active Conflict Override,Used Future,42,Salvagepunk,27,Brutalist Sci-Fi,,,,,3,42,18,8,0,27,2,4.65,2.0,2.0,4.99,5.67,6.83,6.34,7.72,3.37,0.22,0.56,39.5,54.2,-3.64
-Asia,Asia,Malaysia,MYS,45.85,,Post-Cyberpunk,39,Cyberprep,19,Monsoon-Tech Urbanism,,,,,39,15,17,5,19,1,4,7.68,8.54,8.43,5.59,7.48,3.63,3.92,3.54,3.48,1.18,0.31,43.3,57.6,1.06
-Asia,Asia,Maldives,MDV,0.6,Existential Climate Risk,Used Future,85,Post-Cyberpunk,5,Eco-Brutalism,,,,,5,85,3,1,1,4,1,6.35,7.5,7.81,2.14,6.25,2.11,9.6,4.77,1.26,0.73,1.18,50.7,93.9,0.39
-Asia,Asia,Mongolia,MNG,4.79,,Post-Cyberpunk,41,Classic Cyberpunk,18,Post-Soviet Brutalism,,,,,41,13,18,4,14,7,3,6.58,6.33,5.83,3.18,7.58,2.12,4.94,2.51,1.32,0.08,0.0,34.7,55.8,0.35
-Asia,Asia,Myanmar,MMR,57.94,Active Conflict Override,Salvagepunk,65,Classic Cyberpunk,12,Eco-Brutalism,,,,,5,11,12,4,1,65,2,4.32,2.0,2.0,3.16,4.54,3.7,7.65,2.65,0.29,0.01,0.14,38.4,51.3,-3.06
-Asia,Asia,Nepal,NPL,35.62,,Solarpunk,56,Post-Cyberpunk,14,Silkpunk,,,,,14,7,6,56,7,8,2,4.44,7.14,7.07,2.68,6.03,8.58,7.21,1.98,0.98,0.05,0.15,38.6,47.1,0.9
-Asia,Asia,North Korea,PRK,24.68,,Salvagepunk,47,Classic Cyberpunk,27,Cassette Futurism,Pyongyang,Used Future,69,56,5,13,27,5,1,47,2,2.68,3.69,2.89,6.0,4.95,4.83,7.02,4.0,0.47,0.02,0.11,43.7,63.7,0.77
-Asia,Asia,Oman,OMN,8.75,,Post-Cyberpunk,37,Cyberprep,25,Gulf Futurism,,,,,37,14,18,2,25,2,2,7.55,9.26,8.45,5.2,7.98,1.85,5.57,3.33,2.24,0.13,0.0,32.6,40.5,1.35
-Asia,Asia,Pakistan,PAK,414.44,,Salvagepunk,39,Used Future,22,Eco-Brutalism,Karachi,Classic Cyberpunk,53,39,8,22,14,11,3,39,3,4.11,5.9,5.09,4.45,4.44,5.06,7.68,3.13,1.4,0.02,0.5,28.5,51.7,0.45
-Asia,Asia,Palestine,PSE,9.43,Active Conflict Override,Salvagepunk,53,Classic Cyberpunk,23,Brutalist Sci-Fi,,,,,4,9,23,8,1,53,2,3.5,1.6,1.6,4.98,5.73,6.49,8.05,3.51,1.98,0.02,0.1,31.3,53.7,-7.0
-Asia,Asia,Philippines,PHL,135.03,,Post-Cyberpunk,25,Used Future,25,Monsoon-Tech Urbanism,Manila,Classic Cyberpunk,62,42,25,25,20,5,8,14,3,5.82,6.69,5.75,3.57,6.34,2.61,5.64,3.26,1.3,0.12,0.31,39.7,46.8,0.86
-Asia,Asia,Qatar,QAT,4.67,,Post-Cyberpunk,36,Cyberprep,34,Gulf Futurism,,,,,36,15,11,1,34,1,2,9.57,8.16,7.6,4.35,8.66,1.75,4.85,4.38,3.12,0.33,0.0,32.3,27.8,0.09
-Asia,Asia,Saudi Arabia,SAU,52.68,,Post-Cyberpunk,35,Classic Cyberpunk,24,Gulf Futurism,Riyadh,Cyberprep,51,28,35,14,24,1,23,1,2,8.61,9.15,7.99,6.28,9.13,1.46,5.56,4.09,3.21,0.31,0.04,33.0,42.3,1.12
-Asia,Asia,Singapore,SGP,5.9,,Cyberprep,37,Post-Cyberpunk,27,Clean Sci-Fi,,,,,27,4,4,1,37,0,27,9.83,9.8,9.78,5.47,9.08,1.75,2.42,4.02,7.85,10.0,0.23,56.1,77.4,0.69
-Asia,Asia,South Korea,KOR,39.86,,Biopunk,34,Post-Cyberpunk,31,Neo-Futurism,,,,,31,6,3,2,24,0,34,8.41,9.76,9.7,3.87,8.98,2.58,2.07,4.24,9.41,10.0,0.24,60.1,103.4,1.33
-Asia,Asia,Sri Lanka,LKA,24.66,,Used Future,28,Solarpunk,26,Monsoon-Tech Urbanism,,,,,15,28,18,26,3,7,3,5.85,6.5,7.14,5.39,5.72,6.94,5.92,4.2,0.88,0.18,0.74,42.9,63.0,0.53
-Asia,Asia,Syria,SYR,40.82,Active Conflict Override,Salvagepunk,67,Used Future,20,Brutalist Sci-Fi,,,,,3,20,7,1,1,67,1,3.26,1.8,1.8,1.2,4.9,1.0,7.8,4.69,0.66,0.0,0.08,34.0,46.6,-3.44
-Asia,Asia,Taiwan,TWN,17.3,,Post-Cyberpunk,42,Cyberprep,22,Nanopunk,,,,,42,19,7,4,22,1,5,8.39,7.89,8.28,3.18,7.8,2.71,3.59,4.3,2.1,2.31,0.24,58.1,102.2,0.68
-Asia,Post-Soviet Eurasia,Tajikistan,TJK,17.12,,Solarpunk,45,Classic Cyberpunk,13,Post-Soviet Brutalism,,,,,12,6,13,45,8,13,3,4.73,6.71,5.16,4.96,4.99,7.84,4.93,1.92,0.64,0.01,0.0,30.3,53.2,0.76
-Asia,Asia,Thailand,THA,61.98,,Post-Cyberpunk,29,Used Future,27,Monsoon-Tech Urbanism,Bangkok,Classic Cyberpunk,38,21,29,27,17,5,9,8,5,6.95,6.93,6.36,3.45,7.14,3.15,6.01,3.77,3.22,1.62,0.3,50.5,75.0,0.89
-Asia,Asia,Timor-Leste,TLS,2.01,,Used Future,47,Salvagepunk,32,Pacific Eco-Adaptation,,,,,9,47,6,2,2,32,2,3.18,6.84,7.0,1.79,4.07,1.1,8.19,3.85,0.59,0.0,0.49,34.7,42.7,0.89
-Asia,Asia,Turkey,TUR,88.86,,Classic Cyberpunk,44,Post-Cyberpunk,26,Brutalist Sci-Fi,,,,,26,7,44,7,9,3,4,7.9,6.9,5.33,7.42,8.42,5.4,4.4,3.03,4.49,2.12,0.2,47.6,67.4,0.53
-Asia,Post-Soviet Eurasia,Turkmenistan,TKM,10.04,,Classic Cyberpunk,41,Post-Cyberpunk,21,Post-Soviet Brutalism,,,,,21,16,41,1,9,10,2,7.03,7.36,5.66,6.01,6.81,1.1,6.84,2.76,0.53,0.03,0.0,36.0,53.9,1.33
-Asia,Asia,United Arab Emirates,ARE,17.21,,Cyberprep,41,Post-Cyberpunk,40,Gulf Futurism,,,,,40,10,4,2,41,1,2,8.73,8.89,8.18,1.75,9.21,2.54,4.63,3.98,4.6,0.65,0.0,32.7,27.0,0.4
-Asia,Post-Soviet Eurasia,Uzbekistan,UZB,57.94,,Post-Cyberpunk,39,Cyberprep,22,Post-Soviet Brutalism,,,,,39,10,15,6,22,5,3,6.18,8.23,6.65,3.7,7.66,3.25,4.54,2.38,1.53,0.13,0.12,30.5,61.7,1.52
-Asia,Asia,Vietnam,VNM,108.4,,Post-Cyberpunk,31,Cyberprep,23,Monsoon-Tech Urbanism,Ho Chi Minh City,Classic Cyberpunk,35,17,31,7,18,13,23,5,3,6.85,8.18,6.91,4.68,7.49,5.51,6.54,1.44,2.05,0.62,0.03,43.6,66.0,1.22
-Asia,Asia,Yemen,YEM,82.18,Active Conflict Override,Salvagepunk,85,Used Future,9,Eco-Brutalism,,,,,1,9,3,1,0,85,1,1.15,1.3,1.3,5.11,2.8,2.87,9.44,4.59,0.48,0.0,0.33,26.8,55.0,-3.1
-Europe,Europe (EU/EEA/Western),Albania,ALB,2.02,,Solarpunk,44,Post-Cyberpunk,25,Mediterranean Solarpunk,,,,,25,5,4,44,18,1,3,7.11,8.43,7.85,2.73,7.95,8.7,4.78,2.59,1.46,0.98,0.21,54.6,84.3,1.45
-Europe,Europe (EU/EEA/Western),Andorra,AND,0.07,,Post-Cyberpunk,34,Cyberprep,29,Clean Sci-Fi,,,,,34,6,3,25,29,0,3,8.73,8.43,8.43,3.35,8.98,8.0,2.71,4.18,1.35,1.5,0.1,57.6,96.5,-0.11
-Europe,Europe (EU/EEA/Western),Austria,AUT,8.39,,Post-Cyberpunk,28,Solarpunk,26,Nordic Eco-Minimalism,,,,,28,10,3,26,15,0,18,8.36,8.56,8.71,3.37,8.39,8.04,1.79,5.34,7.8,6.99,0.5,48.7,82.1,0.33
-Europe,Post-Soviet Eurasia,Belarus,BLR,6.75,,Post-Cyberpunk,46,Cyberprep,23,Post-Soviet Brutalism,,,,,46,14,7,3,23,3,4,7.46,7.77,5.97,1.2,8.58,1.81,3.94,3.4,2.79,1.46,0.1,49.2,77.3,1.19
-Europe,Europe (EU/EEA/Western),Belgium,BEL,11.69,,Post-Cyberpunk,33,Used Future,28,Neo-Futurism,,,,,33,28,3,10,12,1,13,8.3,8.44,8.72,1.99,8.8,5.66,3.01,6.44,7.55,5.61,0.66,46.7,73.4,0.17
-Europe,Europe (EU/EEA/Western),Bosnia and Herzegovina,BIH,2.17,,Post-Cyberpunk,37,Solarpunk,15,Post-Soviet Brutalism,,,,,37,14,10,15,15,4,5,7.0,7.21,6.58,2.78,7.63,5.29,4.74,3.28,2.02,1.22,0.14,52.9,85.1,0.42
-Europe,Europe (EU/EEA/Western),Bulgaria,BGR,4.93,,Post-Cyberpunk,34,Classic Cyberpunk,24,Post-Soviet Brutalism,,,,,34,18,24,7,10,2,5,7.77,7.95,7.19,6.19,8.34,4.93,3.71,4.9,4.0,2.55,0.2,47.8,82.1,0.71
-Europe,Europe (EU/EEA/Western),Croatia,HRV,2.98,,Post-Cyberpunk,29,Cyberprep,28,Mediterranean Solarpunk,,,,,29,5,3,27,28,1,7,8.2,8.29,8.2,2.71,8.14,7.74,3.99,3.05,4.92,3.77,0.14,50.1,78.3,0.74
-Europe,Europe (EU/EEA/Western),Czechia,CZE,9.45,,Post-Cyberpunk,43,Cyberprep,22,Brutalist Sci-Fi,,,,,43,20,3,3,22,1,8,8.17,8.89,9.1,1.69,8.57,2.87,1.95,5.73,6.03,4.59,0.24,46.7,80.0,0.99
-Europe,Europe (EU/EEA/Western),Denmark,DNK,6.08,,Cyberprep,39,Solarpunk,30,Nordic Eco-Minimalism,,,,,19,1,1,30,39,0,10,8.94,9.79,9.8,2.9,8.94,9.9,1.92,3.37,8.88,7.34,0.02,45.3,69.9,0.63
-Europe,Europe (EU/EEA/Western),Estonia,EST,1.1,,Post-Cyberpunk,27,Solarpunk,27,Clean Sci-Fi,,,,,27,15,2,27,19,0,10,7.89,9.48,9.57,2.51,8.17,8.03,2.9,6.16,6.17,5.21,0.17,49.4,83.7,1.18
-Europe,Europe (EU/EEA/Western),Finland,FIN,5.2,,Post-Cyberpunk,34,Cyberprep,27,Nordic Eco-Minimalism,,,,,34,8,2,13,27,0,16,8.19,9.77,9.78,2.3,8.82,6.47,1.17,5.19,8.48,7.09,0.4,48.2,74.0,0.68
-Europe,Europe (EU/EEA/Western),France,FRA,67.85,,Post-Cyberpunk,37,Used Future,37,Neo-Futurism,,,,,37,37,6,5,8,0,7,7.98,8.37,8.69,3.42,8.69,3.99,2.02,6.79,6.38,3.95,0.79,44.8,72.4,0.25
-Europe,Europe (EU/EEA/Western),Germany,DEU,75.61,,Post-Cyberpunk,31,Solarpunk,23,Brutalist Sci-Fi,Munich,Cyberprep,40,24,31,13,4,23,16,0,13,8.47,8.97,9.2,4.38,8.66,7.99,1.31,6.47,7.38,6.21,0.26,46.6,79.9,0.44
-Europe,Europe (EU/EEA/Western),Greece,GRC,8.2,,Post-Cyberpunk,34,Used Future,19,Mediterranean Solarpunk,,,,,34,19,6,18,11,1,11,7.51,8.51,8.31,3.49,8.6,6.73,3.1,5.35,6.13,4.72,0.68,50.5,84.0,0.89
-Europe,Europe (EU/EEA/Western),Hungary,HUN,8.4,,Post-Cyberpunk,36,Used Future,20,Post-Soviet Brutalism,,,,,36,20,9,15,11,2,7,7.77,7.71,7.19,3.53,8.47,6.01,3.76,4.79,5.48,3.03,0.57,45.5,73.3,0.35
-Europe,Europe (EU/EEA/Western),Iceland,ISL,0.43,,Post-Cyberpunk,30,Solarpunk,29,Nordic Eco-Minimalism,,,,,30,10,2,29,18,0,11,8.64,8.68,8.97,1.82,9.41,8.7,2.11,6.24,7.39,5.84,0.27,47.4,71.9,0.06
-Europe,Europe (EU/EEA/Western),Ireland,IRL,5.93,GNI* Adjusted,Cyberprep,41,Post-Cyberpunk,30,Biopunk,,,,,30,6,2,14,41,0,7,8.57,9.64,9.69,1.78,8.3,6.54,2.18,4.56,6.55,4.74,0.17,45.7,70.9,0.94
-Europe,Europe (EU/EEA/Western),Italy,ITA,47.58,,Used Future,42,Post-Cyberpunk,26,Mediterranean Solarpunk,Milan,Biopunk,31,22,26,42,7,9,6,1,9,7.82,8.83,8.75,4.18,8.18,5.69,2.89,6.94,5.1,4.66,1.07,53.0,89.7,0.98
-Europe,Europe (EU/EEA/Western),Kosovo,OWID_KOS,1.5,,Salvagepunk,42,Used Future,20,Post-Soviet Brutalism,,,,,8,20,12,13,2,42,3,4.12,3.77,3.77,5.2,3.68,5.0,5.39,3.74,1.06,0.05,0.1,37.2,59.7,0.0
-Europe,Europe (EU/EEA/Western),Latvia,LVA,1.38,,Solarpunk,41,Post-Cyberpunk,26,Nordic Eco-Minimalism,,,,,26,10,5,41,12,1,5,7.79,8.15,8.56,3.83,7.86,8.71,3.48,4.59,4.05,2.78,0.28,49.1,78.9,0.77
-Europe,Europe (EU/EEA/Western),Liechtenstein,LIE,0.04,,Cyberprep,36,Biopunk,25,Clean Sci-Fi,,,,,18,2,1,18,36,0,25,9.68,8.28,8.28,3.2,8.13,8.2,1.87,3.14,9.36,9.16,0.04,46.2,76.1,0.25
-Europe,Europe (EU/EEA/Western),Lithuania,LTU,2.02,,Solarpunk,40,Post-Cyberpunk,23,Clean Sci-Fi,,,,,23,4,4,40,23,0,6,8.33,8.83,8.87,4.69,8.16,9.4,3.32,3.55,4.94,4.23,0.11,51.6,79.4,1.28
-Europe,Europe (EU/EEA/Western),Luxembourg,LUX,0.8,,Solarpunk,38,Post-Cyberpunk,23,Clean Sci-Fi,,,,,23,6,3,38,22,0,8,9.74,8.27,8.65,4.18,8.86,9.9,2.23,5.83,6.07,5.32,0.08,46.5,74.7,-0.22
-Europe,Europe (EU/EEA/Western),Malta,MLT,0.51,,Post-Cyberpunk,43,Used Future,19,Mediterranean Solarpunk,,,,,43,19,9,3,17,1,8,8.58,8.11,8.19,3.89,8.98,3.06,3.53,4.93,3.98,4.21,0.43,54.8,93.5,0.48
-Europe,Post-Soviet Eurasia,Moldova,MDA,2.13,,Post-Cyberpunk,41,Used Future,23,Post-Soviet Brutalism,,,,,41,23,7,5,17,3,4,6.53,8.05,8.29,2.11,7.27,2.56,5.26,3.53,1.67,0.53,0.22,43.4,68.7,1.24
-Europe,Europe (EU/EEA/Western),Monaco,MCO,0.04,,Cyberprep,49,Post-Cyberpunk,32,Clean Sci-Fi,,,,,32,7,3,7,49,0,2,10.0,9.8,9.8,4.6,9.39,6.4,2.71,5.36,1.86,1.13,0.18,40.7,75.0,0.13
-Europe,Europe (EU/EEA/Western),Montenegro,MNE,0.49,,Solarpunk,49,Post-Cyberpunk,22,Mediterranean Solarpunk,,,,,22,11,4,49,10,1,3,7.31,8.26,8.15,3.24,7.86,9.18,4.89,4.59,2.31,1.15,0.24,46.9,74.4,0.82
-Europe,Europe (EU/EEA/Western),Netherlands,NLD,18.68,,Cyberprep,39,Post-Cyberpunk,30,Neo-Futurism,,,,,30,5,1,16,39,0,9,8.87,9.11,9.24,1.26,9.14,7.39,2.75,4.35,7.33,5.74,0.05,46.4,70.5,0.31
-Europe,Europe (EU/EEA/Western),North Macedonia,MKD,1.37,,Post-Cyberpunk,35,Used Future,16,Post-Soviet Brutalism,,,,,35,16,12,16,13,4,4,7.09,7.36,6.49,3.22,7.92,5.7,4.73,3.59,2.28,1.11,0.32,49.3,75.8,0.37
-Europe,Europe (EU/EEA/Western),Norway,NOR,5.86,,Cyberprep,43,Post-Cyberpunk,24,Nordic Eco-Minimalism,,,,,24,2,1,20,43,0,10,9.4,9.25,9.39,1.8,9.44,8.72,1.0,3.99,7.67,7.16,0.03,47.2,74.1,0.25
-Europe,Europe (EU/EEA/Western),Poland,POL,30.14,,Post-Cyberpunk,37,Used Future,18,Brutalist Sci-Fi,,,,,37,18,3,11,18,1,12,8.1,8.09,8.22,1.87,7.95,5.09,2.35,4.89,5.22,4.85,0.51,52.5,90.0,0.44
-Europe,Europe (EU/EEA/Western),Portugal,PRT,9.4,,Solarpunk,48,Post-Cyberpunk,22,Mediterranean Solarpunk,,,,,22,6,3,48,12,0,9,7.87,8.35,8.4,3.68,8.26,9.65,2.99,4.46,6.74,5.22,0.32,48.1,82.3,0.41
-Europe,Europe (EU/EEA/Western),Romania,ROU,14.77,,Used Future,34,Post-Cyberpunk,30,Post-Soviet Brutalism,,,,,30,34,5,12,13,2,4,7.79,8.12,7.71,2.03,7.64,5.32,4.14,5.56,2.85,1.6,0.56,47.1,76.3,0.84
-Europe,Post-Soviet Eurasia,Russia,RUS,132.89,,Classic Cyberpunk,29,Post-Cyberpunk,28,Post-Soviet Brutalism,,,,,28,18,29,4,7,9,5,7.99,3.2,3.2,4.28,7.74,2.56,3.15,4.3,4.12,1.36,0.05,43.4,69.0,-2.36
-Europe,Europe (EU/EEA/Western),San Marino,SMR,0.03,,Cyberprep,37,Post-Cyberpunk,28,Mediterranean Solarpunk,,,,,28,7,3,19,37,0,6,8.79,9.8,9.8,3.6,8.21,7.6,2.31,4.93,4.44,4.22,0.27,50.6,82.7,0.17
-Europe,Europe (EU/EEA/Western),Serbia,SRB,5.12,,Post-Cyberpunk,35,Used Future,21,Post-Soviet Brutalism,,,,,35,21,14,5,13,5,7,7.47,7.41,6.3,3.04,8.09,3.29,5.63,3.86,4.28,2.46,0.12,49.0,78.5,0.53
-Europe,Europe (EU/EEA/Western),Slovakia,SVK,4.63,,Post-Cyberpunk,40,Used Future,27,Post-Soviet Brutalism,,,,,40,27,4,3,17,1,8,7.77,8.19,7.87,1.2,8.03,2.16,3.5,4.86,4.87,3.67,0.42,49.3,86.4,0.72
-Europe,Europe (EU/EEA/Western),Slovenia,SVN,1.89,,Post-Cyberpunk,35,Cyberprep,30,Nordic Eco-Minimalism,,,,,35,11,2,9,30,0,13,8.2,8.98,8.94,1.3,8.25,5.03,2.62,4.51,6.87,5.76,0.28,47.8,82.6,0.85
-Europe,Europe (EU/EEA/Western),Spain,ESP,42.21,,Post-Cyberpunk,32,Used Future,22,Mediterranean Solarpunk,Barcelona,Solarpunk,37,17,32,22,5,20,9,1,11,7.91,8.24,8.53,3.47,8.61,7.22,2.59,6.18,5.46,4.97,0.65,52.0,90.2,0.31
-Europe,Europe (EU/EEA/Western),Sweden,SWE,11.39,,Post-Cyberpunk,34,Cyberprep,23,Nordic Eco-Minimalism,,,,,34,8,2,15,23,0,18,8.6,8.91,9.15,2.61,9.15,7.22,1.77,5.67,8.95,7.3,0.07,45.9,73.2,0.17
-Europe,Europe (EU/EEA/Western),Switzerland,CHE,9.29,,Cyberprep,35,Post-Cyberpunk,29,Clean Sci-Fi,,,,,29,4,2,10,35,0,20,9.15,9.45,9.56,3.81,8.95,6.76,1.36,4.49,8.11,8.36,0.13,47.4,82.6,0.51
-Europe,Post-Soviet Eurasia,Ukraine,UKR,28.31,Active Conflict Override,Used Future,60,Salvagepunk,17,Post-Soviet Brutalism,Kyiv,Post-Cyberpunk,37,30,7,60,11,3,0,17,2,5.71,2.0,2.0,2.15,7.0,3.32,4.32,7.85,2.18,0.58,0.96,53.2,78.8,-4.23
-Europe,Europe (EU/EEA/Western),United Kingdom,GBR,76.01,,Post-Cyberpunk,31,Used Future,27,Brutalist Sci-Fi,London,Classic Cyberpunk,42,38,31,27,4,23,8,0,7,7.98,8.31,8.6,3.5,8.49,7.45,1.24,7.13,6.65,3.9,0.68,44.7,68.7,0.04
-Europe,Europe (EU/EEA/Western),Vatican City,VAT,0.0,,Cyberprep,31,Post-Cyberpunk,25,Cassette Futurism,,,,,25,15,4,22,31,1,2,8.29,9.07,7.53,3.0,7.51,7.2,3.15,5.19,0.5,0.11,0.1,42.7,52.3,0.25
-North America,North America,Antigua and Barbuda,ATG,0.09,,Used Future,27,Post-Cyberpunk,26,Caribbean Eco-Futurism,,,,,26,27,26,3,9,5,4,7.37,7.38,7.38,5.5,6.52,2.45,6.14,3.73,2.04,0.96,0.13,48.4,70.7,0.51
-North America,North America,Bahamas,BHS,0.42,,Classic Cyberpunk,41,Used Future,32,Eco-Brutalism,,,,,19,32,41,1,2,3,2,7.46,6.42,6.42,6.99,7.9,1.25,5.62,5.46,0.97,0.28,0.33,44.7,61.6,0.02
-North America,North America,Barbados,BRB,0.25,,Post-Cyberpunk,40,Used Future,30,Caribbean Eco-Futurism,,,,,40,30,15,3,7,2,3,6.69,7.55,8.01,4.27,7.96,2.51,3.78,5.03,2.45,0.9,0.29,45.8,67.5,0.22
-North America,North America,Belize,BLZ,0.53,,Classic Cyberpunk,25,Solarpunk,24,Caribbean Eco-Futurism,,,,,14,22,25,24,4,8,3,5.7,6.65,6.65,6.24,5.85,7.31,6.59,4.4,1.06,0.13,0.09,41.5,52.8,0.63
-North America,North America,Canada,CAN,47.15,,Post-Cyberpunk,42,Used Future,20,Neo-Futurism,Vancouver,Solarpunk,37,25,42,20,4,12,14,0,8,8.23,8.42,8.7,3.08,8.97,5.96,1.32,6.37,6.62,4.22,0.43,45.9,68.4,0.11
-North America,North America,Costa Rica,CRI,5.19,,Solarpunk,35,Post-Cyberpunk,25,Biopunk,,,,,25,8,22,35,6,1,3,7.35,7.17,7.71,7.27,7.97,8.78,4.22,3.63,1.74,0.94,0.28,50.6,73.8,0.77
-North America,North America,Cuba,CUB,8.5,,Used Future,40,Classic Cyberpunk,26,Cassette Futurism,,,,,10,40,26,1,2,19,2,4.12,6.51,5.18,4.87,6.1,1.37,6.41,5.36,2.9,0.71,0.21,51.1,79.5,0.38
-North America,North America,Dominica,DMA,0.06,,Used Future,36,Post-Cyberpunk,26,Caribbean Eco-Futurism,,,,,26,36,26,2,3,5,2,6.32,6.46,6.46,5.17,7.48,1.61,4.28,5.02,1.21,0.25,0.59,44.2,57.7,0.26
-North America,North America,Dominican Republic,DOM,13.15,,Post-Cyberpunk,27,Used Future,24,Caribbean Eco-Futurism,,,,,27,24,23,8,8,7,3,7.12,6.67,6.62,4.86,6.74,4.34,6.11,3.71,0.31,0.04,0.15,39.0,56.4,1.03
-North America,North America,El Salvador,SLV,6.55,,Solarpunk,53,Used Future,14,Neo-Futurism,,,,,7,14,13,53,2,9,2,5.68,6.28,4.84,5.16,6.19,9.9,6.31,4.68,0.56,0.06,0.39,42.8,53.9,0.77
-North America,North America,Grenada,GRD,0.11,,Classic Cyberpunk,46,Post-Cyberpunk,28,Caribbean Eco-Futurism,,,,,28,12,46,1,6,4,3,6.53,6.61,6.61,7.08,7.3,1.1,4.53,3.07,3.39,1.25,0.03,47.8,65.9,0.18
-North America,North America,Guatemala,GTM,26.16,,Classic Cyberpunk,40,Solarpunk,14,Indigenous Futurism,,,,,13,13,40,14,3,14,3,5.9,4.75,5.58,7.02,5.2,5.93,6.37,2.88,0.23,0.01,0.0,36.4,48.9,0.2
-North America,North America,Haiti,HTI,15.38,Active Conflict Override,Salvagepunk,82,Used Future,9,Eco-Brutalism,,,,,1,9,6,1,0,82,1,2.44,1.4,1.4,9.9,2.44,2.91,8.57,4.1,0.25,0.0,0.0,33.5,48.0,-1.57
-North America,North America,Honduras,HND,15.92,,Classic Cyberpunk,42,Salvagepunk,18,Eco-Brutalism,,,,,10,11,42,15,2,18,2,4.82,4.72,5.13,7.18,5.42,6.51,6.83,3.1,0.71,0.01,0.0,35.3,51.3,0.34
-North America,North America,Jamaica,JAM,2.18,,Classic Cyberpunk,41,Post-Cyberpunk,22,Caribbean Eco-Futurism,,,,,22,21,41,3,4,7,2,5.68,6.11,6.68,6.55,6.77,2.29,5.81,3.72,0.77,0.21,0.06,50.2,61.7,0.9
-North America,North America,Mexico,MEX,149.89,Active Conflict Override,Classic Cyberpunk,46,Used Future,21,Brutalist Sci-Fi,,,,,10,21,46,3,1,17,2,6.73,2.0,2.0,6.14,7.57,3.53,5.39,5.32,1.6,0.2,0.29,42.0,58.0,-2.99
-North America,North America,Nicaragua,NIC,9.11,,Classic Cyberpunk,40,Salvagepunk,22,Eco-Brutalism,,,,,8,14,40,12,2,22,2,5.08,4.55,3.54,7.05,5.35,6.21,5.96,3.99,0.57,0.03,0.0,38.2,54.5,0.13
-North America,North America,Panama,PAN,5.86,,Classic Cyberpunk,48,Post-Cyberpunk,17,Neo-Futurism,,,,,17,12,48,14,4,3,2,7.65,5.96,6.31,8.5,7.19,7.21,5.57,3.95,1.17,0.29,0.27,41.2,62.5,0.39
-North America,North America,Saint Kitts and Nevis,KNA,0.04,,Post-Cyberpunk,30,Classic Cyberpunk,29,Caribbean Eco-Futurism,,,,,30,25,29,2,5,4,5,7.27,6.23,6.23,5.38,7.75,2.13,4.76,4.42,5.08,1.97,0.29,45.5,62.5,0.32
-North America,North America,Saint Lucia,LCA,0.16,,Classic Cyberpunk,69,Post-Cyberpunk,13,Caribbean Eco-Futurism,,,,,13,11,69,1,2,3,1,6.89,5.58,5.58,9.47,6.34,1.52,3.88,3.71,1.11,0.35,0.26,48.2,62.3,-0.27
-North America,North America,Saint Vincent and the Grenadines,VCT,0.08,,Used Future,37,Classic Cyberpunk,30,Caribbean Eco-Futurism,,,,,21,37,30,3,2,5,2,6.31,6.27,6.27,5.65,7.36,2.67,4.77,5.02,0.79,0.14,0.85,42.9,57.1,0.22
-North America,North America,Trinidad and Tobago,TTO,1.3,,Used Future,37,Classic Cyberpunk,35,Brutalist Sci-Fi,,,,,20,37,35,1,2,3,2,7.05,6.01,6.74,6.61,7.77,1.12,5.18,5.62,1.36,0.53,0.43,47.5,69.8,0.61
-North America,North America,United States,USA,388.92,,Used Future,35,Post-Cyberpunk,31,Neo-Futurism,Boston,Biopunk,40,34,31,35,20,3,4,1,6,8.55,7.3,7.72,6.54,8.98,4.13,1.99,6.84,7.17,4.04,0.96,43.1,65.8,-0.13
-Oceania,Oceania,Australia,AUS,34.56,,Post-Cyberpunk,42,Cyberprep,23,Pacific Eco-Adaptation,,,,,42,12,5,12,23,0,6,8.46,9.01,9.23,3.88,8.96,6.24,1.53,5.78,6.5,3.98,0.16,42.9,69.7,0.31
-Oceania,Oceania,Fiji,FJI,1.0,,Solarpunk,34,Used Future,30,Pacific Eco-Adaptation,,,,,16,30,5,34,6,6,3,5.76,7.33,7.49,2.32,5.76,7.14,6.22,4.43,2.67,0.18,0.64,35.5,48.4,0.45
-Oceania,Oceania,Kiribati,KIR,0.2,Existential Climate Risk,Salvagepunk,74,Used Future,14,Eco-Brutalism,,,,,3,14,2,5,1,74,1,3.3,6.73,6.73,1.54,4.58,5.22,9.6,3.97,0.61,0.0,0.49,29.6,53.0,0.23
-Oceania,Oceania,Marshall Islands,MHL,0.02,Existential Climate Risk,Salvagepunk,47,Used Future,13,Eco-Brutalism,,,,,12,13,12,9,5,47,2,5.23,7.85,7.85,4.45,6.29,5.6,9.6,2.85,0.75,0.01,0.0,28.9,47.8,0.41
-Oceania,Oceania,Micronesia (Federated States of),FSM,0.13,,Used Future,21,Solarpunk,20,Pacific Eco-Adaptation,,,,,15,21,19,20,8,14,3,3.46,8.58,8.58,5.27,5.4,6.2,8.75,3.1,0.91,0.01,0.0,31.9,47.2,0.14
-Oceania,Oceania,Nauru,NRU,0.02,,Post-Cyberpunk,40,Cyberprep,21,Eco-Brutalism,,,,,40,13,10,10,21,3,3,5.78,8.69,8.69,3.37,7.41,4.42,5.58,3.02,0.49,0.01,0.0,27.1,52.5,0.42
-Oceania,Oceania,New Zealand,NZL,5.83,,Post-Cyberpunk,32,Solarpunk,32,Clean Sci-Fi,,,,,32,13,4,32,13,0,6,8.05,8.65,8.96,4.2,8.72,8.59,1.71,6.22,6.35,3.78,0.22,44.3,69.7,-0.03
-Oceania,Oceania,Palau,PLW,0.01,,Solarpunk,41,Post-Cyberpunk,19,Pacific Eco-Adaptation,,,,,19,18,11,41,5,3,3,6.39,7.14,7.14,4.74,7.15,8.6,5.16,4.99,2.96,0.7,0.17,42.5,59.5,0.28
-Oceania,Oceania,Papua New Guinea,PNG,16.18,,Salvagepunk,65,Used Future,26,Indigenous Futurism,,,,,2,26,5,1,0,65,1,3.01,4.34,4.57,5.8,2.41,1.63,8.68,4.06,0.34,0.0,0.22,30.6,49.7,0.04
-Oceania,Oceania,Samoa,WSM,0.3,,Solarpunk,25,Used Future,18,Indigenous Futurism,,,,,15,18,15,25,8,16,3,5.04,7.3,7.3,5.05,4.74,6.29,7.71,2.65,1.67,0.09,0.0,25.5,57.8,0.44
-Oceania,Oceania,Solomon Islands,SLB,1.47,,Salvagepunk,55,Used Future,32,Pacific Eco-Adaptation,,,,,4,32,4,3,1,55,1,2.15,5.79,6.12,4.0,2.62,2.51,8.61,3.96,0.66,0.0,0.12,28.7,52.7,0.15
-Oceania,Oceania,Tonga,TON,0.11,,Cyberprep,32,Post-Cyberpunk,24,Pacific Eco-Adaptation,,,,,24,17,5,9,32,9,4,4.89,9.37,9.37,1.2,5.43,3.47,8.6,1.96,1.09,0.03,0.0,28.8,53.5,0.81
-Oceania,Oceania,Tuvalu,TUV,0.01,Existential Climate Risk,Salvagepunk,36,Classic Cyberpunk,15,Eco-Brutalism,,,,,14,12,15,11,10,36,2,4.45,9.31,9.31,5.5,6.12,5.8,9.6,2.62,1.04,0.02,0.0,29.6,52.5,0.21
-Oceania,Oceania,Vanuatu,VUT,0.61,,Used Future,39,Salvagepunk,29,Pacific Eco-Adaptation,,,,,11,39,6,8,4,29,3,3.37,7.24,7.55,2.76,3.84,3.47,8.12,3.72,0.97,0.03,0.0,27.2,58.4,0.61
-South America,South America,Argentina,ARG,47.64,,Used Future,33,Classic Cyberpunk,28,Brutalist Sci-Fi,,,,,25,33,28,5,4,2,3,7.1,7.26,6.94,6.21,8.17,4.68,4.98,6.0,2.7,0.9,0.18,45.7,61.1,0.99
-South America,South America,Bolivia,BOL,17.01,,Used Future,34,Classic Cyberpunk,29,Indigenous Futurism,,,,,12,34,29,6,2,15,2,5.17,5.94,5.0,5.21,6.72,4.37,6.44,4.78,0.53,0.0,0.78,34.2,50.5,0.19
-South America,South America,Brazil,BRA,211.04,,Classic Cyberpunk,42,Solarpunk,23,Eco-Brutalism,,,,,15,15,42,23,1,2,2,6.39,5.72,6.52,8.77,8.07,8.79,4.49,5.37,3.04,1.02,0.62,46.3,67.0,0.23
-South America,South America,Chile,CHL,19.54,,Solarpunk,30,Post-Cyberpunk,29,Neo-Futurism,,,,,29,16,16,30,5,1,3,7.34,7.05,7.66,6.17,8.22,8.19,3.05,5.55,2.33,1.43,0.2,52.2,77.5,-0.07
-South America,South America,Colombia,COL,58.83,,Classic Cyberpunk,55,Used Future,15,Eco-Brutalism,Medellín,Solarpunk,38,24,11,15,55,14,1,2,2,6.41,6.27,6.56,9.9,7.23,8.14,4.95,5.57,1.25,0.37,0.37,46.8,65.1,0.91
-South America,South America,Ecuador,ECU,21.72,,Classic Cyberpunk,43,Solarpunk,31,Indigenous Futurism,,,,,9,7,43,31,2,6,2,6.12,4.96,4.68,8.16,7.17,9.47,6.59,3.65,1.84,0.33,0.02,43.2,59.2,0.12
-South America,South America,Guyana,GUY,0.96,,Classic Cyberpunk,57,Post-Cyberpunk,16,Eco-Brutalism,,,,,16,12,57,1,9,3,2,9.29,6.31,5.91,8.44,6.82,1.21,6.19,3.07,1.26,0.08,0.36,35.2,51.0,0.9
-South America,South America,Paraguay,PRY,9.04,,Solarpunk,37,Classic Cyberpunk,22,Indigenous Futurism,,,,,17,14,22,37,4,4,2,6.56,6.45,5.83,6.06,7.18,8.69,5.01,4.75,0.87,0.07,0.09,36.4,56.3,0.93
-South America,South America,Peru,PER,41.53,,Classic Cyberpunk,26,Used Future,21,Indigenous Futurism,,,,,20,21,26,19,4,7,3,6.34,5.76,5.63,5.43,7.2,6.79,5.36,4.68,1.44,0.28,0.08,42.0,61.4,0.25
-South America,South America,Suriname,SUR,0.75,,Used Future,40,Solarpunk,19,Eco-Brutalism,,,,,15,40,18,19,2,4,2,6.23,6.8,7.16,5.58,6.82,7.13,5.86,6.07,1.03,0.1,0.41,38.2,54.5,0.67
-South America,South America,Uruguay,URY,3.11,,Solarpunk,33,Post-Cyberpunk,23,Clean Sci-Fi,,,,,23,22,13,33,5,1,3,7.45,7.97,8.31,6.03,8.36,8.95,4.27,6.4,2.69,1.3,0.22,48.5,66.2,0.61
-South America,South America,Venezuela,VEN,31.2,,Solarpunk,33,Classic Cyberpunk,26,Cassette Futurism,,,,,5,20,26,33,1,14,1,2.98,5.05,3.91,6.91,6.43,9.9,5.8,6.63,1.12,0.04,0.36,39.3,53.6,0.48
+Africa,Africa,Algeria,DZA,62.59,,Used Future,44,Post-Cyberpunk,26,Brutalist Sci-Fi,,,,,26,44,14,2,0,11,3,5.93,7.06,5.9,2.46,7.03,1.0,5.6,4.48,2.77,0.45,0.5,38.3,63.2,0.39
+Africa,Africa,Angola,AGO,90.65,,Classic Cyberpunk,35,Salvagepunk,35,Afrofuturism,,,,,6,16,35,6,0,35,2,4.36,5.29,5.2,9.61,4.05,5.66,8.08,3.03,0.26,0.01,0.0,23.1,59.6,0.34
+Africa,Africa,Benin,BEN,28.27,,Salvagepunk,60,Used Future,22,Afrofuturism,,,,,7,22,7,2,0,60,2,3.48,4.67,5.64,3.27,3.06,1.05,8.29,2.25,0.87,0.02,0.18,25.1,56.2,0.41
+Africa,Africa,Botswana,BWA,3.68,,Classic Cyberpunk,68,Post-Cyberpunk,12,Afrofuturism,,,,,12,12,68,1,0,6,1,6.18,6.14,6.6,9.16,6.0,1.0,6.5,2.97,1.65,0.05,0.19,33.4,50.2,0.06
+Africa,Africa,Burkina Faso,BFA,41.7,Active Conflict Override,Salvagepunk,85,Used Future,9,Eco-Brutalism,,,,,1,9,3,1,0,85,1,2.03,2.0,2.0,4.67,2.15,1.7,7.9,2.94,0.59,0.0,0.39,27.4,49.2,-1.52
+Africa,Africa,Burundi,BDI,27.73,,Salvagepunk,91,Used Future,5,Afrofuturism,,,,,1,5,2,0,0,91,1,0.6,3.3,2.69,4.74,1.3,3.14,9.48,2.26,0.59,0.0,0.37,24.9,55.0,-0.23
+Africa,Africa,Cabo Verde,CPV,0.56,,Classic Cyberpunk,28,Post-Cyberpunk,27,Mediterranean Solarpunk,,,,,27,25,28,9,0,8,3,5.47,7.77,7.76,5.52,6.43,3.94,6.41,3.18,0.71,0.15,0.42,45.8,59.6,1.04
+Africa,Africa,Cameroon,CMR,59.96,,Salvagepunk,51,Used Future,23,Afrofuturism,,,,,6,23,14,3,0,51,3,3.87,4.74,3.76,5.37,3.9,6.15,7.09,4.31,1.19,0.02,0.01,25.2,56.3,0.03
+Africa,Africa,Central African Republic,CAF,12.79,,Salvagepunk,83,Used Future,15,Eco-Brutalism,,,,,0,15,1,0,0,83,1,0.6,2.6,2.4,5.59,1.19,4.08,9.59,5.79,0.32,0.0,0.15,22.2,57.0,0.7
+Africa,Africa,Chad,TCD,46.63,,Salvagepunk,92,Used Future,6,Eco-Brutalism,,,,,0,6,1,0,0,92,1,1.39,1.33,1.12,4.17,1.21,1.0,9.9,3.89,0.7,0.0,0.0,22.1,62.5,-0.28
+Africa,Africa,Comoros,COM,1.47,,Salvagepunk,73,Used Future,11,Eco-Brutalism,,,,,5,11,7,2,0,73,2,3.25,3.74,3.11,2.16,3.68,1.0,7.42,1.93,0.45,0.0,0.07,27.5,54.1,0.02
+Africa,Africa,Congo (Republic of the),COG,12.95,,Salvagepunk,56,Classic Cyberpunk,32,Afrofuturism,,,,,3,8,32,0,0,56,1,3.73,2.75,2.4,8.47,4.31,1.32,8.66,2.34,1.08,0.02,0.05,25.0,57.0,-0.51
+Africa,Africa,Congo (Democratic Republic),COD,266.68,,Salvagepunk,85,Used Future,8,Afrofuturism,Kinshasa,Classic Cyberpunk,61,57,1,8,4,1,0,85,1,1.17,2.6,2.4,7.41,2.45,4.39,9.29,3.68,0.78,0.0,0.01,22.3,61.9,0.61
+Africa,Africa,Côte d'Ivoire,CIV,65.86,,Salvagepunk,40,Used Future,33,Afrofuturism,Abidjan,Classic Cyberpunk,58,47,9,33,11,4,0,40,3,4.63,5.62,5.0,3.51,4.19,2.96,7.06,3.75,0.53,0.01,0.27,24.1,57.4,0.82
+Africa,Africa,Djibouti,DJI,1.64,,Salvagepunk,52,Classic Cyberpunk,20,Brutalist Sci-Fi,,,,,6,18,20,2,0,52,2,4.74,3.98,3.72,6.1,4.27,4.47,8.84,3.37,0.59,0.0,0.07,32.9,49.0,0.13
+Africa,Africa,Egypt,EGY,174.84,,Used Future,49,Post-Cyberpunk,19,Brutalist Sci-Fi,New Administrative Capital,Post-Cyberpunk,34,15,19,49,13,3,0,13,3,6.29,6.61,5.7,2.43,6.47,2.02,6.28,4.66,2.95,0.15,0.57,33.1,51.6,0.17
+Africa,Africa,Equatorial Guinea,GNQ,3.61,,Salvagepunk,61,Classic Cyberpunk,16,Brutalist Sci-Fi,,,,,5,15,16,1,0,61,2,5.45,2.52,2.01,5.27,3.92,1.94,7.2,3.18,0.2,0.0,0.0,26.3,54.5,-0.19
+Africa,Africa,Eritrea,ERI,6.48,,Salvagepunk,85,Used Future,10,Cassette Futurism,,,,,1,10,3,0,0,85,1,0.74,3.17,2.56,5.6,2.33,2.04,9.9,3.66,0.43,0.0,0.68,27.8,51.2,-0.32
+Africa,Africa,Eswatini,SWZ,1.54,,Classic Cyberpunk,58,Salvagepunk,17,Afrofuturism,,,,,7,10,58,6,0,17,2,5.75,5.2,4.38,9.9,4.92,8.82,7.0,3.29,1.02,0.01,0.19,32.2,47.5,0.38
+Africa,Africa,Ethiopia,ETH,260.71,Active Conflict Override,Salvagepunk,83,Used Future,6,Afrofuturism,Addis Ababa,Solarpunk,48,46,3,6,4,2,0,83,2,2.91,2.0,2.0,3.03,2.82,6.79,7.7,1.83,1.01,0.0,0.08,27.2,52.3,-2.82
+Africa,Africa,Gabon,GAB,4.71,,Used Future,37,Classic Cyberpunk,26,Afrofuturism,,,,,13,37,26,2,0,19,3,6.26,4.53,4.45,4.68,6.02,3.36,6.44,5.03,1.86,0.09,0.32,27.2,55.9,-0.01
+Africa,Africa,Gambia,GMB,4.8,,Salvagepunk,42,Used Future,26,Afrofuturism,,,,,9,26,19,2,0,42,2,3.01,4.99,6.01,4.63,4.61,1.0,8.38,2.87,0.56,0.0,0.32,29.2,48.6,0.74
+Africa,Africa,Ghana,GHA,55.75,,Classic Cyberpunk,38,Used Future,22,Afrofuturism,,,,,15,22,38,6,0,16,3,4.76,6.52,6.31,6.72,5.03,3.32,6.17,3.0,1.22,0.03,0.42,29.0,53.4,0.19
+Africa,Africa,Guinea,GIN,26.33,,Salvagepunk,72,Used Future,9,Afrofuturism,,,,,6,9,6,4,0,72,3,3.71,3.72,2.98,1.97,3.25,5.51,6.95,1.85,0.28,0.0,0.11,26.9,52.1,0.42
+Africa,Africa,Guinea-Bissau,GNB,3.84,,Salvagepunk,77,Used Future,15,Eco-Brutalism,,,,,2,15,4,1,0,77,1,2.28,4.88,3.94,3.0,2.32,1.0,9.31,2.79,0.37,0.0,0.54,28.3,50.6,0.1
+Africa,Africa,Kenya,KEN,91.57,,Solarpunk,40,Used Future,20,Afrofuturism,Nairobi,Classic Cyberpunk,57,47,8,20,10,40,0,19,3,4.26,6.0,6.14,4.79,4.5,7.46,7.22,3.6,1.9,0.04,0.48,28.8,48.6,0.74
+Africa,Africa,Lesotho,LSO,3.16,,Salvagepunk,53,Classic Cyberpunk,16,Afrofuturism,,,,,5,15,16,9,0,53,2,2.56,3.87,4.82,7.67,3.61,7.07,7.6,3.22,0.55,0.0,0.0,31.2,47.1,-0.28
+Africa,Africa,Liberia,LBR,10.04,,Salvagepunk,80,Used Future,12,Eco-Brutalism,,,,,2,12,4,1,0,80,1,0.86,3.83,3.76,4.21,2.5,4.16,8.75,3.16,0.35,0.0,0.24,27.1,49.8,-0.69
+Africa,Africa,Libya,LBY,9.63,,Used Future,42,Classic Cyberpunk,35,Brutalist Sci-Fi,,,,,4,42,35,0,0,18,1,5.61,3.66,2.94,6.51,6.62,1.0,7.22,6.86,1.27,0.1,0.66,39.3,55.7,0.22
+Africa,Africa,Madagascar,MDG,61.35,,Salvagepunk,88,Used Future,7,Eco-Brutalism,,,,,1,7,2,1,0,88,1,1.34,2.63,2.2,4.05,1.87,2.41,8.51,3.07,0.28,0.0,0.15,26.4,54.6,-0.04
+Africa,Africa,Malawi,MWI,43.23,,Salvagepunk,63,Used Future,33,Eco-Brutalism,,,,,1,33,1,1,0,63,1,0.73,4.82,5.04,4.37,1.13,3.76,8.59,5.59,0.63,0.0,0.64,27.3,51.9,0.2
+Africa,Africa,Mali,MLI,54.79,Active Conflict Override,Salvagepunk,85,Used Future,6,Eco-Brutalism,,,,,2,6,6,0,0,85,1,2.43,2.0,2.0,4.84,3.07,1.18,9.0,2.0,0.52,0.0,0.12,22.8,58.6,-1.22
+Africa,Africa,Mauritania,MRT,11.18,,Salvagepunk,64,Used Future,17,Eco-Brutalism,,,,,6,17,9,2,0,64,2,4.03,5.35,4.22,3.01,3.88,1.91,9.2,2.43,0.29,0.01,0.0,24.7,57.5,-0.16
+Africa,Africa,Mauritius,MUS,1.0,,Used Future,35,Post-Cyberpunk,32,Afrofuturism,,,,,32,35,22,3,1,3,4,7.15,7.67,7.8,5.1,7.23,1.94,5.37,4.37,1.85,1.05,0.51,52.9,73.4,0.48
+Africa,Africa,Morocco,MAR,43.71,,Classic Cyberpunk,31,Used Future,26,Mediterranean Solarpunk,,,,,22,26,31,6,0,11,4,5.34,6.89,6.59,5.49,6.09,3.25,5.78,3.58,2.69,0.41,0.32,40.5,59.3,0.4
+Africa,Africa,Mozambique,MOZ,74.64,,Salvagepunk,70,Used Future,22,Eco-Brutalism,,,,,1,22,5,1,0,70,1,0.6,4.16,3.65,7.45,2.42,4.47,7.95,5.04,0.79,0.0,0.52,24.3,54.7,-0.29
+Africa,Africa,Namibia,NAM,4.99,,Used Future,33,Classic Cyberpunk,29,Afrofuturism,,,,,5,33,29,15,0,16,2,4.72,5.4,6.04,9.9,4.19,6.81,7.19,5.24,1.66,0.04,0.4,30.3,52.8,0.17
+Africa,Africa,Niger,NER,62.72,,Salvagepunk,84,Used Future,11,Eco-Brutalism,,,,,1,11,2,1,0,84,1,1.12,3.64,3.96,3.96,1.17,1.0,8.85,2.69,0.29,0.0,0.28,24.1,55.0,-0.66
+Africa,Africa,Nigeria,NGA,399.79,,Salvagepunk,52,Used Future,28,Afrofuturism,Lagos,Classic Cyberpunk,69,59,6,28,10,2,0,52,2,4.41,4.4,4.04,4.08,3.61,3.32,7.52,4.04,0.84,0.01,0.1,26.3,48.8,0.35
+Africa,Africa,Rwanda,RWA,25.58,,Salvagepunk,55,Used Future,20,Afrofuturism,Kigali,Solarpunk,51,42,6,20,7,9,0,55,3,3.33,6.63,5.76,4.66,3.08,4.17,8.35,2.32,1.54,0.02,0.37,28.3,52.3,0.5
+Africa,Africa,São Tomé and Príncipe,STP,0.41,,Classic Cyberpunk,37,Used Future,28,Eco-Brutalism,,,,,11,28,37,1,0,21,2,3.9,6.19,6.5,6.75,4.95,1.06,7.39,3.75,0.7,0.01,0.02,27.4,53.2,0.22
+Africa,Africa,Senegal,SEN,34.82,,Used Future,48,Salvagepunk,29,Afrofuturism,,,,,7,48,11,3,0,29,2,3.51,5.48,5.75,4.15,4.44,2.86,7.32,4.69,1.83,0.04,0.96,28.2,54.6,0.24
+Africa,Africa,Seychelles,SYC,0.14,,Post-Cyberpunk,46,Used Future,28,Eco-Brutalism,,,,,46,28,9,7,4,3,3,7.32,8.04,8.5,2.65,7.31,2.99,5.41,3.98,1.14,0.39,0.07,42.8,68.1,0.59
+Africa,Africa,Sierra Leone,SLE,14.22,,Salvagepunk,58,Used Future,22,Eco-Brutalism,,,,,4,22,6,8,0,58,2,2.83,5.17,5.48,4.87,3.08,5.48,9.3,3.43,0.47,0.0,0.27,29.1,48.1,0.3
+Africa,Africa,Somalia,SOM,44.85,Active Conflict Override,Salvagepunk,86,Used Future,12,Afrofuturism,,,,,0,12,2,0,0,86,0,0.6,1.4,1.4,7.2,1.82,3.26,9.9,5.43,0.42,0.0,0.68,22.7,60.5,-0.49
+Africa,Africa,South Africa,ZAF,83.44,,Classic Cyberpunk,62,Used Future,25,Afrofuturism,,,,,6,25,62,1,0,5,1,5.67,5.15,5.6,9.46,6.43,2.5,6.12,5.9,2.12,0.07,0.44,34.0,52.3,0.24
+Africa,Africa,South Sudan,SSD,20.31,Active Conflict Override,Salvagepunk,92,Used Future,4,Eco-Brutalism,,,,,1,4,3,0,0,92,0,0.6,1.2,1.2,6.52,2.11,1.0,9.03,3.04,0.2,0.0,0.0,27.4,47.4,-1.29
+Africa,Africa,Sudan,SDN,98.63,Active Conflict Override,Salvagepunk,85,Used Future,12,Eco-Brutalism,,,,,0,12,2,1,0,85,0,0.71,1.4,1.4,4.17,2.61,6.06,9.84,5.38,0.96,0.0,0.75,26.5,56.6,-1.31
+Africa,Africa,Tanzania,TZA,156.85,,Salvagepunk,52,Used Future,30,Afrofuturism,,,,,6,30,6,4,0,52,2,2.99,5.79,6.14,5.83,2.32,2.09,7.18,3.17,1.02,0.03,0.14,23.8,60.1,0.62
+Africa,Africa,Togo,TGO,16.17,,Salvagepunk,64,Used Future,18,Afrofuturism,,,,,5,18,9,2,0,64,2,3.17,4.06,3.54,4.21,3.44,2.11,7.12,3.02,0.77,0.01,0.39,24.9,56.9,0.38
+Africa,Africa,Tunisia,TUN,12.98,,Used Future,57,Post-Cyberpunk,16,Mediterranean Solarpunk,,,,,16,57,15,1,0,9,2,5.6,6.58,6.21,3.45,6.83,1.0,6.03,5.6,3.33,0.84,0.64,43.9,67.2,0.36
+Africa,Africa,Uganda,UGA,97.54,,Salvagepunk,73,Used Future,14,Afrofuturism,,,,,3,14,5,3,0,73,2,2.62,4.49,3.77,4.85,2.39,6.51,8.24,3.17,1.12,0.01,0.33,27.5,51.6,0.25
+Africa,Africa,Zambia,ZMB,44.47,,Used Future,34,Salvagepunk,34,Afrofuturism,,,,,5,34,18,7,0,34,2,2.82,5.26,5.54,8.72,3.74,5.72,7.35,4.91,0.81,0.01,0.5,25.9,54.9,0.1
+Africa,Africa,Zimbabwe,ZWE,29.13,,Salvagepunk,46,Classic Cyberpunk,29,Afrofuturism,,,,,5,17,29,1,0,46,2,4.07,4.73,3.84,9.34,3.9,4.37,8.04,3.57,0.71,0.01,0.09,25.9,52.6,0.28
+Asia,Asia,Afghanistan,AFG,90.36,Active Conflict Override,Salvagepunk,86,Used Future,8,Brutalist Sci-Fi,,,,,1,8,3,1,0,86,1,1.52,1.7,1.7,6.4,2.34,7.88,9.33,4.58,0.29,0.0,0.0,25.6,53.7,-2.92
+Asia,Post-Soviet Eurasia,Armenia,ARM,2.33,,Post-Cyberpunk,45,Used Future,19,Post-Soviet Brutalism,,,,,45,19,6,17,5,3,5,7.0,8.13,7.48,1.67,7.53,4.7,4.46,3.56,2.22,1.05,0.23,46.6,78.1,1.13
+Asia,Post-Soviet Eurasia,Azerbaijan,AZE,11.14,,Post-Cyberpunk,38,Used Future,25,Post-Soviet Brutalism,,,,,38,25,13,3,2,15,4,6.82,6.25,4.85,1.35,7.2,2.0,5.22,3.43,2.41,0.55,0.0,42.8,61.6,0.24
+Asia,Asia,Bahrain,BHR,2.32,,Used Future,62,Classic Cyberpunk,21,Gulf Futurism,,,,,12,62,21,0,2,2,1,7.96,8.77,7.23,6.2,8.56,1.0,6.22,7.04,2.22,0.2,1.17,35.5,36.6,0.87
+Asia,Asia,Bangladesh,BGD,223.15,,Salvagepunk,30,Post-Cyberpunk,22,Eco-Brutalism,Dhaka,Classic Cyberpunk,56,36,22,21,20,3,0,30,4,5.71,6.69,5.99,3.1,5.52,1.0,8.17,1.61,1.12,0.1,0.18,38.8,55.2,0.9
+Asia,Asia,Bhutan,BTN,0.88,,Solarpunk,79,Post-Cyberpunk,9,Silkpunk,,,,,9,6,2,79,0,2,2,6.18,8.55,8.54,1.67,6.47,9.85,7.05,3.04,1.13,0.29,0.62,46.1,58.6,0.8
+Asia,Asia,Brunei,BRN,0.52,,Post-Cyberpunk,35,Used Future,30,Monsoon-Tech Urbanism,,,,,35,30,12,1,19,1,2,8.71,9.07,9.07,4.6,8.5,1.0,5.25,5.2,2.52,1.14,0.5,43.2,64.1,0.88
+Asia,Asia,Cambodia,KHM,22.85,,Classic Cyberpunk,43,Salvagepunk,22,Monsoon-Tech Urbanism,,,,,17,9,43,6,0,22,3,5.41,6.83,5.25,6.2,5.34,3.96,6.7,1.4,0.48,0.02,0.05,35.0,55.2,1.03
+Asia,Asia,China,CHN,1135.13,,Post-Cyberpunk,38,Used Future,20,Sinofuturism,Shenzhen,Cyberprep,42,36,38,20,14,10,6,2,10,7.1,8.82,7.08,3.8,8.48,4.71,4.48,3.8,5.05,3.68,0.89,54.6,85.0,1.2
+Asia,Asia,Cyprus,CYP,1.5,,Post-Cyberpunk,42,Cyberprep,35,Mediterranean Solarpunk,,,,,42,6,4,7,35,1,5,8.54,8.03,8.2,2.68,8.5,4.33,3.48,2.78,3.9,3.04,0.06,48.5,82.3,0.22
+Asia,Post-Soviet Eurasia,Georgia,GEO,3.55,,Solarpunk,40,Post-Cyberpunk,27,Post-Soviet Brutalism,,,,,27,6,6,40,17,1,3,7.36,8.36,7.35,3.47,8.09,7.98,4.39,3.12,2.65,0.91,0.13,43.1,65.5,1.01
+Asia,Asia,India,IND,1700.95,,Used Future,37,Post-Cyberpunk,21,Monsoon-Tech Urbanism,Mumbai,Classic Cyberpunk,60,52,21,37,8,10,0,20,4,5.55,7.06,6.13,1.24,5.6,3.37,6.48,3.36,1.84,0.23,0.67,41.3,54.3,0.82
+Asia,Asia,Indonesia,IDN,322.53,,Post-Cyberpunk,42,Classic Cyberpunk,21,Monsoon-Tech Urbanism,Jakarta,Classic Cyberpunk,62,41,42,16,21,6,1,10,4,6.55,7.96,6.54,3.59,6.6,2.42,5.49,2.06,1.57,0.19,0.09,39.1,54.0,0.98
+Asia,Asia,Iran,IRN,100.97,,Classic Cyberpunk,35,Post-Cyberpunk,26,Brutalist Sci-Fi,,,,,26,23,35,2,0,10,4,6.43,6.63,5.43,4.99,7.2,1.0,5.57,3.52,3.76,1.44,0.23,46.5,75.9,0.67
+Asia,Asia,Iraq,IRQ,80.52,,Used Future,30,Salvagepunk,26,Brutalist Sci-Fi,,,,,18,30,22,1,0,26,3,5.3,6.09,5.08,3.13,6.64,1.0,7.86,3.53,1.22,0.02,0.1,30.2,51.5,0.58
+Asia,Asia,Israel,ISR,14.6,,Post-Cyberpunk,38,Used Future,30,Neo-Futurism,Tel Aviv,Biopunk,31,26,38,30,13,3,10,1,5,8.07,8.14,8.11,4.77,8.61,3.18,3.07,6.08,9.05,3.15,0.31,33.8,62.4,0.29
+Asia,Asia,Japan,JPN,98.1,,Used Future,40,Post-Cyberpunk,30,Clean Sci-Fi,Tokyo,Biopunk,33,17,30,40,6,3,5,0,16,7.67,8.98,9.13,3.83,8.83,3.27,2.38,7.16,7.1,7.01,0.99,53.1,92.7,0.28
+Asia,Asia,Jordan,JOR,17.8,,Used Future,52,Post-Cyberpunk,22,Brutalist Sci-Fi,,,,,22,52,9,10,0,4,3,5.39,8.02,8.16,3.36,6.69,4.37,5.26,5.78,2.56,0.16,0.55,34.9,54.1,0.87
+Asia,Post-Soviet Eurasia,Kazakhstan,KAZ,28.48,,Post-Cyberpunk,43,Cyberprep,19,Post-Soviet Brutalism,,,,,43,17,11,4,19,3,3,7.82,8.06,6.63,2.93,7.68,2.2,3.62,3.63,1.81,0.25,0.09,33.2,63.1,1.44
+Asia,Asia,Kuwait,KWT,6.91,,Post-Cyberpunk,35,Used Future,26,Gulf Futurism,,,,,35,26,26,1,8,2,2,7.99,8.29,8.04,5.77,7.59,1.0,5.43,4.32,1.2,0.09,0.0,35.8,32.2,0.93
+Asia,Post-Soviet Eurasia,Kyrgyzstan,KGZ,10.34,,Solarpunk,33,Post-Cyberpunk,25,Post-Soviet Brutalism,,,,,25,12,11,33,0,15,4,5.41,5.33,4.87,2.47,6.0,8.41,4.16,3.06,0.69,0.01,0.0,32.9,54.0,0.64
+Asia,Asia,Laos,LAO,10.09,,Solarpunk,31,Salvagepunk,20,Monsoon-Tech Urbanism,,,,,18,9,18,31,0,20,4,5.2,6.01,5.42,4.13,5.52,7.33,6.49,1.77,0.32,0.01,0.1,36.3,49.1,0.81
+Asia,Asia,Lebanon,LBN,7.23,Active Conflict Override,Used Future,46,Salvagepunk,29,Brutalist Sci-Fi,,,,,3,46,20,1,0,29,1,4.65,2.0,2.0,4.99,5.67,5.88,6.34,7.72,3.37,0.22,0.56,39.5,54.2,-3.64
+Asia,Asia,Malaysia,MYS,45.85,,Post-Cyberpunk,44,Classic Cyberpunk,20,Monsoon-Tech Urbanism,,,,,44,17,20,5,8,2,4,7.68,8.54,8.43,5.59,7.48,3.17,3.92,3.54,3.48,1.18,0.31,43.3,57.6,1.06
+Asia,Asia,Maldives,MDV,0.6,Existential Climate Risk,Used Future,86,Post-Cyberpunk,5,Eco-Brutalism,,,,,5,86,3,1,0,4,1,6.35,7.5,7.81,2.14,6.25,1.55,9.6,4.77,1.26,0.73,1.18,50.7,93.9,0.39
+Asia,Asia,Mongolia,MNG,4.79,,Post-Cyberpunk,47,Classic Cyberpunk,21,Post-Soviet Brutalism,,,,,47,16,21,3,2,8,3,6.58,6.33,5.83,3.18,7.58,1.59,4.94,2.51,1.32,0.08,0.0,34.7,55.8,0.35
+Asia,Asia,Myanmar,MMR,57.94,Active Conflict Override,Salvagepunk,67,Used Future,13,Eco-Brutalism,,,,,5,13,12,1,0,67,2,4.32,2.0,2.0,3.16,4.54,4.01,7.65,3.23,0.29,0.01,0.14,38.4,51.3,-3.06
+Asia,Asia,Nepal,NPL,35.62,,Solarpunk,78,Post-Cyberpunk,8,Silkpunk,,,,,8,4,3,78,0,5,2,4.44,7.14,7.07,2.68,6.03,9.7,7.21,1.98,0.98,0.05,0.15,38.6,47.1,0.9
+Asia,Asia,North Korea,PRK,24.68,,Salvagepunk,49,Classic Cyberpunk,28,Cassette Futurism,Pyongyang,Used Future,69,55,5,14,28,2,0,49,2,2.68,3.69,2.89,6.0,4.95,4.81,7.02,4.0,0.47,0.02,0.11,43.7,63.7,0.77
+Asia,Asia,Oman,OMN,8.75,,Post-Cyberpunk,38,Cyberprep,24,Gulf Futurism,,,,,38,15,18,1,24,2,2,7.55,9.26,8.45,5.2,7.98,1.27,5.57,3.33,2.24,0.13,0.0,32.6,40.5,1.35
+Asia,Asia,Pakistan,PAK,414.44,,Salvagepunk,42,Used Future,24,Eco-Brutalism,Karachi,Classic Cyberpunk,54,39,9,24,15,7,0,42,3,4.11,5.9,5.09,4.45,4.44,4.83,7.68,3.13,1.4,0.02,0.5,28.5,51.7,0.45
+Asia,Asia,Palestine,PSE,9.43,Active Conflict Override,Salvagepunk,58,Classic Cyberpunk,25,Brutalist Sci-Fi,,,,,4,10,25,1,0,58,2,3.5,1.6,1.6,4.98,5.73,5.55,8.05,3.51,1.98,0.02,0.1,31.3,53.7,-5.35
+Asia,Asia,Philippines,PHL,135.03,,Post-Cyberpunk,28,Used Future,27,Monsoon-Tech Urbanism,Manila,Classic Cyberpunk,62,40,28,27,22,5,0,15,3,5.82,6.69,5.75,3.57,6.34,2.41,5.64,3.26,1.3,0.12,0.31,39.7,46.8,0.86
+Asia,Asia,Qatar,QAT,4.67,,Post-Cyberpunk,36,Cyberprep,32,Gulf Futurism,,,,,36,16,12,1,32,1,2,9.57,8.16,7.6,4.35,8.66,1.16,4.85,4.38,3.12,0.33,0.0,32.3,27.8,0.09
+Asia,Asia,Saudi Arabia,SAU,52.68,,Post-Cyberpunk,34,Classic Cyberpunk,25,Gulf Futurism,Riyadh,Cyberprep,51,28,34,14,25,1,23,1,2,8.61,9.15,7.99,6.28,9.13,1.0,5.56,4.09,3.21,0.31,0.04,33.0,42.3,1.12
+Asia,Asia,Singapore,SGP,5.9,,Cyberprep,37,Post-Cyberpunk,27,Clean Sci-Fi,,,,,27,4,5,1,37,0,26,9.83,9.8,9.78,5.47,9.08,1.19,2.42,4.02,7.85,10.0,0.23,56.1,77.4,0.69
+Asia,Asia,South Korea,KOR,39.86,,Biopunk,34,Post-Cyberpunk,32,Neo-Futurism,,,,,32,6,3,1,24,0,34,8.41,9.76,9.7,3.87,8.98,2.05,2.07,4.24,9.41,10.0,0.24,60.1,103.4,1.33
+Asia,Asia,Sri Lanka,LKA,24.66,,Solarpunk,29,Used Future,28,Monsoon-Tech Urbanism,,,,,15,28,18,29,0,7,3,5.85,6.5,7.14,5.39,5.72,6.74,5.92,4.2,0.88,0.18,0.74,42.9,63.0,0.53
+Asia,Asia,Syria,SYR,40.82,Active Conflict Override,Salvagepunk,68,Used Future,20,Brutalist Sci-Fi,,,,,3,20,7,1,0,68,1,3.26,1.8,1.8,1.2,4.9,1.0,7.8,4.69,0.66,0.0,0.08,34.0,46.6,-3.44
+Asia,Asia,Taiwan,TWN,17.3,,Post-Cyberpunk,42,Cyberprep,21,Nanopunk,,,,,42,20,8,3,21,1,5,8.39,7.89,8.28,3.18,7.8,2.17,3.59,4.3,2.1,2.31,0.24,58.1,102.2,0.68
+Asia,Post-Soviet Eurasia,Tajikistan,TJK,17.12,,Solarpunk,46,Post-Cyberpunk,15,Post-Soviet Brutalism,,,,,15,6,15,46,0,15,3,4.73,6.71,5.16,4.96,4.99,9.26,4.93,1.92,0.64,0.01,0.0,30.3,53.2,0.76
+Asia,Asia,Thailand,THA,61.98,,Post-Cyberpunk,32,Used Future,30,Monsoon-Tech Urbanism,Bangkok,Classic Cyberpunk,38,20,32,30,18,5,1,8,6,6.95,6.93,6.36,3.45,7.14,2.68,6.01,3.77,3.22,1.62,0.3,50.5,75.0,0.89
+Asia,Asia,Timor-Leste,TLS,2.01,,Used Future,48,Salvagepunk,33,Pacific Eco-Adaptation,,,,,9,48,6,2,0,33,2,3.18,6.84,7.0,1.79,4.07,1.0,8.19,3.85,0.59,0.0,0.49,34.7,42.7,0.89
+Asia,Asia,Turkey,TUR,88.86,,Classic Cyberpunk,46,Post-Cyberpunk,27,Brutalist Sci-Fi,,,,,27,7,46,4,9,3,4,7.9,6.9,5.33,7.42,8.42,5.13,4.4,3.03,4.49,2.12,0.2,47.6,67.4,0.53
+Asia,Post-Soviet Eurasia,Turkmenistan,TKM,10.04,,Classic Cyberpunk,45,Post-Cyberpunk,23,Post-Soviet Brutalism,,,,,23,17,45,1,1,11,2,7.03,7.36,5.66,6.01,6.81,1.0,6.84,2.76,0.53,0.03,0.0,36.0,53.9,1.33
+Asia,Asia,United Arab Emirates,ARE,17.21,,Post-Cyberpunk,40,Cyberprep,40,Gulf Futurism,Dubai,Cyberprep,59,19,40,11,4,2,40,1,2,8.73,8.89,8.18,1.75,9.21,1.98,4.63,3.98,4.6,0.65,0.0,32.7,27.0,0.4
+Asia,Post-Soviet Eurasia,Uzbekistan,UZB,57.94,,Post-Cyberpunk,50,Classic Cyberpunk,20,Post-Soviet Brutalism,,,,,50,13,20,6,1,6,4,6.18,8.23,6.65,3.7,7.66,2.83,4.54,2.38,1.53,0.13,0.12,30.5,61.7,1.52
+Asia,Asia,Vietnam,VNM,108.4,,Post-Cyberpunk,38,Classic Cyberpunk,23,Monsoon-Tech Urbanism,,,,,38,8,23,17,4,6,4,6.85,8.18,6.91,4.68,7.49,5.27,6.54,1.44,2.05,0.62,0.03,43.6,66.0,1.22
+Asia,Asia,Yemen,YEM,82.18,Active Conflict Override,Salvagepunk,84,Used Future,11,Eco-Brutalism,,,,,1,11,4,0,0,84,0,1.15,1.3,1.3,5.11,2.8,2.29,9.44,5.06,0.48,0.0,0.33,26.8,55.0,-3.1
+Europe,Europe (EU/EEA/Western),Albania,ALB,2.02,,Solarpunk,69,Post-Cyberpunk,17,Mediterranean Solarpunk,,,,,17,3,2,69,6,1,2,7.11,8.43,7.85,2.73,7.95,9.85,4.78,2.59,1.46,0.98,0.21,54.6,84.3,1.45
+Europe,Europe (EU/EEA/Western),Andorra,AND,0.07,,Post-Cyberpunk,33,Solarpunk,30,Clean Sci-Fi,,,,,33,6,4,30,24,0,3,8.73,8.09,8.09,3.6,8.98,8.0,2.71,4.18,1.35,1.48,0.1,57.6,96.5,-0.09
+Europe,Europe (EU/EEA/Western),Austria,AUT,8.39,,Solarpunk,35,Post-Cyberpunk,24,Nordic Eco-Minimalism,,,,,24,8,3,35,14,0,16,8.36,8.56,8.71,3.37,8.39,8.44,1.79,5.34,7.8,6.99,0.5,48.7,82.1,0.33
+Europe,Post-Soviet Eurasia,Belarus,BLR,6.75,,Post-Cyberpunk,46,Cyberprep,23,Post-Soviet Brutalism,,,,,46,15,7,2,23,3,4,7.46,7.77,5.97,1.2,8.58,1.23,3.94,3.4,2.79,1.46,0.1,49.2,77.3,1.19
+Europe,Europe (EU/EEA/Western),Belgium,BEL,11.69,,Post-Cyberpunk,33,Used Future,29,Neo-Futurism,,,,,33,29,3,9,12,1,13,8.3,8.44,8.72,1.99,8.8,5.14,3.01,6.44,7.55,5.61,0.66,46.7,73.4,0.17
+Europe,Europe (EU/EEA/Western),Bosnia and Herzegovina,BIH,2.17,,Post-Cyberpunk,41,Solarpunk,18,Post-Soviet Brutalism,,,,,41,16,11,18,4,5,5,7.0,7.21,6.58,2.78,7.63,5.07,4.74,3.28,2.02,1.22,0.14,52.9,85.1,0.42
+Europe,Europe (EU/EEA/Western),Bulgaria,BGR,4.93,,Post-Cyberpunk,34,Classic Cyberpunk,25,Post-Soviet Brutalism,,,,,34,19,25,6,10,1,5,7.77,7.95,7.19,6.19,8.34,4.46,3.71,4.9,4.0,2.55,0.2,47.8,82.1,0.71
+Europe,Europe (EU/EEA/Western),Croatia,HRV,2.98,,Solarpunk,33,Post-Cyberpunk,27,Mediterranean Solarpunk,,,,,27,5,3,33,25,1,6,8.2,8.29,8.2,2.71,8.14,7.87,3.99,3.05,4.92,3.77,0.14,50.1,78.3,0.74
+Europe,Europe (EU/EEA/Western),Czechia,CZE,9.45,,Post-Cyberpunk,44,Cyberprep,22,Brutalist Sci-Fi,,,,,44,20,3,3,22,0,8,8.17,8.89,9.1,1.69,8.57,2.45,1.95,5.73,6.03,4.59,0.24,46.7,80.0,0.99
+Europe,Europe (EU/EEA/Western),Denmark,DNK,6.08,,Cyberprep,38,Solarpunk,31,Nordic Eco-Minimalism,,,,,19,1,1,31,38,0,10,8.94,9.79,9.8,2.9,8.94,9.36,1.92,3.37,8.88,7.34,0.02,45.3,69.9,0.63
+Europe,Europe (EU/EEA/Western),Estonia,EST,1.1,,Post-Cyberpunk,29,Solarpunk,23,Clean Sci-Fi,,,,,29,17,2,23,19,0,10,7.89,9.48,9.57,2.51,8.17,7.04,2.9,6.16,6.17,5.21,0.17,49.4,83.7,1.18
+Europe,Europe (EU/EEA/Western),Finland,FIN,5.2,,Post-Cyberpunk,34,Cyberprep,27,Nordic Eco-Minimalism,,,,,34,8,2,14,27,0,15,8.19,9.77,9.78,2.3,8.82,6.27,1.17,5.19,8.48,7.09,0.4,48.2,74.0,0.68
+Europe,Europe (EU/EEA/Western),France,FRA,67.85,,Used Future,38,Post-Cyberpunk,37,Neo-Futurism,,,,,37,38,6,4,8,0,7,7.98,8.37,8.69,3.42,8.69,3.59,2.02,6.79,6.38,3.95,0.79,44.8,72.4,0.25
+Europe,Europe (EU/EEA/Western),Germany,DEU,75.61,,Post-Cyberpunk,33,Solarpunk,19,Brutalist Sci-Fi,Munich,Cyberprep,39,23,33,15,4,19,16,0,13,8.47,8.97,9.2,4.38,8.66,7.0,1.31,6.47,7.38,6.21,0.26,46.6,79.9,0.44
+Europe,Europe (EU/EEA/Western),Greece,GRC,8.2,,Post-Cyberpunk,35,Used Future,20,Mediterranean Solarpunk,,,,,35,20,6,17,10,1,11,7.51,8.51,8.31,3.49,8.6,6.12,3.1,5.35,6.13,4.72,0.68,50.5,84.0,0.89
+Europe,Europe (EU/EEA/Western),Hungary,HUN,8.4,,Post-Cyberpunk,36,Used Future,22,Post-Soviet Brutalism,,,,,36,22,10,12,11,2,7,7.77,7.71,7.19,3.53,8.47,5.25,3.76,4.79,5.48,3.03,0.57,45.5,73.3,0.35
+Europe,Europe (EU/EEA/Western),Iceland,ISL,0.43,,Solarpunk,49,Post-Cyberpunk,22,Nordic Eco-Minimalism,,,,,22,7,1,49,13,0,8,8.64,8.68,8.97,1.82,9.41,9.85,2.11,6.24,7.39,5.84,0.27,47.4,71.9,0.06
+Europe,Europe (EU/EEA/Western),Ireland,IRL,5.93,GNI* Adjusted,Cyberprep,41,Post-Cyberpunk,31,Biopunk,,,,,31,7,1,13,41,0,7,8.57,9.64,9.69,1.78,8.3,5.97,2.18,4.56,6.55,4.74,0.17,45.7,70.9,0.94
+Europe,Europe (EU/EEA/Western),Italy,ITA,47.58,,Used Future,42,Post-Cyberpunk,26,Mediterranean Solarpunk,Milan,Biopunk,31,22,26,42,7,10,6,0,9,7.82,8.83,8.75,4.18,8.18,5.52,2.89,6.94,5.1,4.66,1.07,53.0,89.7,0.98
+Europe,Europe (EU/EEA/Western),Kosovo,OWID_KOS,1.57,,Post-Cyberpunk,40,Classic Cyberpunk,29,Post-Soviet Brutalism,,,,,40,17,29,4,0,6,4,6.69,7.45,7.25,5.29,6.15,1.49,4.52,2.39,1.5,0.52,0.0,48.5,62.8,0.69
+Europe,Europe (EU/EEA/Western),Latvia,LVA,1.38,,Solarpunk,38,Post-Cyberpunk,27,Nordic Eco-Minimalism,,,,,27,11,5,38,13,1,5,7.79,8.15,8.56,3.83,7.86,7.98,3.48,4.59,4.05,2.78,0.28,49.1,78.9,0.77
+Europe,Europe (EU/EEA/Western),Liechtenstein,LIE,0.04,,Cyberprep,33,Biopunk,24,Clean Sci-Fi,,,,,18,2,1,22,33,0,24,9.68,8.12,8.12,3.2,8.13,8.2,1.91,3.14,9.36,9.09,0.04,46.2,76.1,0.25
+Europe,Europe (EU/EEA/Western),Lithuania,LTU,2.02,,Solarpunk,34,Post-Cyberpunk,26,Clean Sci-Fi,,,,,26,4,5,34,24,0,7,8.33,8.83,8.87,4.69,8.16,8.36,3.32,3.55,4.94,4.23,0.11,51.6,79.4,1.28
+Europe,Europe (EU/EEA/Western),Luxembourg,LUX,0.8,,Solarpunk,39,Post-Cyberpunk,23,Clean Sci-Fi,,,,,23,6,3,39,22,0,7,9.74,8.27,8.65,4.18,8.86,9.39,2.23,5.83,6.07,5.32,0.08,46.5,74.7,-0.22
+Europe,Europe (EU/EEA/Western),Malta,MLT,0.51,,Post-Cyberpunk,43,Used Future,20,Mediterranean Solarpunk,,,,,43,20,9,3,16,1,8,8.58,8.11,8.19,3.89,8.98,2.59,3.53,4.93,3.98,4.21,0.43,54.8,93.5,0.48
+Europe,Post-Soviet Eurasia,Moldova,MDA,2.13,,Post-Cyberpunk,49,Used Future,28,Post-Soviet Brutalism,,,,,49,28,9,5,1,4,4,6.53,8.05,8.29,2.11,7.27,2.05,5.26,3.53,1.67,0.53,0.22,43.4,68.7,1.24
+Europe,Europe (EU/EEA/Western),Monaco,MCO,0.04,,Cyberprep,48,Post-Cyberpunk,31,Clean Sci-Fi,,,,,31,7,3,9,48,0,2,10.0,9.8,9.8,4.6,9.39,6.4,2.71,5.36,1.86,1.13,0.18,40.7,75.0,0.92
+Europe,Europe (EU/EEA/Western),Montenegro,MNE,0.49,,Solarpunk,44,Post-Cyberpunk,25,Mediterranean Solarpunk,,,,,25,13,5,44,9,1,3,7.31,8.26,8.15,3.24,7.86,8.22,4.89,4.59,2.31,1.15,0.24,46.9,74.4,0.82
+Europe,Europe (EU/EEA/Western),Netherlands,NLD,18.68,,Cyberprep,39,Post-Cyberpunk,32,Neo-Futurism,,,,,32,5,1,13,39,0,10,8.87,9.11,9.24,1.26,9.14,6.42,2.75,4.35,7.33,5.74,0.05,46.4,70.5,0.31
+Europe,Europe (EU/EEA/Western),North Macedonia,MKD,1.37,,Post-Cyberpunk,38,Solarpunk,18,Post-Soviet Brutalism,,,,,38,17,12,18,6,4,5,7.09,7.36,6.49,3.22,7.92,5.46,4.73,3.59,2.28,1.11,0.32,49.3,75.8,0.37
+Europe,Europe (EU/EEA/Western),Norway,NOR,5.86,,Cyberprep,36,Solarpunk,35,Nordic Eco-Minimalism,,,,,19,1,1,35,36,0,8,9.4,9.25,9.39,1.8,9.44,9.76,1.0,3.99,7.67,7.16,0.03,47.2,74.1,0.25
+Europe,Europe (EU/EEA/Western),Poland,POL,30.14,,Post-Cyberpunk,38,Used Future,18,Brutalist Sci-Fi,,,,,38,18,3,10,18,1,12,8.1,8.09,8.22,1.87,7.95,4.54,2.35,4.89,5.22,4.85,0.51,52.5,90.0,0.44
+Europe,Europe (EU/EEA/Western),Portugal,PRT,9.4,,Solarpunk,42,Post-Cyberpunk,24,Mediterranean Solarpunk,,,,,24,7,4,42,13,0,10,7.87,8.35,8.4,3.68,8.26,8.61,2.99,4.46,6.74,5.22,0.32,48.1,82.3,0.41
+Europe,Europe (EU/EEA/Western),Romania,ROU,14.77,,Used Future,36,Post-Cyberpunk,31,Post-Soviet Brutalism,,,,,31,36,5,14,8,2,4,7.79,8.12,7.71,2.03,7.64,5.23,4.14,5.56,2.85,1.6,0.56,47.1,76.3,0.84
+Europe,Post-Soviet Eurasia,Russia,RUS,132.89,,Post-Cyberpunk,32,Classic Cyberpunk,24,Post-Soviet Brutalism,,,,,32,21,24,2,10,6,5,7.99,5.69,4.39,4.28,7.74,2.2,3.15,4.49,4.12,1.54,0.05,43.4,69.0,0.13
+Europe,Europe (EU/EEA/Western),San Marino,SMR,0.03,,Cyberprep,32,Post-Cyberpunk,27,Mediterranean Solarpunk,,,,,27,7,3,25,32,0,6,8.79,9.49,9.49,3.6,8.21,7.6,2.38,4.93,4.44,4.17,0.27,50.6,82.7,0.63
+Europe,Europe (EU/EEA/Western),Serbia,SRB,5.12,,Post-Cyberpunk,35,Used Future,21,Post-Soviet Brutalism,,,,,35,21,14,5,13,5,7,7.47,7.41,6.3,3.04,8.09,3.12,5.63,3.86,4.28,2.46,0.12,49.0,78.5,0.53
+Europe,Europe (EU/EEA/Western),Slovakia,SVK,4.63,,Post-Cyberpunk,40,Used Future,27,Post-Soviet Brutalism,,,,,40,27,4,3,17,1,8,7.77,8.19,7.87,1.2,8.03,1.91,3.5,4.86,4.87,3.67,0.42,49.3,86.4,0.72
+Europe,Europe (EU/EEA/Western),Slovenia,SVN,1.89,,Post-Cyberpunk,35,Cyberprep,30,Nordic Eco-Minimalism,,,,,35,11,2,9,30,0,13,8.2,8.98,8.94,1.3,8.25,4.76,2.62,4.51,6.87,5.76,0.28,47.8,82.6,0.85
+Europe,Europe (EU/EEA/Western),Spain,ESP,42.21,,Post-Cyberpunk,32,Used Future,23,Mediterranean Solarpunk,Barcelona,Solarpunk,44,25,32,23,5,19,9,1,11,7.91,8.24,8.53,3.47,8.61,6.61,2.59,6.18,5.46,4.97,0.65,52.0,90.2,0.31
+Europe,Europe (EU/EEA/Western),Sweden,SWE,11.39,,Post-Cyberpunk,32,Cyberprep,22,Nordic Eco-Minimalism,,,,,32,8,2,20,22,0,16,8.6,8.91,9.15,2.61,9.15,7.38,1.77,5.67,8.95,7.3,0.07,45.9,73.2,0.17
+Europe,Europe (EU/EEA/Western),Switzerland,CHE,9.29,,Cyberprep,34,Post-Cyberpunk,28,Clean Sci-Fi,,,,,28,4,2,13,34,0,19,9.15,9.45,9.56,3.81,8.95,7.01,1.36,4.49,8.11,8.36,0.13,47.4,82.6,0.51
+Europe,Post-Soviet Eurasia,Ukraine,UKR,28.31,Active Conflict Override,Used Future,62,Salvagepunk,17,Post-Soviet Brutalism,Kyiv,Post-Cyberpunk,38,31,7,62,11,1,0,17,2,5.71,2.0,2.0,2.15,7.0,2.81,4.32,7.85,2.18,0.58,0.96,53.2,78.8,-4.23
+Europe,Europe (EU/EEA/Western),United Kingdom,GBR,76.01,,Post-Cyberpunk,32,Used Future,30,Brutalist Sci-Fi,London,Classic Cyberpunk,42,37,32,30,5,18,8,0,7,7.98,8.31,8.6,3.5,8.49,6.48,1.24,7.13,6.65,3.9,0.68,44.7,68.7,0.04
+Europe,Europe (EU/EEA/Western),Vatican City,VAT,0.0,,Solarpunk,33,Post-Cyberpunk,29,Cassette Futurism,,,,,29,18,6,33,11,1,2,8.29,8.53,7.13,3.0,7.51,7.2,3.25,5.19,0.5,0.1,0.1,42.7,52.3,0.25
+North America,North America,Antigua and Barbuda,ATG,0.09,,Used Future,30,Post-Cyberpunk,29,Caribbean Eco-Futurism,,,,,29,30,29,3,0,5,4,7.37,7.35,7.35,5.5,6.52,1.89,6.14,3.73,2.04,0.96,0.13,48.4,70.7,0.51
+North America,North America,Bahamas,BHS,0.42,,Classic Cyberpunk,41,Used Future,32,Eco-Brutalism,,,,,19,32,41,1,2,3,2,7.46,6.42,6.42,6.99,7.9,1.0,5.62,5.46,0.97,0.28,0.33,44.7,61.6,0.02
+North America,North America,Barbados,BRB,0.25,,Post-Cyberpunk,43,Used Future,32,Caribbean Eco-Futurism,,,,,43,32,16,3,1,2,3,6.69,7.55,8.01,4.27,7.96,1.96,3.78,5.03,2.45,0.9,0.29,45.8,67.5,0.22
+North America,North America,Belize,BLZ,0.53,,Solarpunk,45,Classic Cyberpunk,19,Caribbean Eco-Futurism,,,,,11,16,19,45,0,7,2,5.7,6.58,6.58,6.24,5.85,8.55,6.59,4.4,1.06,0.12,0.09,41.5,52.8,0.63
+North America,North America,Canada,CAN,47.15,,Post-Cyberpunk,39,Used Future,18,Neo-Futurism,Vancouver,Solarpunk,44,26,39,18,4,18,14,0,7,8.23,8.42,8.7,3.08,8.97,6.46,1.32,6.37,6.62,4.22,0.43,45.9,68.4,0.11
+North America,North America,Costa Rica,CRI,5.19,,Solarpunk,55,Post-Cyberpunk,18,Biopunk,,,,,18,5,15,55,4,1,2,7.35,7.17,7.71,7.27,7.97,9.84,4.22,3.63,1.74,0.94,0.28,50.6,73.8,0.77
+North America,North America,Cuba,CUB,8.5,,Used Future,41,Classic Cyberpunk,26,Cassette Futurism,,,,,11,41,26,1,0,19,2,4.12,6.51,5.18,4.87,6.1,1.0,6.41,5.36,2.9,0.71,0.21,51.1,79.5,0.38
+North America,North America,Dominica,DMA,0.06,,Used Future,37,Post-Cyberpunk,27,Caribbean Eco-Futurism,,,,,27,37,27,2,0,5,2,6.32,6.46,6.46,5.17,7.48,1.27,4.28,5.02,1.21,0.25,0.59,44.2,57.7,0.26
+North America,North America,Dominican Republic,DOM,13.15,,Post-Cyberpunk,29,Used Future,27,Caribbean Eco-Futurism,,,,,29,27,26,8,0,7,3,7.12,6.67,6.62,4.86,6.74,3.8,6.11,3.71,0.31,0.04,0.15,39.0,56.4,1.03
+North America,North America,El Salvador,SLV,6.55,,Used Future,25,Classic Cyberpunk,25,Neo-Futurism,,,,,13,25,25,18,0,16,3,5.68,6.28,4.84,5.16,6.19,8.94,6.31,4.68,0.56,0.06,0.39,42.8,53.9,0.77
+North America,North America,Grenada,GRD,0.11,,Classic Cyberpunk,48,Post-Cyberpunk,30,Caribbean Eco-Futurism,,,,,30,13,48,1,1,4,3,6.53,6.61,6.61,7.08,7.3,1.0,4.53,3.07,3.39,1.25,0.03,47.8,65.9,0.18
+North America,North America,Guatemala,GTM,26.16,,Classic Cyberpunk,41,Solarpunk,16,Indigenous Futurism,,,,,13,13,41,16,0,14,3,5.9,4.75,5.58,7.02,5.2,6.43,6.37,2.88,0.23,0.01,0.0,36.4,48.9,0.2
+North America,North America,Haiti,HTI,15.38,Active Conflict Override,Salvagepunk,78,Used Future,14,Eco-Brutalism,,,,,1,14,6,0,0,78,1,2.44,1.4,1.4,9.9,2.44,2.33,8.57,5.25,0.25,0.0,0.0,33.5,48.0,-1.57
+North America,North America,Honduras,HND,15.92,,Classic Cyberpunk,47,Salvagepunk,19,Eco-Brutalism,,,,,11,13,47,8,0,19,2,4.82,4.72,5.13,7.18,5.42,6.14,6.83,3.1,0.71,0.01,0.0,35.3,51.3,0.34
+North America,North America,Jamaica,JAM,2.18,,Classic Cyberpunk,43,Post-Cyberpunk,23,Caribbean Eco-Futurism,,,,,23,22,43,2,0,7,3,5.68,6.11,6.68,6.55,6.77,1.83,5.81,3.72,0.77,0.21,0.06,50.2,61.7,0.9
+North America,North America,Mexico,MEX,149.89,,Classic Cyberpunk,40,Used Future,34,Brutalist Sci-Fi,,,,,11,34,40,1,0,12,2,6.73,3.91,3.17,6.14,7.57,3.15,5.39,6.41,1.6,0.24,0.29,42.0,58.0,-1.08
+North America,North America,Nicaragua,NIC,9.11,,Classic Cyberpunk,46,Salvagepunk,25,Eco-Brutalism,,,,,9,15,46,2,0,25,3,5.08,4.55,3.54,7.05,5.35,6.14,5.96,3.99,0.57,0.03,0.0,38.2,54.5,0.13
+North America,North America,Panama,PAN,5.86,,Classic Cyberpunk,49,Post-Cyberpunk,17,Neo-Futurism,,,,,17,12,49,16,1,3,2,7.65,5.96,6.31,8.5,7.19,7.05,5.57,3.95,1.17,0.29,0.27,41.2,62.5,0.39
+North America,North America,Saint Kitts and Nevis,KNA,0.04,,Post-Cyberpunk,32,Used Future,27,Caribbean Eco-Futurism,,,,,32,27,27,2,4,3,5,7.27,6.85,6.85,5.38,7.75,1.61,4.76,4.42,5.08,2.05,0.29,45.5,62.5,0.29
+North America,North America,Saint Lucia,LCA,0.16,,Classic Cyberpunk,71,Post-Cyberpunk,13,Caribbean Eco-Futurism,,,,,13,11,71,1,0,3,1,6.89,5.58,5.58,9.47,6.34,1.0,3.88,3.71,1.11,0.35,0.26,48.2,62.3,-0.27
+North America,North America,Saint Vincent and the Grenadines,VCT,0.08,,Used Future,38,Classic Cyberpunk,31,Caribbean Eco-Futurism,,,,,22,38,31,2,0,5,2,6.31,6.27,6.27,5.65,7.36,2.19,4.77,5.02,0.79,0.14,0.85,42.9,57.1,0.22
+North America,North America,Trinidad and Tobago,TTO,1.3,,Used Future,38,Classic Cyberpunk,35,Brutalist Sci-Fi,,,,,20,38,35,1,1,3,2,7.05,6.01,6.74,6.61,7.77,1.0,5.18,5.62,1.36,0.53,0.43,47.5,69.8,0.61
+North America,North America,United States,USA,388.92,,Used Future,35,Post-Cyberpunk,31,Neo-Futurism,Boston,Biopunk,40,34,31,35,20,3,4,1,6,8.55,7.3,7.72,6.54,8.98,3.68,1.99,6.84,7.17,4.04,0.96,43.1,65.8,-0.13
+Oceania,Oceania,Australia,AUS,34.56,,Post-Cyberpunk,43,Cyberprep,23,Pacific Eco-Adaptation,Melbourne,Solarpunk,25,15,43,13,5,10,23,0,6,8.46,9.01,9.23,3.88,8.96,5.49,1.53,5.78,6.5,3.98,0.16,42.9,69.7,0.31
+Oceania,Oceania,Fiji,FJI,1.0,,Solarpunk,36,Used Future,32,Pacific Eco-Adaptation,,,,,16,32,6,36,0,7,3,5.76,7.33,7.49,2.32,5.76,6.79,6.22,4.43,2.67,0.18,0.64,35.5,48.4,0.45
+Oceania,Oceania,Kiribati,KIR,0.2,Existential Climate Risk,Salvagepunk,84,Used Future,10,Eco-Brutalism,,,,,2,10,2,2,0,84,0,3.3,5.53,5.53,1.54,4.58,4.45,9.6,3.97,0.61,0.0,0.49,29.6,53.0,0.26
+Oceania,Oceania,Marshall Islands,MHL,0.02,Existential Climate Risk,Salvagepunk,56,Used Future,12,Eco-Brutalism,,,,,9,12,12,9,0,56,2,5.23,7.02,7.02,4.54,6.29,5.6,9.6,2.85,0.75,0.01,0.0,28.9,47.8,0.44
+Oceania,Oceania,Micronesia (Federated States of),FSM,0.13,,Classic Cyberpunk,23,Solarpunk,22,Pacific Eco-Adaptation,,,,,12,20,23,22,0,20,3,3.46,7.22,7.22,5.27,5.4,6.2,8.75,3.1,0.91,0.01,0.0,31.9,47.2,0.19
+Oceania,Oceania,Nauru,NRU,0.02,,Post-Cyberpunk,44,Used Future,19,Eco-Brutalism,,,,,44,19,18,10,0,6,3,5.78,7.46,7.46,3.78,7.41,3.8,5.58,3.02,0.49,0.01,0.0,27.1,52.5,0.45
+Oceania,Oceania,New Zealand,NZL,5.83,,Solarpunk,42,Post-Cyberpunk,27,Clean Sci-Fi,,,,,27,11,4,42,11,0,5,8.05,8.65,8.96,4.2,8.72,8.91,1.71,6.22,6.35,3.78,0.22,44.3,69.7,-0.03
+Oceania,Oceania,Palau,PLW,0.01,,Solarpunk,49,Post-Cyberpunk,17,Pacific Eco-Adaptation,,,,,17,17,11,49,0,3,3,6.39,6.97,6.97,4.74,7.15,8.6,5.16,4.99,2.96,0.7,0.17,42.5,59.5,0.29
+Oceania,Oceania,Papua New Guinea,PNG,16.18,,Salvagepunk,65,Used Future,26,Indigenous Futurism,,,,,2,26,5,1,0,65,1,3.01,4.34,4.57,5.8,2.41,1.34,8.68,4.06,0.34,0.0,0.22,30.6,49.7,0.04
+Oceania,Oceania,Samoa,WSM,0.3,,Salvagepunk,23,Solarpunk,22,Indigenous Futurism,,,,,14,19,18,22,0,23,4,5.04,6.44,6.44,5.05,4.74,5.67,7.71,2.65,1.67,0.08,0.0,25.5,57.8,0.46
+Oceania,Oceania,Solomon Islands,SLB,1.47,,Salvagepunk,55,Used Future,33,Pacific Eco-Adaptation,,,,,4,33,4,2,0,55,2,2.15,5.79,6.12,4.0,2.62,1.94,8.61,3.96,0.66,0.0,0.12,28.7,52.7,0.15
+Oceania,Oceania,Tonga,TON,0.11,,Post-Cyberpunk,30,Used Future,26,Pacific Eco-Adaptation,,,,,30,26,8,10,0,21,5,4.89,8.15,8.15,1.3,5.43,2.91,8.6,1.96,1.09,0.02,0.0,28.8,53.5,0.85
+Oceania,Oceania,Tuvalu,TUV,0.01,Existential Climate Risk,Salvagepunk,51,Classic Cyberpunk,16,Eco-Brutalism,,,,,10,11,16,10,0,51,2,4.45,7.85,7.85,5.5,6.12,5.8,9.6,2.62,1.04,0.02,0.0,29.6,52.5,0.24
+Oceania,Oceania,Vanuatu,VUT,0.61,,Used Future,41,Salvagepunk,30,Pacific Eco-Adaptation,,,,,12,41,7,7,0,30,3,3.37,7.24,7.55,2.76,3.84,2.93,8.12,3.72,0.97,0.03,0.0,27.2,58.4,0.61
+South America,South America,Argentina,ARG,47.64,,Used Future,34,Classic Cyberpunk,29,Brutalist Sci-Fi,,,,,25,34,29,5,2,2,3,7.1,7.26,6.94,6.21,8.17,4.33,4.98,6.0,2.7,0.9,0.18,45.7,61.1,0.99
+South America,South America,Bolivia,BOL,17.01,,Used Future,36,Classic Cyberpunk,31,Indigenous Futurism,,,,,13,36,31,3,0,15,2,5.17,5.94,5.0,5.21,6.72,4.16,6.44,4.78,0.53,0.0,0.78,34.2,50.5,0.19
+South America,South America,Brazil,BRA,211.04,,Classic Cyberpunk,40,Solarpunk,28,Eco-Brutalism,,,,,14,14,40,28,0,2,2,6.39,5.72,6.52,8.77,8.07,8.8,4.49,5.37,3.04,1.02,0.62,46.3,67.0,0.23
+South America,South America,Chile,CHL,19.54,,Post-Cyberpunk,30,Solarpunk,27,Neo-Futurism,,,,,30,18,17,27,4,1,3,7.34,7.05,7.66,6.17,8.22,7.45,3.05,5.55,2.33,1.43,0.2,52.2,77.5,-0.07
+South America,South America,Colombia,COL,58.83,,Classic Cyberpunk,54,Solarpunk,16,Eco-Brutalism,Medellín,Solarpunk,46,30,11,15,54,16,0,2,2,6.41,6.27,6.56,9.9,7.23,7.98,4.95,5.57,1.25,0.37,0.37,46.8,65.1,0.91
+South America,South America,Ecuador,ECU,21.72,,Classic Cyberpunk,60,Post-Cyberpunk,12,Indigenous Futurism,,,,,12,10,60,7,0,9,2,6.12,4.96,4.68,8.16,7.17,8.41,6.59,3.65,1.84,0.33,0.02,43.2,59.2,0.12
+South America,South America,Guyana,GUY,0.96,,Classic Cyberpunk,62,Post-Cyberpunk,17,Eco-Brutalism,,,,,17,14,62,1,0,4,2,9.29,6.31,5.91,8.44,6.82,1.0,6.19,3.07,1.26,0.08,0.36,35.2,51.0,0.9
+South America,South America,Paraguay,PRY,9.04,,Solarpunk,54,Classic Cyberpunk,17,Indigenous Futurism,,,,,13,11,17,54,0,3,2,6.56,6.45,5.83,6.06,7.18,9.84,5.01,4.75,0.87,0.07,0.09,36.4,56.3,0.93
+South America,South America,Peru,PER,41.53,,Classic Cyberpunk,28,Used Future,23,Indigenous Futurism,,,,,22,23,28,17,0,7,3,6.34,5.76,5.63,5.43,7.2,6.68,5.36,4.68,1.44,0.28,0.08,42.0,61.4,0.25
+South America,South America,Suriname,SUR,0.75,,Used Future,43,Classic Cyberpunk,19,Eco-Brutalism,,,,,16,43,19,16,0,4,2,6.23,6.8,7.16,5.58,6.82,6.42,5.86,6.07,1.03,0.1,0.41,38.2,54.5,0.67
+South America,South America,Uruguay,URY,3.11,,Solarpunk,49,Post-Cyberpunk,18,Clean Sci-Fi,,,,,18,16,10,49,4,1,2,7.45,7.97,8.31,6.03,8.36,9.68,4.27,6.4,2.69,1.3,0.22,48.5,66.2,0.61
+South America,South America,Venezuela,VEN,31.2,,Classic Cyberpunk,38,Used Future,29,Cassette Futurism,,,,,7,29,38,4,0,20,2,2.98,5.05,3.91,6.91,6.43,9.36,5.8,6.63,1.12,0.04,0.36,39.3,53.6,0.48

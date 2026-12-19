@@ -8,15 +8,15 @@ Breakthrough AI, robotics, cheap clean energy, and longevity biotech applied to 
 - AI-accelerated longevity lifts Biopunk sharply across aging frontier-R&D nations.
 - Unequal weak-safety-net economies bifurcate further into Classic Cyberpunk.
 
-- **Primary Genre Flips vs. Baseline:** **107/197 (54.3%)**
-- **Outlier Cities (≥15pp):** **38 cities across 29 nations**
+- **Primary Genre Flips vs. Baseline:** **105/197 (53.3%)**
+- **Outlier Cities (≥15pp):** **36 cities across 28 nations**
 
 | Core Genre | Leading Nations | Pop-Weighted (%) |
 | :--- | :---: | :---: |
-| **Post-Cyberpunk** | 33 | 21.8% |
-| **Used Future** | 4 | 6.9% |
-| **Classic Cyberpunk** | 32 | 12.4% |
-| **Solarpunk** | 23 | 12.5% |
-| **Cyberprep** | 61 | 19.5% |
-| **Salvagepunk** | 36 | 16.2% |
-| **Biopunk** | 8 | 10.7% |
+| **Post-Cyberpunk** | 34 | 24.2% |
+| **Used Future** | 4 | 7.7% |
+| **Classic Cyberpunk** | 32 | 13.4% |
+| **Solarpunk** | 25 | 11.9% |
+| **Cyberprep** | 58 | 14.1% |
+| **Salvagepunk** | 36 | 17.3% |
+| **Biopunk** | 8 | 11.4% |

@@ -229,9 +229,12 @@ def derive_v4_factors(country, anchor_rec, m):
         muni_parts.append((h_score, 0.36))
         emp_hits += 1
     if "cpi_governance" in m:
-        # Raised CPI weight so low murder alone doesn't mask weak institutional governance
         muni_parts.append((m["cpi_governance"] / 10.0, 0.38))
         emp_hits += 1
+    else:
+        # When TI CPI is unreported (e.g. small islands/microstates), anchor institutional capacity
+        # conservatively to physical grid/economic delivery rather than letting homicide alone inflate order to 9.4!
+        muni_parts.append((clamp(0.50 * gdp_now + 0.50 * phys_tech, 1.5, 7.6), 0.38))
     muni_parts.append((0.55 * phys_tech + 0.45 * elec_s, 0.26))
     muni_order_now = sum(v * w for v, w in muni_parts) / sum(w for _, w in muni_parts)
 
@@ -263,16 +266,17 @@ def derive_v4_factors(country, anchor_rec, m):
     else:
         state_order = muni_order
 
-    # Empirical UCDP 3-year armed conflict death rate cap + documented acute collapse override
+    # Empirical UCDP 3-year armed conflict death rate: smooth strain for regional wars, hard cap only for domestic collapse
     conf_rate = m.get("conflict_rate_3y_100k", 0.0)
-    if conf_rate >= 25.0:
+    if conf_rate >= 40.0:
         cap = 2.0
         muni_order = min(muni_order, cap)
         state_order = min(state_order, cap)
     elif conf_rate >= 8.0:
-        cap = 3.2
-        muni_order = min(muni_order, cap)
-        state_order = min(state_order, cap)
+        war_drag = clamp((conf_rate - 6.0) / 28.0, 0.15, 1.0)
+        muni_order = clamp(muni_order - 1.35 * war_drag, 2.6, 9.8)
+        state_order = clamp(state_order - 1.55 * war_drag, 2.4, 9.8)
+        infra_2060 = clamp(infra_2060 + 1.15 * war_drag, 1.4, 9.6)
 
     if country in ACUTE_CONFLICT_OVERRIDE:
         cap = ACUTE_CONFLICT_OVERRIDE[country]
@@ -312,8 +316,10 @@ def derive_v4_factors(country, anchor_rec, m):
         ren = m["renew_elec"]
         elec_factor = 0.25 + 0.75 * (elec_s / 10.0)
         eff_ren = (ren / 10.0) * elec_factor
-        vel_bonus = clamp(m.get("renew_elec_delta", 0.0) * 0.09, -0.5, 2.4)
-        green_2060 = clamp(0.76 * eff_ren + vel_bonus + 1.1, 1.0, 9.9)
+        # Do not penalize countries already at 95-100% renewable electricity (e.g. Iceland, Norway, Costa Rica)
+        # for having 0% further delta!
+        vel_bonus = clamp(m.get("renew_elec_delta", 0.0) * 0.09, -0.5, 2.2) * max(0.0, 1.0 - ren / 108.0)
+        green_2060 = clamp(0.94 * eff_ren + vel_bonus + 0.45, 1.0, 9.9)
     else:
         green_2060 = bf["green"]
 
@@ -413,6 +419,10 @@ def score_v4(f, existential_atoll=False, temp=1.60):
 
     tech_gate = min(1.0, (tech / 5.2) ** 1.45)
     eff_ineq_cp = ineq * tech_gate
+    # Solarpunk requires functioning ecological governance/grid viability (prevents collapsed petro-states with 1 old hydro dam)
+    solar_gate = clamp((order - 2.6) / 3.4, 0.30, 1.0)
+    # Cyberprep requires both high wealth AND high physical tech (prevents $7k low-kWh islands from scoring Cyberprep)
+    cyberprep_gate = clamp((gdp - 5.6) / 1.8, 0.0, 1.0) * clamp((tech - 6.0) / 1.8, 0.0, 1.0)
 
     atoll_salvage_shock = 2.8 if (existential_atoll and gdp < 6.2) else 0.0
     atoll_uf_shock = 1.6 if (existential_atoll and gdp >= 6.2) else 0.0
@@ -451,21 +461,23 @@ def score_v4(f, existential_atoll=False, temp=1.60):
             + 0.05
         ),
         "Solarpunk": (
-            0.70 * green
-            + 0.12 * order
+            0.74 * (green * solar_gate)
+            + 0.14 * order
             - 0.10 * ineq
             - 0.12 * clim
             - 0.12 * infra
             + 0.04 * gdp
-            - 0.15
+            - 0.25
         ),
         # Cyberprep requires BOTH top wealth/order AND low legacy inertia / fiscal headroom!
         "Cyberprep": (
-            0.42 * gdp
-            + 0.56 * max(0.0, gdp - 7.3)
-            + 0.44 * muni_order
-            + 0.38 * max(0.0, muni_order - 7.4)
-            + 0.16 * tech
+            cyberprep_gate * (
+                0.42 * gdp
+                + 0.56 * max(0.0, gdp - 7.3)
+                + 0.44 * muni_order
+                + 0.38 * max(0.0, muni_order - 7.4)
+                + 0.16 * tech
+            )
             - 0.14 * clim
             - 0.42 * infra
             - 0.90 * fsq
@@ -549,7 +561,7 @@ def main():
         flags = []
         if is_atoll:
             flags.append("Existential Climate Risk")
-        if country in ACUTE_CONFLICT_OVERRIDE or metrics.get("conflict_rate_3y_100k", 0) >= 25.0:
+        if country in ACUTE_CONFLICT_OVERRIDE or metrics.get("conflict_rate_3y_100k", 0) >= 40.0:
             flags.append("Active Conflict Override")
         if country in GNI_DISCOUNT:
             flags.append("GNI* Adjusted")

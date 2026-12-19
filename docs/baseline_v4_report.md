@@ -4,10 +4,10 @@ Computed purely from **28 live empirical indicators** (World Bank, IMF Debt & Fi
 
 | Core Genre | Countries Leading (Count / %) | Pop-Weighted (%) | GDP-Weighted (%) |
 | :--- | :---: | :---: | :---: |
-| **Post-Cyberpunk** | 52 (26.4%) | 18.5% | 27.3% |
-| **Used Future** | 32 (16.2%) | 21.9% | 22.8% |
-| **Classic Cyberpunk** | 29 (14.7%) | 13.8% | 15.6% |
-| **Solarpunk** | 21 (10.7%) | 8.6% | 8.8% |
-| **Cyberprep** | 12 (6.1%) | 7.5% | 11.1% |
-| **Salvagepunk** | 50 (25.4%) | 25.5% | 8.0% |
-| **Biopunk** | 1 (0.5%) | 4.2% | 6.4% |
+| **Post-Cyberpunk** | 52 (26.4%) | 20.1% | 29.0% |
+| **Used Future** | 32 (16.2%) | 24.0% | 24.6% |
+| **Classic Cyberpunk** | 28 (14.2%) | 14.7% | 16.3% |
+| **Solarpunk** | 25 (12.7%) | 7.6% | 8.6% |
+| **Cyberprep** | 9 (4.6%) | 2.6% | 6.6% |
+| **Salvagepunk** | 50 (25.4%) | 26.6% | 8.4% |
+| **Biopunk** | 1 (0.5%) | 4.4% | 6.6% |

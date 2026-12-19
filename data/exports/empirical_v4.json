@@ -15377,5 +15377,33 @@
       "debt_gdp_src": "imf_debt_gdp",
       "fiscal_balance_gdp": -6.62
     }
+  },
+  "OWID_KOS": {
+    "name": "Kosovo",
+    "metrics": {
+      "imf_debt_gdp": 18.1,
+      "imf_debt_gdp_yr": 2026,
+      "debt_gdp": 18.1,
+      "debt_gdp_src": "imf_debt_gdp",
+      "fiscal_balance_gdp": -0.6,
+      "gdp_ppp": 16461.295,
+      "gdp_cagr_10y": 5.296,
+      "kwh_per_cap": 3195.688,
+      "renew_elec": 11.028,
+      "elec_access": 100.0,
+      "urban_pct": 50.926,
+      "urban_1980": 31.09,
+      "gini": 0.383,
+      "homicide": 1.895,
+      "manuf_gdp": 12.537,
+      "rule_of_law": 0.662,
+      "cpi_governance": 44.0,
+      "median_age": 33.206,
+      "un_median_age_2060": 48.45,
+      "fertility": 1.545,
+      "population": 1666992.0,
+      "un_pop_2060_m": 1.566,
+      "un_old_age_dep_2060": 62.77
+    }
   }
 }
