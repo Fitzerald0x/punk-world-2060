@@ -106,8 +106,10 @@ def transform_pessimistic(f, is_atoll=False, restricted=False):
     gdp_b = clamp(gdp - gdp_hit * (1.25 - 0.55 * adapt), 0.5, 9.8)
     muni_b = clamp(muni - ord_hit * (1.20 - 0.50 * adapt), 0.6, 9.6)
     order_b = clamp(order - ord_hit * (1.20 - 0.50 * adapt), 0.6, 9.6)
-    infra_b = clamp(infra + 1.10 + 0.10 * clim, 2.0, 9.9)
-    fsq_b = clamp(fsq + 0.35 + 0.04 * clim, 0.0, 1.6)
+    # Physical adaptation & disaster-debt drag scale continuously with actual ND-GAIN climate exposure:
+    # low-exposure alpine/northern sanctuaries absorb modest adaptation costs while exposed belts build massive walls.
+    infra_b = clamp(infra + 0.22 + 0.21 * clim, 2.0, 9.9)
+    fsq_b = clamp(fsq + 0.04 + 0.085 * clim, 0.0, 1.6)
     ineq_b = clamp(ineq + 0.55 + 0.08 * clim, 1.2, 9.9)
     tech_b = clamp(tech - 0.35 * (1.0 - adapt) - (0.35 if clim >= 6.5 else 0.10), 0.6, 9.6)
     green_b = clamp(green + (0.20 if order >= 6.5 else -0.55), 0.8, 9.8)
