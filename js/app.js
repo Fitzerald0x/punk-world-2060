@@ -418,7 +418,7 @@ function hydrateHeaderAndBrief() {
   const scMeta = SCENARIO_META[state.activeScenario];
 
   document.getElementById('dataset-badge').textContent =
-    `${scMeta.short} // 197 NATIONS · ${state.outlierCities.length} OUTLIERS`;
+    `${scMeta.short} // 197 · ${state.outlierCities.length}`;
   document.getElementById('outlier-count-pill').textContent = String(state.outlierCities.length);
 
   document.getElementById('concept-modal-title').textContent = concept.whyPunkHeading;
@@ -426,15 +426,15 @@ function hydrateHeaderAndBrief() {
     <div class="modal-callout">${escapeHtml(concept.whyPunkShort)}</div>
     ${concept.whyPunkBody.map((p) => `<p>${escapeHtml(p)}</p>`).join('')}
     <div>
-      <div class="section-label">3 Forecast Worlds Included</div>
+      <div class="section-label">3 Worlds</div>
       <ul class="modal-list">
-        <li><strong>Baseline 2060 (v2.1 Empirical):</strong> Grounded in 18 live World Bank, Ember, UN, UNODC, V-Dem & UNESCO datasets across 197 nations.</li>
-        <li><strong>Option A — Fast AGI & Energy Abundance:</strong> Rapid AI/robotics + cheap clean energy lifts Cyberprep, Solarpunk & Biopunk in high-order states while sharpening Classic Cyberpunk divides in unequal megacities.</li>
-        <li><strong>Option B — +2.5°C Climate Shock:</strong> Severe heat/water stress and concrete hardening push 70% of humanity into Used Future and Salvagepunk.</li>
+        <li><strong>Baseline (v2.1):</strong> 18 empirical datasets across 197 nations.</li>
+        <li><strong>Opt A (Fast AGI):</strong> Cyberprep & Solarpunk surge; unequal megacities sharpen into Cyberpunk.</li>
+        <li><strong>Opt B (+2.5°C):</strong> Heat & seawalls push 70% of humanity into Used Future & Salvagepunk.</li>
       </ul>
     </div>
     <div>
-      <div class="section-label">How to Read This Atlas</div>
+      <div class="section-label">How to Read</div>
       <ul class="modal-list">
         ${concept.howToRead.map((item) => `<li>${escapeHtml(item)}</li>`).join('')}
       </ul>
@@ -485,7 +485,7 @@ function renderDock() {
             <span style="color:#fff;font-weight:600;">${escapeHtml(g.name)}</span>
           </div>
           <div class="dock-card-sub">
-            ${isHeatTab ? `HEATMAP · ${popPct.toFixed(1)}% GLOBAL POP` : `${nCountries} NAT · ${popPct.toFixed(1)}% POP`}
+            ${isHeatTab ? `HEATMAP · ${popPct.toFixed(1)}%` : `${nCountries} NAT · ${popPct.toFixed(1)}%`}
           </div>
         </div>
         <span class="dock-arrow" title="Inspect in 7 Worlds Gallery">↗</span>
@@ -1020,7 +1020,7 @@ function initMap(geo) {
 function updateZoomTelemetry() {
   if (!state.map) return;
   const z = state.map.getZoom();
-  const mode = z >= 11.2 ? '3D CITY' : z >= 5.5 ? 'METRO' : 'ORBIT';
+  const mode = z >= 11.2 ? '3D' : z >= 5.5 ? 'METRO' : 'ORBIT';
   document.getElementById('tele-zoom').innerHTML = `
     <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></svg>
     <span>2060 · ${mode} Z${z.toFixed(1)}</span>
@@ -1104,14 +1104,13 @@ function wireMapInteractions(map) {
         `
         <div class="tt-head">
           <span class="tt-title">${escapeHtml(props.city)}</span>
-          <span style="color:${props.color};font-weight:600;">OUTLIER +${props.delta_pp}PP</span>
+          <span style="color:${props.color};font-weight:600;">+${props.delta_pp}PP</span>
         </div>
-        <div class="tt-sub">${escapeHtml(props.metro_name)} · ${escapeHtml(props.country)}</div>
         <div class="tt-genre-row" style="color:${props.color};">
           <span class="status-dot" style="background:${props.color};color:${props.color};"></span>
           ${escapeHtml(props.main_genre.toUpperCase())} (${props.main_pct}%)
         </div>
-        <div class="tt-extra">${fmtNum(props.area_km2)} KM² METRO · CLICK FOR CITY DATA & 3D SKYLINE</div>
+        <div class="tt-extra">${escapeHtml(props.country)} · ${fmtNum(props.area_km2)} KM²</div>
         `
       );
       return;
@@ -1130,14 +1129,13 @@ function wireMapInteractions(map) {
         `
         <div class="tt-head">
           <span class="tt-title">${escapeHtml(props.city)}</span>
-          <span class="tt-sub">MAJOR CITY</span>
+          <span class="tt-sub">${escapeHtml(props.country)}</span>
         </div>
-        <div class="tt-sub">${escapeHtml(props.metro_name)} · ${escapeHtml(props.country)}</div>
         <div class="tt-genre-row" style="color:${props.color};">
           <span class="status-dot" style="background:${props.color};color:${props.color};"></span>
-          ${escapeHtml(props.main_genre.toUpperCase())} (${props.main_pct}% · ALIGNED)
+          ${escapeHtml(props.main_genre.toUpperCase())} (${props.main_pct}%)
         </div>
-        <div class="tt-extra">${fmtNum(props.area_km2)} KM² · ${props.pop_2060_m}M POP (2060) · CLICK TO INSPECT</div>
+        <div class="tt-extra">${props.pop_2060_m}M · ${fmtNum(props.area_km2)} KM²</div>
         `
       );
       return;
@@ -1305,14 +1303,14 @@ function updateFilterBanner() {
   if (state.liveFinderOpen) {
     banner.classList.remove('hidden');
     banner.style.borderColor = '#22c55e';
-    txt.innerHTML = `<span style="color:#22c55e;">●</span> WHERE TO LIVE IN 2060 // MATCH HEATMAP ACTIVE`;
+    txt.innerHTML = `<span style="color:#22c55e;">●</span> LIVE 2060 MATCH`;
     return;
   }
   if (state.showFlippedOnly && state.activeScenario !== 'baseline') {
     const sc = SCENARIO_META[state.activeScenario];
     banner.classList.remove('hidden');
     banner.style.borderColor = sc.accent;
-    txt.innerHTML = `<span style="color:${sc.accent};">◈</span> DIFF VS. BASELINE: ${state.flippedCount} FLIPPED NATIONS`;
+    txt.innerHTML = `<span style="color:${sc.accent};">◈</span> ${state.flippedCount} FLIPPED`;
     return;
   }
   if (!state.selectedGenre) {
@@ -1469,6 +1467,8 @@ function openCountryInspector(rec) {
         : '';
 
       const topProbsHtml = probs
+        .filter(([, val]) => val >= 2)
+        .slice(0, 5)
         .map(([gName, val]) => {
           const gObj = state.genreById.get(gName);
           return `
@@ -1487,8 +1487,8 @@ function openCountryInspector(rec) {
         .map(
           (o) => `
           <button class="tactical-action-btn" data-city-jump="${escapeHtml(o.city)}" style="border-color:${state.genreById.get(o.main_genre).color}99;">
-            <span>OUTLIER: ${escapeHtml(o.city)} (+${o.delta_pp}PP)</span>
-            <span>FLY 3D ↗</span>
+            <span>${escapeHtml(o.city)} (+${o.delta_pp}PP)</span>
+            <span>3D ↗</span>
           </button>`
         )
         .join('');
@@ -1496,18 +1496,18 @@ function openCountryInspector(rec) {
       const baseRec = state.baselineByIso.get(rec.iso3);
       const flipBanner =
         state.activeScenario !== 'baseline' && baseRec && baseRec.main_genre !== rec.main_genre
-          ? `<div class="flip-pill">◈ FLIPPED: ${escapeHtml(baseRec.main_genre)} → ${escapeHtml(rec.main_genre)}</div>`
+          ? `<div class="flip-pill">◈ ${escapeHtml(state.genreById.get(baseRec.main_genre).shortName)} → ${escapeHtml(g.shortName)}</div>`
           : '';
 
       return `
         ${flipBanner}
         ${flagsHtml}
         <div class="tele-row">
-          <span class="tele-k">2060 Pop</span>
+          <span class="tele-k">Pop</span>
           <span class="tele-v">${fmtNum(rec.pop_2060_millions, 1)}M</span>
         </div>
         <div class="tele-row">
-          <span class="tele-k">Modifier</span>
+          <span class="tele-k">Style</span>
           <span class="tele-v">${escapeHtml(rec.regional_modifier || '—')}</span>
         </div>
         <div style="height:1px;background:var(--line-hair);margin:2px 0;"></div>
@@ -1540,7 +1540,7 @@ function openCountryInspector(rec) {
             : ''
         }
         <button id="fly-country-btn" class="tactical-action-btn">
-          <span>CENTER CAMERA ON ${escapeHtml(rec.country)}</span>
+          <span>CENTER ON ${escapeHtml(rec.iso3)}</span>
           <span>⌖</span>
         </button>
       `;
@@ -1588,7 +1588,7 @@ function openCountryInspector(rec) {
   document.getElementById('confidence-widget').innerHTML = renderLargeTickWidget(
     rec.main_pct,
     g.color,
-    `${SCENARIO_META[state.activeScenario].short} // ${rec.main_genre} · #2 ${rec.closest_sub_genre} (${rec.closest_sub_pct}%)`
+    `${SCENARIO_META[state.activeScenario].short} // #2 ${state.genreById.get(rec.closest_sub_genre)?.shortName || rec.closest_sub_genre} ${rec.closest_sub_pct}%`
   );
 
   // Wire card interactions
@@ -1671,6 +1671,8 @@ function openCityInspector(cityObj) {
       </div>
       <div style="height:1px;background:var(--line-hair);margin:2px 0;"></div>
       ${probs
+        .filter(([, val]) => val >= 2)
+        .slice(0, 5)
         .map(([gName, val]) => {
           const gObj = state.genreById.get(gName);
           const diff = val - (cityObj.country_probabilities[gName] ?? 0);
@@ -1687,7 +1689,7 @@ function openCityInspector(cityObj) {
         })
         .join('')}
       <button id="fly-3d-skyline-btn" class="tactical-action-btn" style="margin-top:4px;">
-        <span>3D EXTRUDED SKYLINE (Z14.5)</span>
+        <span>3D SKYLINE</span>
         <span>↗</span>
       </button>
     </div>
@@ -1696,7 +1698,7 @@ function openCityInspector(cityObj) {
   document.getElementById('confidence-widget').innerHTML = renderLargeTickWidget(
     cityObj.main_pct,
     g.color,
-    `OUTLIER DIVERGENCE // +${cityObj.delta_pp}PP VS. ${cityObj.country.toUpperCase()} (${cityObj.country_pct_for_city_genre}% → ${cityObj.main_pct}%)`
+    `+${cityObj.delta_pp}PP VS. ${cityObj.iso3} (${cityObj.country_pct_for_city_genre}% → ${cityObj.main_pct}%)`
   );
 
   body.querySelector('[data-open-vibe]')?.addEventListener('click', (e) => {
@@ -1767,18 +1769,20 @@ function openMajorCityInspector(cityMeta) {
 
     <div class="card-scroll-body">
       <div class="flip-pill" style="border-color:rgba(255,255,255,0.2);color:#d4d4d8;">
-        ◎ ALIGNED WITH ${escapeHtml(rec.country.toUpperCase())} (&lt;20PP VARIANCE)
+        ◎ ALIGNED (&lt;20PP)
       </div>
       <div class="tele-row">
-        <span class="tele-k">Metro Pop</span>
+        <span class="tele-k">Pop</span>
         <span class="tele-v">${cityMeta.pop_2026_m}M → ${cityMeta.pop_2060_m}M</span>
       </div>
       <div class="tele-row">
-        <span class="tele-k">Modifier</span>
+        <span class="tele-k">Style</span>
         <span class="tele-v">${escapeHtml(rec.regional_modifier || '—')}</span>
       </div>
       <div style="height:1px;background:var(--line-hair);margin:2px 0;"></div>
       ${probs
+        .filter(([, val]) => val >= 2)
+        .slice(0, 5)
         .map(([gName, val]) => {
           const gObj = state.genreById.get(gName);
           return `
@@ -1793,7 +1797,7 @@ function openMajorCityInspector(cityMeta) {
         })
         .join('')}
       <button id="fly-3d-skyline-btn" class="tactical-action-btn" style="margin-top:4px;">
-        <span>3D EXTRUDED SKYLINE (Z14.5)</span>
+        <span>3D SKYLINE</span>
         <span>↗</span>
       </button>
     </div>
@@ -1802,7 +1806,7 @@ function openMajorCityInspector(cityMeta) {
   document.getElementById('confidence-widget').innerHTML = renderLargeTickWidget(
     rec.main_pct,
     g.color,
-    `ALIGNED METRO // TRACKS ${rec.country.toUpperCase()} (${rec.main_genre} ${rec.main_pct}%)`
+    `ALIGNED // ${rec.iso3} ${g.shortName} ${rec.main_pct}%`
   );
 
   body.querySelector('[data-open-vibe]')?.addEventListener('click', (e) => {
@@ -1829,7 +1833,7 @@ function closeInspector() {
   state.selectedCity = null;
   state.targetLngLat = null;
   setSelectedCountryOutline(null);
-  document.getElementById('tele-location-text').textContent = 'GLOBAL ORBIT';
+  document.getElementById('tele-location-text').textContent = 'ORBIT';
   hideLeaderLine();
   renderDock();
   syncUrlHash();
@@ -2429,7 +2433,7 @@ function openGallery(initialGenreId = 'Post-Cyberpunk', initialModifier = null) 
     const variantHtml = variants.length
       ? `
         <div>
-          <div class="section-label">Regional Architectural Tweaks (${variants.length})</div>
+          <div class="section-label">Regional Tweaks (${variants.length})</div>
           <div class="variant-strip">
             <button class="variant-chip ${!matchedVar ? 'active' : ''}" data-var-mod="">Core ${escapeHtml(g.shortName)}</button>
             ${variants
@@ -2452,7 +2456,7 @@ function openGallery(initialGenreId = 'Post-Cyberpunk', initialModifier = null) 
         <p class="gallery-caption">${escapeHtml(displayCaption)}</p>
         ${g.dayIn2060 ? `<div class="day-quote" style="--g-color:${g.color};">${escapeHtml(g.dayIn2060)}</div>` : ''}
         <button id="gallery-explore-globe" class="tactical-action-btn" style="border-color:${g.color};">
-          <span>EXPLORE ${escapeHtml(g.name.toUpperCase())} ON 3D GLOBE</span>
+          <span>SHOW ON GLOBE</span>
           <span>→</span>
         </button>
       </div>
@@ -2471,14 +2475,14 @@ function openGallery(initialGenreId = 'Post-Cyberpunk', initialModifier = null) 
         ${
           g.visualCues?.length
             ? `<div>
-                <div class="section-label">Street-Level Visual Signatures</div>
+                <div class="section-label">Visual Cues</div>
                 <ul class="gallery-cue-list">${g.visualCues.map((c) => `<li>${escapeHtml(c)}</li>`).join('')}</ul>
               </div>`
             : ''
         }
 
         <div>
-          <div class="section-label">Structural 2060 Drivers</div>
+          <div class="section-label">Drivers</div>
           <p class="vibe-field">${escapeHtml(g.drivers2060 || g.vibe.energyAndTech)}</p>
         </div>
 
@@ -2497,8 +2501,8 @@ function openGallery(initialGenreId = 'Post-Cyberpunk', initialModifier = null) 
             : ''
         }
 
-        <div class="vibe-field"><strong>2060 Exemplars:</strong> ${escapeHtml(g.exemplars2060.join(', '))}</div>
-        ${g.mediaRefs?.length ? `<div class="vibe-field"><strong>Visual Touchstones:</strong> ${escapeHtml(g.mediaRefs.join(' · '))}</div>` : ''}
+        <div class="vibe-field"><strong>2060:</strong> ${escapeHtml(g.exemplars2060.join(', '))}</div>
+        ${g.mediaRefs?.length ? `<div class="vibe-field"><strong>Refs:</strong> ${escapeHtml(g.mediaRefs.join(' · '))}</div>` : ''}
       </div>
     `;
 
@@ -2536,7 +2540,7 @@ function toggleDockCollapse(forceState = null) {
   state.dockCollapsed = forceState !== null ? forceState : !state.dockCollapsed;
   document.getElementById('bottom-dock').classList.toggle('collapsed', state.dockCollapsed);
   document.getElementById('hud-root').classList.toggle('dock-collapsed', state.dockCollapsed);
-  document.getElementById('dock-collapse-btn').textContent = state.dockCollapsed ? '▴ SHOW DOCK' : '▾ HIDE DOCK';
+  document.getElementById('dock-collapse-btn').textContent = state.dockCollapsed ? '▴ DOCK' : '▾ HIDE';
 }
 
 /* ================= WIRE ALL CONTROLS ================= */

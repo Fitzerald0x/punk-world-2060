@@ -84,25 +84,25 @@
           <rect x="9.5" y="9.5" width="5" height="5" fill="currentColor"/>
         </svg>
         <span id="site-title" class="hud-brand-title">PunkWorld</span>
-        <span id="dataset-badge" class="hud-brand-sub">BASELINE // 197 NATIONS</span>
+        <span id="dataset-badge" class="hud-brand-sub">BASELINE // 197 · 18</span>
       </div>
 
       <nav class="hud-nav" aria-label="Primary Views">
         <button id="nav-brief" class="hud-nav-btn">BRIEF</button>
-        <button id="nav-atlas" class="hud-nav-btn active">WORLD ATLAS</button>
-        <button id="nav-live" class="hud-nav-btn">WHERE TO LIVE</button>
+        <button id="nav-atlas" class="hud-nav-btn active">ATLAS</button>
+        <button id="nav-live" class="hud-nav-btn">LIVE 2060</button>
         <button id="nav-gallery" class="hud-nav-btn">7 WORLDS</button>
       </nav>
 
       <div class="hud-telemetry-right">
         <div class="search-wrap">
           <svg class="search-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-          <input id="global-search" type="text" placeholder="SEARCH / JUMP [ / ]" autocomplete="off" />
+          <input id="global-search" type="text" placeholder="SEARCH [ / ]" autocomplete="off" />
           <div id="search-results" class="search-results hidden"></div>
         </div>
         <span id="tele-location" class="tele-chip">
           <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-          <span id="tele-location-text">GLOBAL ORBIT</span>
+          <span id="tele-location-text">ORBIT</span>
         </span>
         <span id="tele-zoom" class="tele-chip">
           <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></svg>
@@ -115,19 +115,19 @@
     <div class="scenario-strip" role="tablist" aria-label="2060 Scenario Switcher">
       <button class="scen-btn active" data-scenario="baseline" role="tab" aria-selected="true">
         <span class="scen-dot" style="background:#22d3ee;"></span>
-        Baseline 2060
+        Baseline
       </button>
       <button class="scen-btn" data-scenario="option_a" role="tab" aria-selected="false">
         <span class="scen-dot" style="background:#a78bfa;"></span>
-        Option A: Fast AGI
+        Opt A: AGI
       </button>
       <button class="scen-btn" data-scenario="option_b" role="tab" aria-selected="false">
         <span class="scen-dot" style="background:#dc4a2a;"></span>
-        Option B: +2.5°C
+        Opt B: +2.5°C
       </button>
       <span id="diff-divider" class="scen-divider hidden"></span>
-      <button id="diff-toggle-btn" class="diff-btn hidden" title="Highlight only countries whose #1 genre flips vs. Baseline 2060">
-        ◈ FLIPPED (<span id="diff-count">0</span>)
+      <button id="diff-toggle-btn" class="diff-btn hidden" title="Highlight countries flipped vs. Baseline">
+        ◈ FLIPS (<span id="diff-count">0</span>)
       </button>
     </div>
 
@@ -160,9 +160,9 @@
     <aside id="live-finder" class="live-finder reticle-box hidden" aria-live="polite">
       <div class="card-topbar">
         <div class="card-breadcrumb">
-          <span>RELOCATION ENGINE</span>
+          <span>LIVE 2060</span>
           <span>//</span>
-          <span>WHERE TO LIVE IN 2060</span>
+          <span>MATCHER</span>
         </div>
         <button id="close-live-btn" class="card-close-btn" aria-label="Close Where to Live finder">
           <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
@@ -170,21 +170,21 @@
       </div>
 
       <div class="live-presets" id="live-presets">
-        <button class="preset-chip active" data-preset="all_weather">All-Weather 2060</button>
-        <button class="preset-chip" data-preset="eco_haven">Eco Safe Haven</button>
-        <button class="preset-chip" data-preset="tech_frontier">Tech & Longevity</button>
-        <button class="preset-chip" data-preset="emerging_value">Emerging Value</button>
+        <button class="preset-chip active" data-preset="all_weather">All-Weather</button>
+        <button class="preset-chip" data-preset="eco_haven">Eco Haven</button>
+        <button class="preset-chip" data-preset="tech_frontier">Tech Hub</button>
+        <button class="preset-chip" data-preset="emerging_value">Value</button>
       </div>
 
       <div class="live-controls">
         <div>
-          <div class="section-label" style="margin-bottom:4px;">Target 2060 Vibe (Optional)</div>
+          <div class="section-label" style="margin-bottom:4px;">Vibe</div>
           <div id="live-vibe-chips" class="live-vibe-chips"></div>
         </div>
 
         <div class="live-criteria-grid">
           <div class="crit-row">
-            <span class="crit-label">Safety / Order</span>
+            <span class="crit-label">Safety</span>
             <div class="tri-group" data-crit="safety">
               <button class="tri-btn" data-val="0">Any</button>
               <button class="tri-btn active" data-val="1">High</button>
@@ -192,15 +192,15 @@
             </div>
           </div>
           <div class="crit-row">
-            <span class="crit-label">Climate Safety</span>
+            <span class="crit-label">Climate</span>
             <div class="tri-group" data-crit="climate">
               <button class="tri-btn" data-val="0">Any</button>
-              <button class="tri-btn active" data-val="1">Resilient</button>
+              <button class="tri-btn active" data-val="1">Safe</button>
               <button class="tri-btn" data-val="2">Haven</button>
             </div>
           </div>
           <div class="crit-row">
-            <span class="crit-label">Clean Energy</span>
+            <span class="crit-label">Clean Grid</span>
             <div class="tri-group" data-crit="green">
               <button class="tri-btn active" data-val="0">Any</button>
               <button class="tri-btn" data-val="1">Green</button>
@@ -208,7 +208,7 @@
             </div>
           </div>
           <div class="crit-row">
-            <span class="crit-label">Tech & Grid</span>
+            <span class="crit-label">Tech</span>
             <div class="tri-group" data-crit="tech">
               <button class="tri-btn" data-val="0">Any</button>
               <button class="tri-btn active" data-val="1">Modern</button>
@@ -216,15 +216,15 @@
             </div>
           </div>
           <div class="crit-row">
-            <span class="crit-label">Prosperity</span>
+            <span class="crit-label">Economy</span>
             <div class="tri-group" data-crit="economy">
               <button class="tri-btn" data-val="0">Value</button>
-              <button class="tri-btn active" data-val="1">Balanced</button>
-              <button class="tri-btn" data-val="2">Wealthy</button>
+              <button class="tri-btn active" data-val="1">Mid</button>
+              <button class="tri-btn" data-val="2">Rich</button>
             </div>
           </div>
           <div class="crit-row">
-            <span class="crit-label">Biotech / R&D</span>
+            <span class="crit-label">Biotech</span>
             <div class="tri-group" data-crit="bio">
               <button class="tri-btn active" data-val="0">Any</button>
               <button class="tri-btn" data-val="1">Strong</button>
@@ -235,13 +235,13 @@
 
         <label class="all-weather-toggle">
           <input id="live-all-weather" type="checkbox" checked />
-          <span><strong>3-Scenario Stress Test</strong> — penalize nations that collapse under +2.5°C Shock</span>
+          <span><strong>All-Weather</strong> — survives +2.5°C shock</span>
         </label>
       </div>
 
       <div class="live-results-head">
-        <span id="live-results-label" class="section-label" style="margin:0;">TOP 12 MATCHES ON GLOBE</span>
-        <span class="eyebrow" style="color:#22c55e;">● GLOBE HEATMAP LIVE</span>
+        <span id="live-results-label" class="section-label" style="margin:0;">TOP 12</span>
+        <span class="eyebrow" style="color:#22c55e;">● LIVE</span>
       </div>
       <div id="live-results-list" class="live-results-list"></div>
     </aside>
@@ -250,12 +250,12 @@
     <section id="bottom-dock" class="bottom-dock">
       <div class="dock-tabs-row">
         <div class="dock-tabs" role="tablist">
-          <button class="dock-tab active" data-dock="vibes" role="tab">7 Punk Vibes</button>
-          <button class="dock-tab" data-dock="outliers" role="tab">Outlier Cities (<span id="outlier-count-pill">18</span>)</button>
-          <button class="dock-tab" data-dock="split" role="tab">Global Split</button>
+          <button class="dock-tab active" data-dock="vibes" role="tab">Vibes</button>
+          <button class="dock-tab" data-dock="outliers" role="tab">Outliers (<span id="outlier-count-pill">18</span>)</button>
+          <button class="dock-tab" data-dock="split" role="tab">Split</button>
           <button class="dock-tab" data-dock="heatmap" role="tab">Heatmap</button>
         </div>
-        <button id="dock-collapse-btn" class="dock-collapse-btn">▾ HIDE DOCK</button>
+        <button id="dock-collapse-btn" class="dock-collapse-btn">▾ HIDE</button>
       </div>
 
       <div class="dock-body">
@@ -289,7 +289,7 @@
     <div class="gallery-card reticle-box">
       <div class="gallery-topbar">
         <div>
-          <span class="eyebrow">2060 VISUAL FIELD GUIDE // 7 CIVILIZATION STYLES + 30 REGIONAL TWEAKS</span>
+          <span class="eyebrow">7 STYLES // 30 REGIONAL TWEAKS</span>
           <h2 id="gallery-modal-title">The 7 Worlds of 2060</h2>
         </div>
         <button id="close-gallery-btn" class="card-close-btn" aria-label="Close gallery">
@@ -306,8 +306,8 @@
     <div class="modal-card reticle-box">
       <div class="modal-header">
         <div>
-          <span class="eyebrow">CONCEPTUAL BRIEF // TAXONOMY & METHODOLOGY</span>
-          <h2 id="concept-modal-title">What does "-punk" mean here?</h2>
+          <span class="eyebrow">BRIEF // METHODOLOGY</span>
+          <h2 id="concept-modal-title">What does "-punk" mean?</h2>
         </div>
         <button id="close-modal-btn" class="card-close-btn" aria-label="Close brief">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
