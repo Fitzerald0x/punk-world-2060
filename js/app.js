@@ -1018,7 +1018,30 @@ function initMap(geo) {
     updateZoomTelemetry();
     updateLeaderLine();
   });
+
+  // Auto-level camera pitch like Google Earth when zooming back out toward orbit
+  let pitchLevelTimer = null;
+  const levelPitchForZoom = () => {
+    const z = map.getZoom();
+    const p = map.getPitch();
+    const b = map.getBearing();
+    const maxPitch = z <= 5.5 ? 0 : z >= 8.5 ? 60 : ((z - 5.5) / 3.0) * 60;
+    const targetBearing = z <= 4.5 ? 0 : b;
+    if (p > maxPitch + 0.5 || (z <= 4.5 && Math.abs(b) > 0.5)) {
+      map.easeTo({
+        pitch: Math.min(p, maxPitch),
+        bearing: targetBearing,
+        duration: 320,
+        essential: true,
+      });
+    }
+  };
+
   map.on('zoom', updateZoomTelemetry);
+  map.on('zoomend', () => {
+    clearTimeout(pitchLevelTimer);
+    pitchLevelTimer = setTimeout(levelPitchForZoom, 40);
+  });
   map.on('mousedown', stopSpin);
   map.on('touchstart', stopSpin);
   map.on('wheel', stopSpin);
